@@ -1,325 +1,334 @@
 {
  "date": "2026-12-16",
- "errors": {},
+ "errors": {
+  "hn": "HTTPSConnectionPool(host='hacker-news.firebaseio.com', port=443): Max retries exceeded with url: /v0/item/50921788.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+ },
  "trends": {
   "US": [
    {
-    "q": "plummer",
+    "q": "spurs injury report",
     "traffic": "200+",
     "news": [
-     "James Fredrick Plummer Obituary Dec 7, 2026 - Altogether",
-     "Plummer, Furstenberg lead Fort Hill to first win"
+     "Spurs' lengthy injury report for Wednesday night at Toronto includes Wemby",
+     "Spurs Make Call on Victor Wembanyama's Injury Status Before Raptors Game"
     ]
    },
    {
-    "q": "covid test",
+    "q": "bowl games today",
     "traffic": "200+",
     "news": [
-     "COVID Test Positivity More Than Doubled in Chicago to 6.2% as Health Officials Track a Winter Rise",
-     "What Is the 'Mystery Virus' That's Going Around?"
+     "Best bets for the first round of the CFP: Overs for Miami/Texas Tech, Boise State",
+     "College Football Playoff Picks: Indiana, Tennessee, Texas, Miami will move on to quarterfinals"
     ]
    },
    {
-    "q": "kristen stewart",
-    "traffic": "100+",
-    "news": [
-     "Could Florence Pugh Be the Next Bond Villain?"
-    ]
-   },
-   {
-    "q": "xqc",
-    "traffic": "100+",
-    "news": [
-     "xQc Builds Game with AI Swarms and Zero Code",
-     "OpenAI Demonstrates Codex Deployment of Up to 128 Agents With xQc"
-    ]
-   },
-   {
-    "q": "yoy",
-    "traffic": "100+",
-    "news": [
-     "WOR: Organic growth and stronger earnings lifted Q2 adjusted EBITDA 33% to $80.3M",
-     "WOR: Q2 adjusted EBITDA rose YoY as data-center opportunities and low leverage support growth"
-    ]
-   },
-   {
-    "q": "car accident attorney",
+    "q": "adamari lópez",
     "traffic": "200+",
     "news": [
-     "Queens Car Accident Attorney Keetick L. Sanchez Explains Fault and Compensation in T-Bone Collision Cases",
-     "Charlotte NC Car Accident Lawyers Group Alerts Drivers to Holiday Truck Traffic Risk on I-85 and I-77"
+     "Le contó a Adamari que a los 4 años su hija escribió un libro",
+     "Le contó a Adamari que a los 4 años su hija escribió un libro"
     ]
    },
    {
-    "q": "复仇者联盟5",
-    "traffic": "100+",
+    "q": "shiloh jolie",
+    "traffic": "1000+",
     "news": [
-     "复联5口碑两极分化的原因是什么？",
-     "《复仇者联盟：末日》激起足够的好奇心和怀旧情怀，但留下重大疑问未解"
+     "Angelina Jolie and Brad Pitt’s Daughter Shiloh, 20, Makes Her First Public Comments Ever in Plea for Privacy",
+     "Brad Pitt and Angelina Jolie's Daughter Shiloh Makes First Public Statement"
     ]
    },
    {
-    "q": "wired",
-    "traffic": "100+",
+    "q": "nasdaq composite",
+    "traffic": "1000+",
     "news": [
-     "Justin Bieber's New Skylrk Audio Line Just Dropped At Target - Here's What It Costs",
-     "Target Shoppers Fight Over Justin Bieber's $25 Earbuds in Viral Video"
+     "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+     "Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026"
     ]
    },
    {
-    "q": "alexa musser",
-    "traffic": "100+",
-    "news": [
-     "3 Bay Area college students killed in Nevada crash while driving home for winter break",
-     "LGHS alumni mourned following fatal crash in Nevada"
-    ]
-   },
-   {
-    "q": "sidy cissoko",
+    "q": "charlie sheen new comedy series",
     "traffic": "200+",
     "news": [
-     "Smash Sidy Cissoko’s 3-Point Prop Tonight",
-     "Sidy Cissoko Targets Three-Point Bounce Back Against Denver"
+     "Miranda Cosgrove Joins Charlie & Martin Sheen In AMC Sitcom ‘Happy Jack’",
+     "Miranda Cosgrove to Star Opposite Charlie and Martin Sheen in ‘Happy Jack’ at AMC"
+    ]
+   },
+   {
+    "q": "laney choboy",
+    "traffic": "500+",
+    "news": [
+     "Laney Choboy leaves Nebraska volleyball with one big offseason question unanswered",
+     "Photos: Laney Choboy through the years"
+    ]
+   },
+   {
+    "q": "kara swisher",
+    "traffic": "200+",
+    "news": [
+     "Alex Gibney and Kara Swisher Think Elon Musk Has Daddy Issues",
+     "Kara Swisher Challenges Musk and Jokes With Rachel Maddow"
+    ]
+   },
+   {
+    "q": "doordash",
+    "traffic": "5000+",
+    "news": [
+     "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats",
+     "Key facts: DoorDash's deal questioned; discloses unauthorized access to customer info"
+    ]
+   },
+   {
+    "q": "mark carney trump trade dispute",
+    "traffic": "2000+",
+    "news": [
+     "U.S. has 'internal work' to do before interim trade deal can be reached, minister says",
+     "Canada’s Mark Carney Issues Defiant Message to US After Trump’s G20 Summit"
     ]
    }
   ],
   "GB": [
    {
-    "q": "wired",
-    "traffic": "100+",
-    "news": [
-     "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-     "Spara Integrates Encouragements into Scout Instructions"
-    ]
-   },
-   {
-    "q": "wiadomości",
-    "traffic": "100+",
-    "news": [
-     "\"Wszyscy to już wiedzą\". Kowal: musimy się przyzwyczaić do nowej roli",
-     "Zdjęcie Nawrockiego obiegło sieć, patrzył na Ławrowa. Zdradził, jakie emocje mu towarzyszyły"
-    ]
-   },
-   {
-    "q": "india national cricket team vs sri lanka national cricket team players",
-    "traffic": "100+",
-    "news": [
-     "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
-     "India's World Cup check arrives in the unlikeliest of circumstances"
-    ]
-   },
-   {
-    "q": "susanna reid",
+    "q": "meenzer bub",
     "traffic": "200+",
     "news": [
-     "Susanna Reid tells off Ed Balls over saucy Christmas confession live on air",
-     "GMB derails minutes in as Susanna Reid fumes ‘No-one needs to hear that!'"
+     "Darts-WM im Liveblog: Früher Zuschauer, jetzt auf der Bühne – Krohne vor Ally-Pally-Debüt",
+     "Bereit für ersten WM-Sieg? Springer macht Ansage"
     ]
    },
    {
-    "q": "accuweather",
-    "traffic": "100+",
-    "news": [
-     "Season's first widespread cold blast will spell multiple snow chances from Plains to New England",
-     "More chances for snow this week"
-    ]
-   },
-   {
-    "q": "tiempo",
-    "traffic": "200+",
-    "news": []
-   },
-   {
-    "q": "david beckham manchester united takeover",
-    "traffic": "1000+",
-    "news": [
-     "What next for the Glazers at Man United? Will they sell amid relegation battle or wait until February?",
-     "What impact has Saudi Arabia interest in Manchester United had on the club's stock price?"
-    ]
-   },
-   {
-    "q": "ipl auction",
+    "q": "scott mctominay",
     "traffic": "200+",
     "news": [
-     "IPL: Top five most expensive overseas players in history ft. Matheesha Pathirana",
-     "IPL auction 2027 live updates: Trent Boult bought by PBKS for Rs 5.2 crore; LSG buy Deepak Chahar for Rs 4 crore"
+     "Scott McTominay left bloodied as he's sent off after shock brawl with opponent",
+     "McTominay and Viery sent off after brawl in Napoli 1-1 Fiorentina"
     ]
    },
    {
-    "q": "gianpiero lambiase",
+    "q": "loki",
+    "traffic": "200+",
+    "news": [
+     "Top 3 Most Iconic Avengers Cards of the God of Mischief, Loki",
+     "Loki Recap: Everything You Need To Know Before Avengers: Doomsday"
+    ]
+   },
+   {
+    "q": "battleworld",
     "traffic": "100+",
     "news": [
-     "Max Verstappen's Red Bull race engineer Gianpiero Lambiase to join McLaren in July",
-     "Oracle Red Bull Racing confirms new racing structure for 2027"
+     "Does Avengers: Doomsday Have A Post-Credits Scene? A Spoiler-Free Guide",
+     "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame"
     ]
    },
    {
-    "q": "weather",
-    "traffic": "50000+",
+    "q": "x men",
+    "traffic": "200+",
     "news": [
-     "Met Office maps show 580-mile wall of rain crashing into Britain - 24 wettest areas",
-     "UK weather: 240mph jet stream to unleash back-to-back storms as 120mm rain threatens North Wales this weekend"
+     "Avengers: Doomsday's Funniest Hero Team-Up Featuring Paul Rudd, David Harbour & Joseph Quinn's MCU Characters Gets the Spotlight In New Photo",
+     "Avengers Doomsday Unites Fox X Men With Marvel Heroes"
+    ]
+   },
+   {
+    "q": "hugo ekitike",
+    "traffic": "100+",
+    "news": [
+     "Andoni Iraola's update on Conor Bradley, Hugo Ekitike and Giovanni Leoni",
+     "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing"
+    ]
+   },
+   {
+    "q": "погода завтра",
+    "traffic": "200+",
+    "news": [
+     "В Астрахани погода покажет свои капризы, синоптики обещают изменения",
+     "Снежно, морозно и гололедно. Погода на завтра в Астраханской области"
+    ]
+   },
+   {
+    "q": "bookish christmas special",
+    "traffic": "100+",
+    "news": [
+     "Bookish: The Crown of Destiny review – silly crime-solving fun with crypts, codes … and a fatal crossword feud",
+     "Mark Gatiss’s Christmas special is unashamed comfort TV"
+    ]
+   },
+   {
+    "q": "masterchef the professionals",
+    "traffic": "200+",
+    "news": [
+     "Chef reaches MasterChef: The Professionals grand final",
+     "Chef Connor Wilson reaches MasterChef: The Professionals final week"
+    ]
+   },
+   {
+    "q": "lewis pullman",
+    "traffic": "500+",
+    "news": [
+     "Kaia Gerber Splits From Lewis Pullman, Now Seeing NHL Star Quinn Hughes",
+     "Kaia Gerber and Lewis Pullman Split After Nearly 2 Years of Dating, Source Says They Were ‘Drifting Apart’ (Exclusive)"
     ]
    }
   ],
   "NG": [
    {
-    "q": "mtn group",
-    "traffic": "500+",
-    "news": [
-     "MTN could pay up to R44-billion for Telkom",
-     "Why MTN is willing to pay double for Telkom’s fibre backbone"
-    ]
-   },
-   {
-    "q": "marvel avengers doomsday",
-    "traffic": "200+",
-    "news": [
-     "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-     "Avengers: Doomsday review: 'Lazy' Marvel superhero mega-blockbuster gives 'fans just what they want' ★★★☆☆"
-    ]
-   },
-   {
-    "q": "iru ekun",
-    "traffic": "500+",
-    "news": [
-     "Oyo court bars Igboho’s outfit from armed security operations",
-     "Oyo Assembly Urges DSS, Police To Probe Sunday Igboho’s Alleged Threat Against Gov Makinde"
-    ]
-   },
-   {
-    "q": "trail blazers vs nuggets",
-    "traffic": "200+",
-    "news": [
-     "New $25 Polymarket promo code “CUSE” launched for Nuggets-Trail Blazers NBA",
-     "Fred VanVleet (knee) absent from injury report"
-    ]
-   },
-   {
-    "q": "ivan toney",
-    "traffic": "200+",
-    "news": [
-     "Al Ahli's Toney eclipses Ronaldo's Saudi Pro League scoring milestone",
-     "Walid Al-Faraj responds: Christmas accusations engulf Ivan Toney after Al-Ettifaq match"
-    ]
-   },
-   {
-    "q": "tinubu virtual assets council expansion",
-    "traffic": "1000+",
-    "news": [
-     "Tinubu Adds EFCC, Police, NIA To Virtual Assets Council",
-     "Will Nigeria’s New Crypto Regulatory Office Close Gaps Between Its Financial Regulators?"
-    ]
-   },
-   {
-    "q": "bologna fc vs palermo f.c.",
-    "traffic": "200+",
-    "news": [
-     "Bologna vs Palermo Prediction, Betting Tips, Lineups & Odds | 15 Dec 2026",
-     "Bologna vs Palermo: Coppa Italia stats & head-to-head"
-    ]
-   },
-   {
-    "q": "cavaliers vs spurs",
-    "traffic": "500+",
-    "news": [
-     "San Antonio Spurs vs Cleveland Cavaliers Prediction, Picks & Odds | NBA Tuesday",
-     "3 takeaways as Wembanyama crosses the Cavs off his list"
-    ]
-   },
-   {
-    "q": "dow jones industrial average",
+    "q": "six automatic spots 2030 worldcup",
     "traffic": "100+",
     "news": [
-     "The Dow just wiped out its 2026 gains",
-     "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates"
+     "FIFA shuts down plan for 64-team World Cup in 2030, entry quotas agreed for 48",
+     "FIFA guarantees World Cup spots for all six host countries"
     ]
    },
    {
-    "q": "fb",
+    "q": "oud-heverlee leuven (women) vs chelsea f.c. women standings",
+    "traffic": "1000+",
+    "news": [
+     "OH Leuven 0-4 Chelsea - Blues sail into Champions League quarter-finals",
+     "Confirmed Chelsea line up vs OH Leuven | News | Official Site"
+    ]
+   },
+   {
+    "q": "víctor muñoz",
+    "traffic": "100+",
+    "news": [
+     "Pronóstico Liverpool - Bournemouth - Carabao Cup",
+     "«¡Es un sueño porque todavía no tengo ningún título!»: Mamardashvili habla del reto mental de ser suplente de Alisson Becker en el Liverpool"
+    ]
+   },
+   {
+    "q": "osasuna",
     "traffic": "200+",
     "news": [
-     "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-     "WhatsApp, Facebook recover after outage hits users in Nigeria, worldwide"
+     "How to buy Atlético Osasuna tickets: Laliga Dates, ticket prices El Sadar Stadium & more",
+     "How Real Madrid Dismantled Osasuna’s Low Block: Mourinho’s Tactical Solutions"
+    ]
+   },
+   {
+    "q": "dean huijsen",
+    "traffic": "200+",
+    "news": [
+     "Medical Report on Huijsen",
+     "Injury ends Real Madrid player's year, leaving Mourinho in a bind"
+    ]
+   },
+   {
+    "q": "alkmaar",
+    "traffic": "100+",
+    "news": [
+     "Fietser komt onder vrachtwagen terecht in Alkmaar, traumahelikopter ingezet",
+     "Ernstig verkeersongeval met fietsster"
+    ]
+   },
+   {
+    "q": "mirandés vs deportivo",
+    "traffic": "200+",
+    "news": [
+     "CD Mirandes vs Deportivo de A Coruna: Where to Watch, Live Stream, TV Channel and Kick-off Time",
+     "Girona vs Deportivo Alaves prediction and betting tips 16 December 2026"
+    ]
+   },
+   {
+    "q": "psv",
+    "traffic": "500+",
+    "news": [
+     "Bosz licht opvallende keuze in bekerduel PSV toe: 'Dan moet het goed gaan'",
+     "LIVE eredivisie | Lammers, Flamingo en Olij in basis PSV voor bekerduel met Vitesse"
+    ]
+   },
+   {
+    "q": "valencia",
+    "traffic": "500+",
+    "news": [
+     "El ‘Meeting Maratón Valencia’ marcará el inicio del gran año del atletismo en Valencia",
+     "Un gran meeting como aperitivo del Europeo de Atletismo en Valencia"
+    ]
+   },
+   {
+    "q": "az alkmaar",
+    "traffic": "200+",
+    "news": [
+     "SBV Excelsior - AZ Alkmaar prediction & tips 19.12.2026",
+     "SBV Excelsior - AZ Alkmaar betting tip & best odds | 19.12.2026"
     ]
    }
   ],
   "IN": [
    {
-    "q": "sa-w vs indw",
-    "traffic": "10000+",
+    "q": "delhi weather",
+    "traffic": "100+",
     "news": [
-     "Cartwheels in the sun after epic draw",
-     "Maiden Test Ton & Team Pride: Harmanpreet Kaur speaks in Gqeberha"
+     "Daily weather tracker: Cold wave and dense fog grip northern India, fresh Himalayan snowfall likely",
+     "Delhi Weather: Minimum Temperature To Hover Around 6-8 Degrees Celsius On Wednesday"
     ]
    },
    {
-    "q": "tushar deshpande",
-    "traffic": "1000+",
-    "news": [
-     "Tushar Deshpande: 'I want to create fear in batters' minds' | EXCLUSIVE",
-     "IPL 2027 auction: Tushar Deshpande aims to be the seamer teams trust in 'all three departments'"
-    ]
-   },
-   {
-    "q": "nvidia ceo jensen huang",
-    "traffic": "1000+",
-    "news": [
-     "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-     "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns"
-    ]
-   },
-   {
-    "q": "आग",
-    "traffic": "500+",
-    "news": [
-     "पटना के स्कूल में भीषण आग, परीक्षा के दौरान शार्ट सर्किट, बेहोश होकर गिरीं टीचर",
-     "पटना में सरकारी स्कूल में लगी भीषण आग, दूर से दिखा धुआं, फायर टीम पहुंची"
-    ]
-   },
-   {
-    "q": "thu vs str",
-    "traffic": "200+",
-    "news": []
-   },
-   {
-    "q": "abhijeet dipke",
-    "traffic": "200+",
-    "news": [
-     "CJP’s Abhijeet Dipke appears before Mumbai Police for questioning over October 2 protest",
-     "CJP’s Abhijeet Dipke summoned by Mumbai Police over October 2 protests against CEC"
-    ]
-   },
-   {
-    "q": "punjab kings",
-    "traffic": "200+",
-    "news": [
-     "PBKS purse up to INR 24.6 Cr after Jansen withdrawal, Shedge trade",
-     "PBKS LIVE Squad updates, IPL Auction 2027: Full list of players bought by Punjab Kings; slots remaining, purse left"
-    ]
-   },
-   {
-    "q": "वंदे भारत",
-    "traffic": "200+",
-    "news": [
-     "कश्मीर को मिलने जा रही तीसरी वंदे भारत ट्रेन, 17 दिसंबर को रेल मंत्री अश्विनी वैष्णव दिखाएंगे हरी झंडी",
-     "इस रूट पर तीसरी वंदे भारत की तैयारी! जानें स्टॉपेज और किराया"
-    ]
-   },
-   {
-    "q": "पासपोर्ट",
+    "q": "omar abdullah",
     "traffic": "2000+",
     "news": [
-     "पुडुचेरी में CJP के सौरव दास के जन्म का कोई रिकॉर्ड नहीं मिला, पासपोर्ट कार्यालय ने दिल्ली HC को बताया",
-     "सौरभ दास ने जिसे बताया अपना पिता वह पासपोर्ट ऑफिस को नहीं मिला: हाईकोर्ट में RPO | उनके जन्मस्थान व माता-पिता की जानकारी में भी अंतर: रिपोर्ट | Inshorts"
+     "4 militancy victims, one Partition sufferer nominated to J&K assembly",
+     "J&K LG Manoj Sinha’s MLA Nominations Raise Serious Questions over Democracy, Constitutional Propriety"
     ]
    },
    {
-    "q": "saurav das inconsistent parentage records",
+    "q": "white",
+    "traffic": "200+",
+    "news": [
+     "Who will see a White Christmas? Map shows where snow is most likely",
+     "Christmas 2026 could be one of the least snowy in more than 20 years"
+    ]
+   },
+   {
+    "q": "god emperor doom",
+    "traffic": "100+",
+    "news": [
+     "Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks",
+     "It’s a Bad Time to Be an MCU Fanboy Who Bet on the Franchise on Polymarket"
+    ]
+   },
+   {
+    "q": "secret wars movie",
+    "traffic": "200+",
+    "news": [
+     "Two Cast Members Reportedly Added to AVENGERS: SECRET WARS That Fans Have Been Hoping to See Return",
+     "‘The Hunt for Gollum’ movie to clash with ‘Avengers: Secret Wars’ at box office in 2027"
+    ]
+   },
+   {
+    "q": "quinten timber",
+    "traffic": "100+",
+    "news": [
+     "Matchwinner Timber is goud waard voor Crystal Palace in League Cup",
+     "Quinten Timber loodst Crystal Palace naar halve finales League Cup"
+    ]
+   },
+   {
+    "q": "doomsday post credit scene",
     "traffic": "500+",
     "news": [
-     "Fresh trouble for Saurav Das as Chennai passport office flags 'contradictory' birthplace details | India News",
-     "Delhi HC seeks details of FIR against Saurav Das, if available"
+     "‘Avengers: Doomsday’ has a post-credits scene. Not everyone gets to watch it in theatres",
+     "‘Avengers: Doomsday’ Has A Post-Credits Scene Only In ‘Infinity Vision’"
+    ]
+   },
+   {
+    "q": "víctor muñoz",
+    "traffic": "200+",
+    "news": [
+     "Liverpool 4-2 Bournemouth: Muñoz y Nyoni dan mucho que pensar a Iraola",
+     "«¡Es un sueño porque todavía no tengo ningún título!»: Mamardashvili habla del reto mental de ser suplente de Alisson Becker en el Liverpool"
+    ]
+   },
+   {
+    "q": "cloud",
+    "traffic": "100+",
+    "news": [
+     "Oracle Sits on an AI Knife-Edge",
+     "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion"
+    ]
+   },
+   {
+    "q": "psv vs vitesse",
+    "traffic": "100+",
+    "news": [
+     "Sam Lammers scores for PSV for first time in nearly seven years as they cruise through in the cup",
+     "6 Minuten reichen zum Sieg! PSV lässt Vitesse absolut keine Chance | PSV Eindhoven - Vitesse Arnheim"
     ]
    }
   ]
@@ -340,158 +349,6 @@
   "selfhosted": "HTTP 403",
   "sysadmin": "HTTP 403"
  },
- "hn": [
-  {
-   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-   "score": 541,
-   "comments": 110
-  },
-  {
-   "title": "I don't want to brag but I solved cell phones in the classroom",
-   "score": 151,
-   "comments": 60
-  },
-  {
-   "title": "Researcher releases iOS zero-day after no response from Apple",
-   "score": 2074,
-   "comments": 1054
-  },
-  {
-   "title": "AI attack tools are making margin calls on tech debt",
-   "score": 149,
-   "comments": 95
-  },
-  {
-   "title": "OpenPilot 1.0",
-   "score": 785,
-   "comments": 297
-  },
-  {
-   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-   "score": 366,
-   "comments": 103
-  },
-  {
-   "title": "Gemini Decision 2",
-   "score": 369,
-   "comments": 105
-  },
-  {
-   "title": "Way faster lossless compression with LLMs",
-   "score": 112,
-   "comments": 39
-  },
-  {
-   "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
-   "score": 32,
-   "comments": 6
-  },
-  {
-   "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-   "score": 50,
-   "comments": 16
-  },
-  {
-   "title": "The 'magical' Shell history: Atuin",
-   "score": 37,
-   "comments": 14
-  },
-  {
-   "title": "We call upon Congress to protect open source and open-weight A.I.",
-   "score": 685,
-   "comments": 246
-  },
-  {
-   "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-   "score": 29,
-   "comments": 10
-  },
-  {
-   "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-   "score": 97,
-   "comments": 70
-  },
-  {
-   "title": "Go Contributions in the LLM Era",
-   "score": 403,
-   "comments": 139
-  },
-  {
-   "title": "New Number Theory Results",
-   "score": 6,
-   "comments": 0
-  },
-  {
-   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-   "score": 204,
-   "comments": 114
-  },
-  {
-   "title": "AI was cheap until we couldn't work without it",
-   "score": 193,
-   "comments": 238
-  },
-  {
-   "title": "ZRuby: A Ruby Implementation in Zig",
-   "score": 244,
-   "comments": 41
-  },
-  {
-   "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-   "score": 118,
-   "comments": 54
-  },
-  {
-   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-   "score": 317,
-   "comments": 261
-  },
-  {
-   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-   "score": 169,
-   "comments": 50
-  },
-  {
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "score": 101,
-   "comments": 99
-  },
-  {
-   "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-   "score": 50,
-   "comments": 51
-  },
-  {
-   "title": "Statement on Blacklight Findings",
-   "score": 97,
-   "comments": 27
-  },
-  {
-   "title": "Reverse Engineering an USB mouse (2024)",
-   "score": 33,
-   "comments": 10
-  },
-  {
-   "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-   "score": 161,
-   "comments": 39
-  },
-  {
-   "title": "Sprites 2",
-   "score": 137,
-   "comments": 86
-  },
-  {
-   "title": "Owl attacks persist outside Boston, despite capture of top suspect",
-   "score": 175,
-   "comments": 123
-  },
-  {
-   "title": "Why scientists can't recreate the sound of Stradivarius violins",
-   "score": 103,
-   "comments": 183
-  }
- ],
  "questions": {
   "ai agents": [
    "how to ai agents work",
@@ -517,15 +374,15 @@
    "is it safe to use ai agents",
    "is ai safe",
    "is ai harmful",
-   "best ai agents",
    "best ai agents for personal use",
+   "best ai agents",
    "best ai agents for small business",
    "best ai agents for business",
    "best ai agents for coding",
    "best ai agents reddit",
    "best ai agents for stock trading",
-   "best ai agents right now",
    "best ai agents free",
+   "best ai agents right now",
    "best ai agents for personal assistant",
    "why is ai agent",
    "why ai agents are used",
@@ -579,8 +436,8 @@
    "best chatgpt prompts",
    "best chatgpt app",
    "best chatgpt model for image generation",
-   "best chatgpt prompts for image editing",
    "best chatgpt model for coding",
+   "best chatgpt prompts for image editing",
    "best chatgpt",
    "best chatgpt model for writing",
    "best chatgpt image prompts",
@@ -588,9 +445,9 @@
    "why is chatgpt so slow",
    "why is chatgpt so slow today",
    "why is chatgpt bad",
-   "why is chatgpt not working on my phone",
-   "why is chatgpt so slow right now",
    "why is chatgpt bad for the environment",
+   "why is chatgpt so slow right now",
+   "why is chatgpt not working on my phone",
    "why is chatgpt slow",
    "why is chatgpt down",
    "why is chatgpt not loading",
@@ -642,8 +499,8 @@
    "best claude model for coding",
    "best claude widgets",
    "best claude model for writing",
-   "best claude connectors",
    "best claude model for creative writing",
+   "best claude connectors",
    "best claude mods",
    "best claude code plugins",
    "why is claude better than chatgpt",
@@ -653,9 +510,9 @@
    "why is claude taking so long",
    "why is claude code so good",
    "why is claude so good",
-   "why is claude slower than chatgpt",
    "why is claude only for 18+",
    "why is claude so expensive",
+   "why is claude slower than chatgpt",
    "can i claude code from my phone",
    "can i claude code for free",
    "can i claude",
@@ -741,8 +598,8 @@
    "best vibe coding app",
    "best vibe coding ai",
    "best vibe coding",
+   "best vibe coding course",
    "best vibe coding website builder",
-   "best vibe coding courses",
    "best vibe coding projects",
    "best vibe coding platform for mobile apps",
    "best vibe coding app builder",
@@ -809,14 +666,14 @@
    "best bitcoin miner app",
    "why is bitcoin dropping",
    "why is bitcoin down so much",
-   "why is bitcoin falling",
-   "why is bitcoin going down",
-   "why is bitcoin so low",
-   "why is bitcoin down today",
+   "why is bitcoin down",
    "why is bitcoin crashing",
+   "why is bitcoin going down",
+   "why is bitcoin down today",
    "why is bitcoin dropping so much",
+   "why is bitcoin so low",
    "why is bitcoin worth so much",
-   "why is bitcoin going up",
+   "why is bitcoin dropping today",
    "can i bitcoin mine on my pc",
    "can i bitcoin mine",
    "can i bitcoin mine for free",
@@ -874,10 +731,10 @@
    "why is crypto down today",
    "why is crypto down so much",
    "why is crypto up today",
-   "why is crypto going down",
    "why is crypto crashing right now",
    "why is crypto going up today",
    "why is crypto crashing today",
+   "why is crypto going down",
    "why is crypto dropping",
    "can i crypto mine on my phone",
    "can i crypto mine on my pc",
@@ -1000,9 +857,9 @@
    "can i start a business while in chapter 7",
    "can i start a business",
    "can i start a business with 10k",
-   "can i start a business in another state",
    "can i start a business without a degree",
-   "can i start a business on h1b"
+   "can i start a business on h1b",
+   "can i start a business in another state"
   ],
   "small business ai": [
    "how to start a small ai business",
@@ -1075,8 +932,8 @@
    "why is automatic transmission more expensive",
    "can i automate emails in outlook",
    "can i automate job applications",
-   "can i automate emails in gmail",
    "can i automate whatsapp messages",
+   "can i automate emails in gmail",
    "can i automate fishing in wow forever",
    "can i automate teams messages",
    "can i automate day trading",
@@ -1126,23 +983,23 @@
    "best cloud islands pokopia",
    "best cloud backup for personal use",
    "why is cloud gaming so laggy",
-   "why is cloudflare stock up today",
    "why is cloud in kingdom hearts",
    "why is cloudflare blocking me",
    "why is cloud gaming not working",
    "why is cloud in final fantasy resonance",
-   "why is cloud gaming limited",
    "why is cloudflare verification not working",
+   "why is cloud gaming limited",
    "why is cloud and willis calling me",
    "why is cloudflare not working",
+   "why is cloudflare down",
    "can i cloud game gta 6",
    "can i cloud stream gta 6",
    "can i cloud play gta 6 on pc",
    "can i cloud play gta 6 on xbox one",
    "can i cloud play gta 6 on my phone",
    "can i cloud game gta 6 on my pc",
-   "can i cloud game on my phone",
    "can i cloud play gta 5",
+   "can i cloud game on my phone",
    "can i cloud play gta 6 on my pc",
    "can i cloud game gta 6 on xbox"
   ],
@@ -1232,16 +1089,16 @@
    "is safe to work cybersecurity",
    "dangers of cyber security",
    "do and don'ts of cyber security",
-   "best cybersecurity stocks",
    "best cybersecurity etf",
+   "best cybersecurity stocks",
    "best cybersecurity certifications",
-   "best cybersecurity stocks to buy now",
    "best cybersecurity companies",
    "best cybersecurity schools",
    "best cybersecurity programs",
    "best cybersecurity podcasts",
    "best cybersecurity companies to work for",
    "best cybersecurity colleges",
+   "best cybersecurity masters programs",
    "why is cybersecurity important",
    "why is cybersecurity important in today's digital world",
    "why is cybersecurity stocks down today",
@@ -1266,7 +1123,7 @@
  },
  "instagram": {
   "account": {
-   "followers_count": 131,
+   "followers_count": 130,
    "media_count": 105,
    "id": "39034032119578763"
   },

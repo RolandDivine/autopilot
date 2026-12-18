@@ -70,7 +70,7 @@ def ts(t):
     return f"{int(t//3600)}:{int(t%3600//60):02d}:{t%60:05.2f}"
 ass = ["[Script Info]", "PlayResX: 1080", "PlayResY: 1920", "", "[V4+ Styles]",
        "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginV",
-       "Style: C,Montserrat Black,104,&H00FFFFFF,&H00000000,&H64000000,1,1,7,4,5,0", "", "[Events]",
+       "Style: C,Montserrat Black,128,&H00FFFFFF,&H00000000,&H64000000,1,1,7,4,5,0", "", "[Events]",
        "Format: Layer, Start, End, Style, Text"]
 t = 0.0
 for b, d in zip(spec["beats"], beats):

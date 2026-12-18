@@ -20,7 +20,7 @@ jobs:
         with: {sparse-checkout: "scripts\nassets/stills", sparse-checkout-cone-mode: false}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers==0.35.1 "transformers==4.56.2" accelerate sentencepiece imageio imageio-ffmpeg safetensors
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers==0.35.1 "transformers==4.56.2" accelerate sentencepiece protobuf imageio imageio-ffmpeg safetensors
       - env:
           PROMPT: ${{ inputs.prompt }}
           IMAGE: ${{ inputs.image }}

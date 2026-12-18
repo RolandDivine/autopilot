@@ -98,6 +98,15 @@
         "Magazine sent 📘",
         "In your DMs now 📬"
       ]
+    },
+    "FREE": {
+      "video": "I made this whole video with free AI",
+      "dm": "Hey {name}! The free AI video setup 🎬\n\n1️⃣ Make the first frame with any AI image tool (a clear, well-lit shot, vertical 9:16).\n2️⃣ Animate it with an open video model from Hugging Face (I use LTX-Video, 2B distilled). It runs on GitHub's free computers, about 10 minutes per 2-second clip.\n3️⃣ Voice: Kokoro, a free open text-to-speech model.\n4️⃣ Music: MusicGen, a free open music model.\n5️⃣ Stitch it with ffmpeg: slow the clips, add bold captions, mix the music low under the voice.\n\nLabel AI video as AI when you post. Want my prompt formula? Reply PROMPT.",
+      "comment_replies": [
+        "Sent! Check your DMs 📩",
+        "Setup sent 🎬",
+        "In your DMs now 📬"
+      ]
     }
   }
 }

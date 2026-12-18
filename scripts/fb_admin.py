@@ -5,6 +5,7 @@
   {"op": "info", "about": "...", "description": "...", "website": "..."}
   {"op": "picture", "path": "assets/facebook/profile.jpg"}
   {"op": "cover", "path": "assets/facebook/cover.jpg"}
+  {"op": "insights", "days": 30}                       read-only: followers, page metrics, recent posts with reactions
   {"op": "name", "name": "..."}                        Meta usually only allows this in the app
 """
 import json
@@ -46,6 +47,43 @@ def run(c, o):
     if op == "reels":
         d = c._req("GET", f"{c.page_id}/video_reels", params={"fields": "id,description,created_time,status", "limit": 100})
         return [(v["id"], v.get("created_time"), (v.get("description") or "")[:60], v.get("status", {}).get("video_status")) for v in d.get("data", [])]
+    if op == "insights":
+        days = int(o.get("days", 30))
+        out = {"page": c._req("GET", c.page_id, params={"fields": "name,fan_count,followers_count"})}
+        metrics = ["page_media_view", "page_total_media_view_unique", "page_post_engagements", "page_follows",
+                   "page_daily_follows_unique", "page_video_views", "page_views_total", "page_impressions", "page_impressions_unique"]
+        for m in metrics:  # one at a time: Meta retires metrics often, so a refusal is just reported
+            try:
+                d = c._req("GET", f"{c.page_id}/insights", params={"metric": m, "period": "day", "since": f"-{days}days"})
+                vals = [v.get("value") for item in d.get("data", []) for v in item.get("values", [])]
+                nums = [v for v in vals if isinstance(v, (int, float))]
+                out[m] = {"days": len(vals), "sum": sum(nums)}
+            except Exception as e:  # noqa: BLE001
+                out[m] = f"unavailable: {str(e)[:90]}"
+        try:
+            posts = c._req("GET", f"{c.page_id}/posts", params={
+                "fields": "created_time,message,permalink_url,reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0),shares",
+                "limit": 40})
+            out["posts"] = [(p.get("created_time", "")[:10], (p.get("message") or "")[:50],
+                             p.get("reactions", {}).get("summary", {}).get("total_count"),
+                             p.get("comments", {}).get("summary", {}).get("total_count"),
+                             p.get("shares", {}).get("count")) for p in posts.get("data", [])]
+        except Exception as e:  # noqa: BLE001
+            out["posts"] = f"unavailable: {str(e)[:120]}"
+        try:
+            reels = c._req("GET", f"{c.page_id}/video_reels", params={"fields": "id,created_time,description,post_id", "limit": 40})
+            rows = []
+            for v in reels.get("data", []):
+                try:
+                    i = c._req("GET", f"{v['id']}/video_insights", params={"metric": "blue_reels_play_count,post_video_avg_time_watched"})
+                    m = {x["name"]: (x.get("values") or [{}])[0].get("value") for x in i.get("data", [])}
+                except Exception as e:  # noqa: BLE001
+                    m = f"n/a {str(e)[:40]}"
+                rows.append((v.get("created_time", "")[:10], (v.get("description") or "")[:40], m))
+            out["reels"] = rows
+        except Exception as e:  # noqa: BLE001
+            out["reels"] = f"unavailable: {str(e)[:120]}"
+        return out
     if op == "name":
         return c._req("POST", c.page_id, data={"name": o["name"]})
     raise ValueError(f"unknown op {op}")

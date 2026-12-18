@@ -273,3 +273,9 @@ REELS = {
     ("Comment: are you moving, or building?", ("cta", "MOVE OR BUILD?", "Tell Kobo in the comments"), [0], Y),
 ]},
 }
+
+try:
+    from .howto import HOWTO
+    REELS.update(HOWTO)
+except ImportError:
+    pass

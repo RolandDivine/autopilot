@@ -122,12 +122,23 @@ def cta(word, sub):
     return (f"<div class=pill data-in='.2' data-pulse='.8' style='top:900px;opacity:0'>{word}</div>" + lab(540, 1030, sub, .5, GREY))
 
 
+def step(n, total, title, sub="", c=GRN):
+    """How-to step card: numbered badge that draws in, big action line, small hint, progress dots."""
+    dots = "".join(f"<div style='position:absolute;left:{540 + (i - (total - 1) / 2) * 56 - 12}px;top:1140px;width:24px;height:24px;border-radius:50%;"
+                   f"background:{c if i < n else '#3a3a42'}'></div>" for i in range(total))
+    return ("<svg>" + ln("M540 560 m-130 0 a130 130 0 1 0 260 0 a130 130 0 1 0 -260 0", .05, .7, c, 8) + "</svg>"
+            + f"<div class=big data-in='.25' style='left:540px;top:490px;color:{c};opacity:0;font-size:150px'>{n}</div>"
+            + f"<div data-in='.4' style='position:absolute;left:90px;right:90px;top:790px;text-align:center;font:800 62px/1.15 Jakarta;color:#fff;opacity:0'>{title}</div>"
+            + (f"<div data-in='.7' style='position:absolute;left:120px;right:120px;top:990px;text-align:center;font:500 38px/1.3 Jakarta;color:#a8a8b0;opacity:0'>{sub}</div>" if sub else "")
+            + f"<div data-in='.3' style='opacity:0'>{dots}</div>")
+
+
 def visual(v):
     """Turn a compact tuple into scene dict fields."""
     kind, *a = v
     if kind == "3d":
         return {"three": a[0], "html": lab(540, 220, a[1], .4, a[2] if len(a) > 2 else Y) if len(a) > 1 else ""}
-    f = {"icon": icon, "count": count, "curve": curve, "compare": compare, "stamp": stamp, "list": checklist, "cta": cta}[kind]
+    f = {"icon": icon, "count": count, "curve": curve, "compare": compare, "stamp": stamp, "list": checklist, "cta": cta, "step": step}[kind]
     return {"html": f(*a)}
 
 

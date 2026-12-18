@@ -1,0 +1,12 @@
+{"voice": "am_michael", "speed": 1.08,
+ "music": "dark cinematic electronic beat, 100 bpm, pulsing synth bass, tense and modern, no vocals",
+ "beats": [
+  {"text": "I made this whole video with free AI.", "clip": "assets/ai-clips/dev-night-i2v.mp4", "key": ["free", "AI"]},
+  {"text": "No camera. No editor. No paid video tools.", "clip": "assets/ai-clips/test-lagos.mp4", "key": ["No"]},
+  {"text": "Every moving shot came from an open model on Hugging Face.", "clip": "assets/ai-clips/phone-i2v.mp4", "key": ["open", "Hugging", "Face"]},
+  {"text": "And it ran on GitHub's free computers.", "clip": "assets/stills/dev-night.jpg", "key": ["GitHub's", "free"]},
+  {"text": "Even this voice and this music are free AI.", "clip": "assets/ai-clips/test-lagos.mp4", "key": ["voice", "music"]},
+  {"text": "Step one: make the first frame with any AI image tool.", "clip": "assets/stills/phone-dusk.jpg", "key": ["one"]},
+  {"text": "Step two: an open video model brings it to life.", "clip": "assets/ai-clips/dev-night-i2v.mp4", "key": ["two", "life"]},
+  {"text": "Comment FREE, and I'll send you the exact setup.", "clip": "assets/ai-clips/phone-i2v.mp4", "key": ["FREE"]}
+ ]}

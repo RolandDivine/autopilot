@@ -1,0 +1,23 @@
+name: ai-reel
+# Compose a Reel from free AI parts (Kokoro voice, MusicGen music, AI clips, pop captions). See scripts/compose_ai_reel.py.
+on:
+  workflow_dispatch:
+    inputs:
+      name: {required: true, type: string}
+permissions:
+  contents: write
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "scripts\nconfig/ai-reels\nassets/ai-clips\nassets/stills", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg espeak-ng fonts-montserrat && fc-list | grep -i "montserrat black" | head -1
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "kokoro>=0.9.4" soundfile "transformers==4.56.2" numpy
+      - run: python scripts/compose_ai_reel.py "${{ inputs.name }}"
+      - run: |
+          git config user.name autopilot && git config user.email autopilot@users.noreply.github.com
+          git add --sparse assets/reels && git commit -m "ai-reel: ${{ inputs.name }}" && git pull --rebase -q && git push

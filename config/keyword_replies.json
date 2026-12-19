@@ -107,6 +107,15 @@
         "Setup sent 🎬",
         "In your DMs now 📬"
       ]
+    },
+    "WRAPPED": {
+      "video": "Make your own life Wrapped with AI",
+      "dm": "Hey {name}! Your Life Wrapped prompt 🎁\n\nFirst, list 10 real moments from your year (wins AND losses). Then paste this into ChatGPT, Claude or Gemini:\n\n\"Here are 10 moments from my year: [paste]. Make my 2026 Wrapped, Spotify-style, one short line each:\n1. My top 5 wins\n2. The month I grew the most, and why\n3. My most-used excuse\n4. One word for my year\n5. My theme for 2027, with 3 small actions to start in January\nBe honest, not nice. Point out patterns I might not see.\"\n\nThen turn each line into a slide (Canva works) and post your own Wrapped. Tag me, I want to see it 👀\n\nTip: don't paste anything private you wouldn't want stored.",
+      "comment_replies": [
+        "Sent! Check your DMs 🎁",
+        "Prompt sent 📩",
+        "In your DMs now 📬"
+      ]
     }
   }
 }

@@ -127,6 +127,11 @@ class LinkedInClient:
             "lifecycleState": "PUBLISHED",
             "isReshareDisabledByAuthor": False,
         }
+        paths = media_path.split() if media_path else []
+        if len(paths) > 1:  # several photos -> multi-image post
+            body["content"] = {"multiImage": {"images": [
+                {"id": self._upload("images", p), "altText": os.path.basename(p).rsplit(".", 1)[0]} for p in paths[:20]]}}
+            media_path = None
         if media_path:
             ext = os.path.splitext(media_path)[1].lower()
             kind = {".pdf": "documents", ".mp4": "videos"}.get(ext, "images")

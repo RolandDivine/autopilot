@@ -1,0 +1,34 @@
+name: linkedin-comment
+
+# Comment on a LinkedIn post as Roland.
+on:
+  workflow_dispatch:
+    inputs:
+      post:
+        description: "Post URN, e.g. urn:li:ugcPost:123"
+        required: true
+        type: string
+      text:
+        description: "Comment text"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  comment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scripts/li_comment.py
+        env:
+          POST: ${{ inputs.post }}
+          TEXT: ${{ inputs.text }}
+          LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}

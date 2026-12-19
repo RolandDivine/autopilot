@@ -51,7 +51,8 @@ def run(c, o):
         for edge in ("videos", "video_reels"):
             d = c._req("GET", f"{c.page_id}/{edge}", params={"fields": "id,description,created_time", "limit": 100})
             out += [{"id": v["id"], "date": (v.get("created_time") or "")[:10], "desc": (v.get("description") or "")[:120], "edge": edge} for v in d.get("data", [])]
-        print("::notice title=fb videos::" + json.dumps(out, ensure_ascii=False))
+        for v in out:
+            print("FBV " + json.dumps(v, ensure_ascii=False))
         return len(out)
     if op == "video_thumb":
         with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), o["path"]), "rb") as f:

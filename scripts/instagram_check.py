@@ -40,7 +40,7 @@ def top_reels():
             v = {i["name"]: i["values"][0]["value"] for i in ins}
         except Exception as e:  # noqa: BLE001
             v = {"err": str(e)[:80]}
-        rows.append((v.get("views", 0), m["timestamp"][:10], (m.get("caption") or "")[:160].replace("\n", " "), v, m["permalink"], m["id"]))
+        rows.append((v.get("views", 0), m["timestamp"], (m.get("caption") or "")[:160].replace("\n", " "), v, m["permalink"], m["id"]))
     for r in sorted(rows, key=lambda r: -(r[0] or 0)):
         print("REEL", json.dumps(r, ensure_ascii=False))
 

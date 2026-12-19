@@ -152,8 +152,12 @@ class LinkedInClient:
             return
         enc = urllib.parse.quote(post_urn, safe="")
         body = {"actor": self.author, "object": post_urn, "message": {"text": text}}
-        self._check(self.s.post(f"{self.base}/rest/socialActions/{enc}/comments", data=json.dumps(body), timeout=30),
-                    "first comment")
+        r = self.s.post(f"{self.base}/rest/socialActions/{enc}/comments", data=json.dumps(body), timeout=30)
+        if r.status_code == 403:  # /rest needs the partner API; the v2 endpoint works with w_member_social
+            r = requests.post(f"{self.base}/v2/socialActions/{enc}/comments", data=json.dumps(body), timeout=30,
+                              headers={"Authorization": self.s.headers["Authorization"],
+                                       "Content-Type": "application/json", "X-Restli-Protocol-Version": "2.0.0"})
+        self._check(r, "first comment")
 
     @staticmethod
     def url(post_urn):

@@ -30,7 +30,7 @@ show("audience country", lambda: c._req("get", f"{c.user_id}/insights", params={
 
 def top_reels():
     """Roland, 7 Nov 2026: rank recent Reels by views (to pick what to repost on TikTok)."""
-    media = c._req("get", f"{c.user_id}/media", params={"fields": "id,timestamp,media_product_type,permalink,caption", "limit": 60}).get("data", [])
+    media = c._req("get", f"{c.user_id}/media", params={"fields": "id,timestamp,media_product_type,permalink,caption", "limit": 100}).get("data", [])
     rows = []
     for m in media:
         if m.get("media_product_type") != "REELS":
@@ -40,7 +40,7 @@ def top_reels():
             v = {i["name"]: i["values"][0]["value"] for i in ins}
         except Exception as e:  # noqa: BLE001
             v = {"err": str(e)[:80]}
-        rows.append((v.get("views", 0), m["timestamp"][:10], (m.get("caption") or "")[:60].replace("\n", " "), v, m["permalink"]))
+        rows.append((v.get("views", 0), m["timestamp"][:10], (m.get("caption") or "")[:160].replace("\n", " "), v, m["permalink"], m["id"]))
     for r in sorted(rows, key=lambda r: -(r[0] or 0)):
         print("REEL", json.dumps(r, ensure_ascii=False))
 

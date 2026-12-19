@@ -116,6 +116,51 @@
         "Prompt sent 📩",
         "In your DMs now 📬"
       ]
+    },
+    "ASTRA": {
+      "video": "GPT-6.3 Astra test prompts",
+      "dm": "Hey {name}! 10 prompts to test GPT-6.3 Astra 🧠\n\nWhere to find it: paid ChatGPT plans, in Work or Codex (not the normal chat picker). Free plans don't have it.\n\n1. \"Here's a 2-minute voice note [attach]. Summarise it and list every action item with a deadline.\"\n2. \"Watch this screen recording [attach] and write step-by-step instructions for a new hire.\"\n3. \"Turn this messy spreadsheet into a one-page summary with 3 charts.\"\n4. \"Design a landing page for [idea]. Ask me 5 questions first.\"\n5. \"Review this contract [paste] and flag anything unusual in plain English.\"\n6. \"Build a 30-day study plan for [skill], 45 minutes a day.\"\n7. \"Find the weakest argument in my pitch [paste] and fix it.\"\n8. \"Compare these 3 options [paste] in a table with pros, cons and costs.\"\n9. \"Rewrite this email to be shorter and warmer [paste].\"\n10. \"Work on this until it's done: research [topic] and give me a sourced 1-page brief.\"\n\nAlways check facts and numbers yourself.",
+      "comment_replies": [
+        "Sent! Check your DMs 📩",
+        "Just sent it 📩",
+        "In your DMs now 📬"
+      ]
+    },
+    "BANANA": {
+      "video": "Nano Banana 3 edit prompts",
+      "dm": "Hey {name}! Nano Banana 3 edit prompts 🍌 (free in the Gemini app, 18+)\n\nSelect the object first, then type:\n1. \"Remove this and fill the background naturally.\"\n2. \"Change the sky to golden hour, keep everything else the same.\"\n3. \"Replace this sign with a plain wall.\"\n4. \"Make this shirt navy blue.\"\n5. \"Put this product on a white background, soft shadow.\"\n6. \"Split this photo into layers.\"\n7. \"Give me this object on a transparent background.\"\n\nTip: one change per message gives cleaner results. Only edit photos you have the right to use.",
+      "comment_replies": [
+        "Sent! Check your DMs 📩",
+        "Just sent it 📩",
+        "In your DMs now 📬"
+      ]
+    },
+    "XMAS": {
+      "video": "AI family Christmas photo prompts",
+      "dm": "Hey {name}! Christmas photo prompt pack 🎄\n\nUpload one clear photo of each person (only people who said yes), then paste:\n\n\"Put these people together in front of a cozy Christmas tree. Matching red sweaters, warm fairy lights, natural smiles, soft evening light. Keep their real faces and skin tones exactly. Photorealistic, 4:5.\"\n\nVariations:\n• \"Same people, snowy cabin porch, hot chocolate mugs.\"\n• \"Same people, matching green pajamas, opening gifts.\"\n• \"Same people, city Christmas market at night.\"\n\nFixes (one at a time): brighter / closer together / add snow outside / make it look like a film photo.\n\nMerry Christmas! 🎁",
+      "comment_replies": [
+        "Sent! Check your DMs 📩",
+        "Just sent it 📩",
+        "In your DMs now 📬"
+      ]
+    },
+    "AGENT": {
+      "video": "AI agent setup",
+      "dm": "Hey {name}! Your first AI agent, step by step 🤖\n\n1️⃣ Pick one boring weekly task (e.g. \"every Monday, find 3 news stories about my industry and email me a summary\").\n2️⃣ Open an assistant that can run tasks for you (ChatGPT, Claude and Gemini all offer agent or scheduled-task features on some plans; check yours).\n3️⃣ Write the goal, the sources it may use and the format you want.\n4️⃣ Connect only the tools it needs. Never give it passwords or payment access.\n5️⃣ Tell it: \"Ask me before sending, buying or deleting anything.\"\n6️⃣ Review the first 3 runs closely, then adjust.\n\nAgents make mistakes. Check its work before you trust it.",
+      "comment_replies": [
+        "Sent! Check your DMs 📩",
+        "Just sent it 📩",
+        "In your DMs now 📬"
+      ]
+    },
+    "2027": {
+      "video": "2027 career checklist",
+      "dm": "Hey {name}! Your 2027 career checklist 📋\n\n☐ Pick ONE AI tool for your job and use it daily for 30 days.\n☐ List 5 tasks you do every week. Mark which AI could draft, and which need you.\n☐ Write down what only you know: clients, context, judgement calls.\n☐ Show your work: post one lesson a week (LinkedIn works).\n☐ Learn to check AI output: facts, numbers, tone.\n☐ Talk to your manager about which tasks change first.\n\nWhat AI's builders said this month: Jared Kaplan (Anthropic) told Nature almost every major 2027 discovery will involve AI; Jack Clark said next year will feel like 10x this year; Dario Amodei called next year highly uncertain. Forecasters disagree, so plan for change, not panic.",
+      "comment_replies": [
+        "Sent! Check your DMs 📩",
+        "Just sent it 📩",
+        "In your DMs now 📬"
+      ]
     }
   }
 }

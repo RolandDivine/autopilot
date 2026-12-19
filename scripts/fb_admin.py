@@ -6,6 +6,8 @@
   {"op": "picture", "path": "assets/facebook/profile.jpg"}
   {"op": "cover", "path": "assets/facebook/cover.jpg"}
   {"op": "insights", "days": 30}                       read-only: followers, page metrics, recent posts with reactions
+  {"op": "videos"}                                     read-only: Page videos and Reels (id, date, description start)
+  {"op": "video_thumb", "id": "<video id>", "path": "assets/covers/x.jpg"}   set a posted video's thumbnail
   {"op": "name", "name": "..."}                        Meta usually only allows this in the app
 """
 import json
@@ -44,6 +46,16 @@ def run(c, o):
     if op == "cover":
         photo = c._req("POST", f"{c.page_id}/photos", data={"url": url(o["path"]), "published": "false"})
         return c._req("POST", c.page_id, data={"cover": photo["id"], "no_feed_story": "true"})
+    if op == "videos":
+        out = []
+        for edge in ("videos", "video_reels"):
+            d = c._req("GET", f"{c.page_id}/{edge}", params={"fields": "id,description,created_time", "limit": 100})
+            out += [{"id": v["id"], "date": (v.get("created_time") or "")[:10], "desc": (v.get("description") or "")[:120], "edge": edge} for v in d.get("data", [])]
+        print("::notice title=fb videos::" + json.dumps(out, ensure_ascii=False))
+        return len(out)
+    if op == "video_thumb":
+        with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), o["path"]), "rb") as f:
+            return c._req("POST", f"{o['id']}/thumbnails", files={"source": f}, data={"is_preferred": "true"})
     if op == "reels":
         d = c._req("GET", f"{c.page_id}/video_reels", params={"fields": "id,description,created_time,status", "limit": 100})
         return [(v["id"], v.get("created_time"), (v.get("description") or "")[:60], v.get("status", {}).get("video_status")) for v in d.get("data", [])]

@@ -19,6 +19,7 @@ jobs:
           sparse-checkout: |
             scripts
             autopilot
+            assets/covers
             secrets
             config.json
             requirements.txt

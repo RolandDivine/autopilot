@@ -8,6 +8,7 @@ so it never needs renewing by hand.
 Instagram fetches images from a public URL, and only JPEG is accepted. Images are served from
 raw.githubusercontent.com, so the repo must be public.
 """
+import json
 import datetime as dt
 import os
 import time
@@ -143,14 +144,30 @@ class InstagramClient:
             self._wait(cid)
         return self._publish(cid)
 
-    def publish_reel(self, video_url, caption, share_to_feed=True):
-        """MP4 video as a Reel (vertical 9:16). Returns (media_id, permalink)."""
+    def publish_reel(self, video_url, caption, share_to_feed=True, collaborators=None, thumb_offset=None,
+                     user_tags=None):
+        """MP4 video as a Reel (vertical 9:16). Returns (media_id, permalink).
+        collaborators: up to 3 usernames sent a Collab invite; user_tags: usernames tagged on the Reel;
+        thumb_offset: cover frame in ms. If Instagram refuses collaborators/tags, retry without them."""
         if self.dry_run:
             print("[dry-run] Instagram reel:", video_url, "caption:", caption[:120])
             return "DRYRUN", None
-        cid = self._req("post", f"{self.user_id}/media",
-                        data={"media_type": "REELS", "video_url": video_url, "caption": caption,
-                              "share_to_feed": "true" if share_to_feed else "false"})["id"]
+        data = {"media_type": "REELS", "video_url": video_url, "caption": caption,
+                "share_to_feed": "true" if share_to_feed else "false"}
+        if thumb_offset is not None:
+            data["thumb_offset"] = str(int(thumb_offset))
+        extra = {}
+        if collaborators:
+            extra["collaborators"] = json.dumps(list(collaborators)[:3])
+        if user_tags:
+            extra["user_tags"] = json.dumps([{"username": u} for u in user_tags])
+        try:
+            cid = self._req("post", f"{self.user_id}/media", data={**data, **extra})["id"]
+        except InstagramError as e:
+            if not extra:
+                raise
+            print(f"::warning title=collab/tags refused, posting without::{str(e)[:300]}")
+            cid = self._req("post", f"{self.user_id}/media", data=data)["id"]
         self._wait(cid, tries=90)  # video processing can take a few minutes
         mid = self._publish(cid)
         try:
@@ -158,6 +175,9 @@ class InstagramClient:
         except InstagramError:
             link = None
         return mid, link
+
+    def comment(self, media_id, text):
+        return self._req("post", f"{media_id}/comments", data={"message": text})
 
     def _media(self, data, alt=None):
         """Create a media container, with alt text when given (Roland, 21 Oct 2026: alt text is a search signal).

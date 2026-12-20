@@ -17,6 +17,10 @@ on:
         description: "Caption (posts and reels)"
         type: string
         default: ""
+      extras:
+        description: 'Reels only, JSON: {"collaborators":"user1 user2","user_tags":"user","thumb_ms":0,"first_comment":"..."}'
+        type: string
+        default: "{}"
 
 permissions:
   contents: read
@@ -37,5 +41,9 @@ jobs:
           KIND: ${{ inputs.kind }}
           PATHS: ${{ inputs.paths }}
           CAPTION: ${{ inputs.caption }}
+          COLLABORATORS: ${{ fromJSON(inputs.extras).collaborators }}
+          USER_TAGS: ${{ fromJSON(inputs.extras).user_tags }}
+          THUMB_MS: ${{ fromJSON(inputs.extras).thumb_ms }}
+          FIRST_COMMENT: ${{ fromJSON(inputs.extras).first_comment }}
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}

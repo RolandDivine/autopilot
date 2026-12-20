@@ -26,8 +26,16 @@ if os.environ.get("KIND", "stories") == "stories":
 elif os.environ.get("KIND") == "reel":
     for u in urls:
         try:
-            mid, link = c.publish_reel(u, os.environ.get("CAPTION", ""))
+            sp = lambda k: [v.lstrip("@") for v in os.environ.get(k, "").split() if v]
+            mid, link = c.publish_reel(u, os.environ.get("CAPTION", ""), collaborators=sp("COLLABORATORS"),
+                                       user_tags=sp("USER_TAGS"), thumb_offset=os.environ.get("THUMB_MS") or None)
             print(f"::notice title=reel published::{link or mid}")
+            if os.environ.get("FIRST_COMMENT"):
+                try:
+                    c.comment(mid, os.environ["FIRST_COMMENT"])
+                    print("::notice title=first comment posted::ok")
+                except Exception as e:
+                    print(f"::warning title=first comment failed::{str(e)[:300]}")
         except Exception as e:
             ok = False
             print(f"::error title=reel failed::{str(e)[:500]}".replace("\n", " "))

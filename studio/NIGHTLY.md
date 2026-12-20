@@ -11,6 +11,8 @@ if anything is >40 min late. No Claude session triggers or watches posting any m
 build does NOT dispatch post.yml/videos.yml except to post something it built for a time that has already passed.
 Token rules: keep the nightly run short. Build, check, commit, push, then stop. Don't read images unless you have to. Don't poll in loops. No chat messages unless something needs Roland.
 
+## STATUS (20 Dec 2026 nightly): nothing built; queue runs to 25 Dec (one AI Reel a day, 13:00 UTC). life-wrapped went to LinkedIn by hand on 19 Dec 17:46 UTC: do not re-post. Hand posts of 19-20 Dec added to Notion. drink-fits-2 is on YouTube only (no Instagram Reel run found); asked Roland. Next: build from 26 Dec, due by the 24 Dec nightly.
+
 ## STATUS (19 Dec 2026 nightly): nothing built. One AI how-to Reel a day is queued 20–25 Dec at 13:00 UTC (week-astra, banana, xmas, agent, future, hustle; 43–51 s, over the 30–40 s target). No slot/story files exist after 10 Nov: Roland dropped the old daily queue in Dec (AI-only content), so don't rebuild it from the crypto rules below. life-wrapped (19 Dec) failed on LinkedIn only (expired sign-in, since renewed); not re-posted, asked Roland. Next: build from 26 Dec.
 
 ## STATUS (7 Nov 2026 nightly): Mon 9 + Tue 10 built (studio/days/week46b.py). Mon: LinkedIn builder post (Autopilot double-post + claim-line fix, IG off), ex11 hallucination Reel 36 s 10:00 UTC, stories. Tue: IG carousel + LinkedIn PDF from the unused 5 Nov ai-agent-wallet X carousel (week 46 IG carousel 1 of 2), ex12 LLM Reel 39 s 10:00 UTC, stories. Next: Wed 11 + Thu 12 (Wed = AI/crypto explainer with Roland's take; Thu = native video clip). Reel bank next: ex13 CrowdStrike, ex16 business. Trend Reels on 9–10 Nov are already queued (07/13/19 UTC).

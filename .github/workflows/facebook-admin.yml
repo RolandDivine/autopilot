@@ -20,6 +20,7 @@ jobs:
             scripts
             autopilot
             assets/covers
+            assets/reels
             secrets
             config.json
             requirements.txt

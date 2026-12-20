@@ -52,6 +52,24 @@ def main():
     st = load_state()
     sent = 0
 
+    if MODE == "scan":  # where are the keyword DMs? counts only, no message text printed except keyword hits
+        for extra in [{}, {"folder": "inbox"}, {"folder": "other"}, {"folder": "requests"}, {"folder": "pending"}]:
+            try:
+                cv = c._req("get", f"{c.user_id}/conversations", params={"platform": "instagram", "fields": "id,updated_time", "limit": 50, **extra}).get("data", [])
+            except InstagramError as e:
+                print("scan", extra, "FAILED", str(e).split("access_token")[0][:200]); continue
+            hits = []
+            for x in cv[:50]:
+                try:
+                    ms = c._req("get", x["id"], params={"fields": "messages.limit(8){id,message,from,created_time}"}).get("messages", {}).get("data", [])
+                except InstagramError:
+                    continue
+                for m in ms:
+                    if re.search(r"wrap", m.get("message") or "", re.I):
+                        hits.append(((m.get("from") or {}).get("username"), (m.get("message") or "")[:30], m.get("created_time"), m["id"] in st["messages"]))
+            print("scan", extra, "conversations", len(cv), "newest", cv[0]["updated_time"] if cv else None, "wrap hits", hits)
+        return
+
     if MODE == "check":
         for label, path, params in [
             ("media", f"{c.user_id}/media", {"fields": "id,comments_count", "limit": 15}),

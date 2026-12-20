@@ -5,7 +5,7 @@ name: ig-keywords
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: "run | check | dry", required: false, default: "run"}
+      mode: {description: "run | check | dry | scan", required: false, default: "run"}
 
 permissions:
   contents: write

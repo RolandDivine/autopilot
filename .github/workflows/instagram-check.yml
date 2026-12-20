@@ -3,6 +3,8 @@ name: instagram-check
 # Confirms the Instagram token works. Posts nothing.
 on:
   workflow_dispatch:
+    inputs:
+      since: {description: "insights start date YYYY-MM-DD (max 30 days back)", required: false, default: ""}
 
 permissions:
   contents: read
@@ -30,4 +32,5 @@ jobs:
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           TOP: "1"
+          SINCE: ${{ inputs.since }}
           LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}

@@ -190,6 +190,21 @@ def run(o):
                                      "dimensions": "video", "sort": "-views", "maxResults": 50},
                   base="https://youtubeanalytics.googleapis.com/v2")
         say("analytics", {"columns": [h["name"] for h in r.get("columnHeaders", [])], "rows": r.get("rows", [])})
+    elif op == "channel_stats":  # read-only: lifetime totals + last N days for the channel, countries, age/gender
+        st = c.api("GET", "channels", {"part": "snippet,statistics", "mine": "true"})["items"][0]
+        end = dt.date.today(); start = end - dt.timedelta(days=int(o.get("days", 30)))
+        A = lambda **kw: c.api("GET", "reports", {"ids": "channel==MINE", "startDate": start.isoformat(), "endDate": end.isoformat(), **kw},
+                               base="https://youtubeanalytics.googleapis.com/v2").get("rows", [])
+        res = {"title": st["snippet"]["title"], "handle": st["snippet"].get("customUrl"), "id": CID, "stats": st["statistics"],
+               "period": [start.isoformat(), end.isoformat()]}
+        for k, kw in {"totals": {"metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,subscribersLost,likes"},
+                      "countries": {"metrics": "views", "dimensions": "country", "sort": "-views", "maxResults": 10},
+                      "age_gender": {"metrics": "viewerPercentage", "dimensions": "ageGroup,gender"}}.items():
+            try:
+                res[k] = A(**kw)
+            except Exception as e:
+                res[k] = f"unavailable: {str(e)[:150]}"
+        say("channel_stats", res)
     elif op == "list_comments":
         r = c.api("GET", "commentThreads", {"part": "snippet", "allThreadsRelatedToChannelId": CID, "maxResults": o.get("max", 50)})
         say("comments", [{"id": t["snippet"]["topLevelComment"]["id"], "video": t["snippet"]["videoId"],

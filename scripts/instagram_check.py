@@ -26,6 +26,7 @@ for m, extra in [("reach,views,accounts_engaged,total_interactions,profile_links
                  ("reach", {"breakdown": "media_product_type", "metric_type": "total_value"}),
                  ("reach", {"breakdown": "follow_type", "metric_type": "total_value"})]:
     show(f"insights {m} {extra.get('breakdown','')}".strip(), lambda m=m, extra=extra: c._req("get", f"{c.user_id}/insights", params={"metric": m, "period": "day", "since": os.environ.get("SINCE") or (dt.date.today() - dt.timedelta(days=7)).isoformat(), "until": os.environ.get("UNTIL") or dt.date.today().isoformat(), **extra}).get("data"))
+show("audience age gender", lambda: c._req("get", f"{c.user_id}/insights", params={"metric": "follower_demographics", "period": "lifetime", "metric_type": "total_value", "breakdown": "age,gender"}).get("data"))
 show("audience country", lambda: c._req("get", f"{c.user_id}/insights", params={"metric": "follower_demographics", "period": "lifetime", "metric_type": "total_value", "breakdown": "country"}).get("data"))
 
 def top_reels():

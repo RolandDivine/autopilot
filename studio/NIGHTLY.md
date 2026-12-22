@@ -11,6 +11,8 @@ if anything is >40 min late. No Claude session triggers or watches posting any m
 build does NOT dispatch post.yml/videos.yml except to post something it built for a time that has already passed.
 Token rules: keep the nightly run short. Build, check, commit, push, then stop. Don't read images unless you have to. Don't poll in loops. No chat messages unless something needs Roland.
 
+## STATUS (22 Dec 2026 nightly): nothing built; queue runs to 25 Dec (one AI Reel a day, 13:00 UTC). 22 Dec week-xmas posted to Instagram, YouTube and Facebook, no failures; Notion updated. Next: build from 26 Dec, due by the 24 Dec nightly.
+
 ## STATUS (21 Dec 2026 nightly): nothing built; queue still runs to 25 Dec (one AI Reel a day, 13:00 UTC). 20 Dec week-astra and 21 Dec week-banana both posted to Instagram, YouTube and Facebook, no failures; Notion updated. Next: build from 26 Dec, due by the 24 Dec nightly.
 
 ## STATUS (20 Dec 2026 nightly): nothing built; queue runs to 25 Dec (one AI Reel a day, 13:00 UTC). life-wrapped went to LinkedIn by hand on 19 Dec 17:46 UTC: do not re-post. Hand posts of 19-20 Dec added to Notion. drink-fits-2 is on YouTube only (no Instagram Reel run found); asked Roland. Next: build from 26 Dec, due by the 24 Dec nightly.

@@ -1,0 +1,76 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "music": "tense modern cinematic electronic beat, 100 bpm, pulsing synth bass, no vocals",
+ "beats": [
+  {
+   "text": "Five checks before any make-money-with-AI offer.",
+   "clip": "assets/gen/coin-siphon.jpg",
+   "key": [
+    "Five",
+    "AI"
+   ]
+  },
+  {
+   "text": "One wrong yes can empty your account.",
+   "clip": "assets/gen/coin-collapse.jpg",
+   "key": [
+    "empty"
+   ]
+  },
+  {
+   "text": "Check one: do they ask you to pay before you earn?",
+   "clip": "assets/gen/pig-phone.jpg",
+   "key": [
+    "one",
+    "pay"
+   ]
+  },
+  {
+   "text": "Check two: do they promise a fixed income? Nobody can.",
+   "clip": "assets/gen/chrome-hourglass.jpg",
+   "key": [
+    "two",
+    "Nobody"
+   ]
+  },
+  {
+   "text": "Check three: can you see real work, not just screenshots?",
+   "clip": "assets/gen/phone-glow.jpg",
+   "key": [
+    "three",
+    "real"
+   ]
+  },
+  {
+   "text": "Check four: can you find the real company and people behind it?",
+   "clip": "assets/gen/glass-house.jpg",
+   "key": [
+    "four"
+   ]
+  },
+  {
+   "text": "Check five: are they rushing you to decide today?",
+   "clip": "assets/gen/arrow-hourglass.png",
+   "key": [
+    "five",
+    "today"
+   ]
+  },
+  {
+   "text": "Fail two checks? Walk away.",
+   "clip": "assets/gen/fake-alert.png",
+   "key": [
+    "Walk",
+    "away"
+   ]
+  },
+  {
+   "text": "Comment MONEY for the full checklist, and send this to a friend who needs it.",
+   "clip": "assets/gen/circuit-lock.jpg",
+   "key": [
+    "MONEY"
+   ]
+  }
+ ]
+}

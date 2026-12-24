@@ -1,0 +1,75 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "music": "warm hopeful modern lo-fi electronic beat, 95 bpm, soft synth chords, light percussion, no vocals",
+ "beats": [
+  {
+   "text": "Fix your CV with free AI, in five steps.",
+   "clip": "assets/gen/job-envelope.png",
+   "key": [
+    "free",
+    "AI"
+   ]
+  },
+  {
+   "text": "Hearing nothing back? Your CV is missing their words.",
+   "clip": "assets/gen/hourglass-half.jpg",
+   "key": [
+    "nothing"
+   ]
+  },
+  {
+   "text": "Step one: paste the real job ad into any AI chat.",
+   "clip": "assets/gen/typewriter-app.jpg",
+   "key": [
+    "one"
+   ]
+  },
+  {
+   "text": "Step two: ask for the top ten skills they want.",
+   "clip": "assets/gen/paper-robot.jpg",
+   "key": [
+    "two",
+    "ten"
+   ]
+  },
+  {
+   "text": "Step three: paste your CV, and ask which ones are missing.",
+   "clip": "assets/gen/glass-dome-brain.jpg",
+   "key": [
+    "three",
+    "missing"
+   ]
+  },
+  {
+   "text": "Step four: rewrite each bullet as action, tool, result, with a real number.",
+   "clip": "assets/gen/clockwork-receipts.jpg",
+   "key": [
+    "four",
+    "number"
+   ]
+  },
+  {
+   "text": "Step five: cut anything you can't defend in an interview.",
+   "clip": "assets/gen/glass-pen-coins.jpg",
+   "key": [
+    "five"
+   ]
+  },
+  {
+   "text": "And real jobs never charge a fee to apply.",
+   "clip": "assets/gen/fake-alert.png",
+   "key": [
+    "never",
+    "fee"
+   ]
+  },
+  {
+   "text": "Comment JOB for my free CV checklist. Send this to a friend who's job hunting.",
+   "clip": "assets/gen/job-envelope.png",
+   "key": [
+    "JOB"
+   ]
+  }
+ ]
+}

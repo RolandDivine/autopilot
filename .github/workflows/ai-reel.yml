@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: {sparse-checkout: "scripts\nconfig/ai-reels\nassets/ai-clips\nassets/stills", sparse-checkout-cone-mode: false}
+        with: {sparse-checkout: "scripts\nconfig/ai-reels\nassets/ai-clips\nassets/stills\nassets/gen", sparse-checkout-cone-mode: false}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg espeak-ng fonts-montserrat && fc-list | grep -i "montserrat black" | head -1

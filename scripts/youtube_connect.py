@@ -23,10 +23,18 @@ def main():
     tok = yt_client.exchange_code(code)
     if not tok.get("refresh_token"):
         sys.exit("Google didn't return a long-term sign-in. Open the sign-in link again (it asks for consent each time).")
-    yt_client.save({"refresh_token": tok["refresh_token"], "connected": dt.date.today().isoformat()})
-    ch = yt_client.YouTubeClient().channel()
+    data = {"refresh_token": tok["refresh_token"], "connected": dt.date.today().isoformat()}
+    ch = yt_client.YouTubeClient(tok=data).channel()  # checked before saving, so a wrong pick changes nothing
     name = ch["snippet"]["title"] if ch else "(no channel on this Google account)"
-    yt_client.save({"refresh_token": tok["refresh_token"], "connected": dt.date.today().isoformat(), "channel": name})
+    if yt_client.CHANNEL_ID and (not ch or ch["id"] != yt_client.CHANNEL_ID):
+        sys.exit(f"You picked the channel '{name}', not the expected one. Nothing was saved. Open the link again and pick the right channel.")
+    data["channel"] = name
+    if yt_client.ACCOUNT != "main":  # key pair for private jobs (scripts/yt_private.py)
+        from autopilot import private_jobs
+        old = yt_client.load() or {}
+        data["job_key"] = old.get("job_key") or private_jobs.new_key()
+        (yt_client.FILE.parent / f"jobs-{yt_client.ACCOUNT}.pub").write_text(private_jobs.public_of(data["job_key"]))
+    yt_client.save(data)
     print(f"::notice title=YouTube connected::{name}")
 
 

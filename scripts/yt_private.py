@@ -1,0 +1,91 @@
+"""Private YouTube jobs (Actions -> youtube-admin with "job"). Nothing readable is printed: the repo is public
+and these are unreleased episodes. Video and thumbnail bytes never pass through GitHub; the job only opens an
+upload address, which goes back encrypted.
+
+Ops: start_upload, start_thumbnail, videos, channel, playlist, comment, update_channel.
+"""
+import os
+import sys
+
+import requests
+from cryptography.fernet import Fernet
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from autopilot import private_jobs, yt_client  # noqa: E402
+import json  # noqa: E402
+
+UP = "https://www.googleapis.com/upload/youtube/v3/"
+
+
+def start(c, path, params, body, mime, size):
+    r = requests.post(UP + path, timeout=60, params={"uploadType": "resumable", **params}, json=body,
+                      headers={**c.h, "X-Upload-Content-Type": mime, "X-Upload-Content-Length": str(size)})
+    if not r.ok:
+        raise yt_client.YouTubeError(f"{path}: HTTP {r.status_code} {r.text[:400]}")
+    return {"session": r.headers["Location"]}
+
+
+def run(c, o):
+    op = o["op"]
+    if op == "start_upload":
+        st = {"privacyStatus": o.get("privacy", "private"), "selfDeclaredMadeForKids": False,
+              "containsSyntheticMedia": bool(o.get("altered", False))}
+        if o.get("publish_at"):
+            st.update(privacyStatus="private", publishAt=o["publish_at"])
+        sn = {"title": o["title"], "description": o["description"], "tags": o.get("tags", []), "categoryId": o.get("category", "1"),
+              "defaultLanguage": "en", "defaultAudioLanguage": "en"}
+        return start(c, "videos", {"part": "snippet,status"}, {"snippet": sn, "status": st}, "video/mp4", o["size"])
+    if op == "start_thumbnail":
+        return start(c, "thumbnails/set", {"videoId": o["id"]}, None, o.get("mime", "image/png"), o["size"])
+    if op == "videos":
+        ch = c.api("GET", "channels", {"part": "contentDetails", "mine": "true"})["items"][0]
+        ids = [i["contentDetails"]["videoId"] for i in c.api("GET", "playlistItems", {
+            "part": "contentDetails", "maxResults": 50,
+            "playlistId": ch["contentDetails"]["relatedPlaylists"]["uploads"]}).get("items", [])]
+        if not ids:
+            return []
+        return c.api("GET", "videos", {"part": "snippet,status,statistics,processingDetails", "id": ",".join(ids)})["items"]
+    if op == "channel":
+        return c.api("GET", "channels", {"part": "id,snippet,statistics,brandingSettings,status", "mine": "true"})["items"][0]
+    if op == "playlist":  # makes the playlist if it isn't there, then adds the videos in order
+        ps = c.api("GET", "playlists", {"part": "snippet", "mine": "true", "maxResults": 50}).get("items", [])
+        p = next((x for x in ps if x["snippet"]["title"] == o["title"]), None) or c.api(
+            "POST", "playlists", {"part": "snippet,status"},
+            {"snippet": {"title": o["title"], "description": o.get("description", "")}, "status": {"privacyStatus": "public"}})
+        have = [i["contentDetails"]["videoId"] for i in c.api("GET", "playlistItems", {
+            "part": "contentDetails", "playlistId": p["id"], "maxResults": 50}).get("items", [])] if ps else []
+        for v in o.get("ids", []):
+            if v not in have:
+                c.api("POST", "playlistItems", {"part": "snippet"}, {"snippet": {
+                    "playlistId": p["id"], "resourceId": {"kind": "youtube#video", "videoId": v}}})
+        return {"id": p["id"]}
+    if op == "comment":
+        return c.api("POST", "commentThreads", {"part": "snippet"}, {"snippet": {"channelId": yt_client.CHANNEL_ID, "videoId": o["id"],
+                     "topLevelComment": {"snippet": {"textOriginal": o["text"]}}}}).get("id")
+    if op == "update_channel":
+        ch = c.api("GET", "channels", {"part": "brandingSettings", "mine": "true"})["items"][0]
+        bc = {**ch["brandingSettings"].get("channel", {}), **{k: o[k] for k in ("description", "keywords", "country") if k in o}}
+        return c.api("PUT", "channels", {"part": "brandingSettings"}, {"id": ch["id"], "brandingSettings": {"channel": bc}})
+    raise ValueError("unknown op")
+
+
+def main():
+    ops, k = private_jobs.open_job(yt_client.load()["job_key"], os.environ["JOB"])
+    c = yt_client.YouTubeClient()
+    out = []
+    for o in ops:
+        try:
+            out.append({"ok": run(c, o)})
+        except Exception as e:  # details only in the encrypted reply
+            out.append({"error": f"{type(e).__name__}: {str(e)[:900]}"})
+            break
+    txt = Fernet(k).encrypt(json.dumps(out).encode()).decode()
+    print("REPLY-START")
+    for i in range(0, len(txt), 2000):
+        print("R:" + txt[i:i + 2000])
+    print("REPLY-END")
+    sys.exit(1 if any("error" in x for x in out) else 0)
+
+
+if __name__ == "__main__":
+    main()

@@ -8,8 +8,17 @@ on:
     inputs:
       ops:
         description: 'JSON list of operations, e.g. [{"op":"list_videos"}]'
-        required: true
         type: string
+        default: "[]"
+      account:
+        description: "Which channel"
+        type: choice
+        options: [main, divi]
+        default: main
+      job:
+        description: "Encrypted private job (scripts/yt_private.py); used instead of ops"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -25,7 +34,15 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python scripts/yt_admin.py
+      - if: inputs.job != ''
+        run: python scripts/yt_private.py
         env:
+          YT_ACCOUNT: ${{ inputs.account }}
+          JOB: ${{ inputs.job }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      - if: inputs.job == ''
+        run: python scripts/yt_admin.py
+        env:
+          YT_ACCOUNT: ${{ inputs.account }}
           OPS: ${{ inputs.ops }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}

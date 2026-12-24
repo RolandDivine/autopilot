@@ -19,7 +19,13 @@ from cryptography.fernet import Fernet
 
 from . import ROOT, load_config
 
-FILE = ROOT / "secrets" / "youtube.enc"
+# YT_ACCOUNT picks the channel: "" or "main" = Roland Divine, "divi" = Divi_Studios (separate sign-in file).
+ACCOUNTS = {"main": ("youtube.enc", None), "divi": ("youtube-divi.enc", "UCzQu_EjZCxs8DGJHbLI6mPA")}
+ACCOUNT = os.environ.get("YT_ACCOUNT") or "main"
+if ACCOUNT not in ACCOUNTS:
+    raise SystemExit(f"unknown YT_ACCOUNT {ACCOUNT!r}")
+FILE = ROOT / "secrets" / ACCOUNTS[ACCOUNT][0]
+CHANNEL_ID = ACCOUNTS[ACCOUNT][1]  # when set, any other channel is refused
 REDIRECT = "https://github.com/RolandDivine/autopilot"
 SCOPES = " ".join("https://www.googleapis.com/auth/" + s for s in [
     "youtube", "youtube.force-ssl", "youtube.upload", "youtube.readonly", "yt-analytics.readonly"])
@@ -77,11 +83,11 @@ def exchange_code(code):
 class YouTubeClient:
     API = "https://www.googleapis.com/youtube/v3"
 
-    def __init__(self, dry_run=False):
+    def __init__(self, dry_run=False, tok=None):
         self.dry_run = dry_run
         if dry_run:
             return
-        tok = load()
+        tok = tok or load()
         if not tok or not tok.get("refresh_token"):
             raise YouTubeError("YouTube not connected yet: run the youtube-connect workflow")
         r = requests.post(TOKEN_URL, timeout=30, data={

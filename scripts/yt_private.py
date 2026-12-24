@@ -2,7 +2,7 @@
 and these are unreleased episodes. Video and thumbnail bytes never pass through GitHub; the job only opens an
 upload address, which goes back encrypted.
 
-Ops: start_upload, start_thumbnail, videos, channel, playlist, comment, update_channel.
+Ops: start_upload, start_thumbnail, videos, channel, playlist, update_video, comment, update_channel.
 """
 import os
 import sys
@@ -51,14 +51,30 @@ def run(c, o):
         ps = c.api("GET", "playlists", {"part": "snippet", "mine": "true", "maxResults": 50}).get("items", [])
         p = next((x for x in ps if x["snippet"]["title"] == o["title"]), None) or c.api(
             "POST", "playlists", {"part": "snippet,status"},
-            {"snippet": {"title": o["title"], "description": o.get("description", "")}, "status": {"privacyStatus": "public"}})
+            {"snippet": {"title": o["title"], "description": o.get("description", "")}, "status": {"privacyStatus": o.get("privacy", "public")}})
         have = [i["contentDetails"]["videoId"] for i in c.api("GET", "playlistItems", {
             "part": "contentDetails", "playlistId": p["id"], "maxResults": 50}).get("items", [])] if ps else []
         for v in o.get("ids", []):
             if v not in have:
                 c.api("POST", "playlistItems", {"part": "snippet"}, {"snippet": {
                     "playlistId": p["id"], "resourceId": {"kind": "youtube#video", "videoId": v}}})
+        if ps and o.get("privacy"):
+            c.api("PUT", "playlists", {"part": "snippet,status"}, {"id": p["id"], "status": {"privacyStatus": o["privacy"]},
+                  "snippet": {"title": o["title"], "description": o.get("description", p["snippet"].get("description", ""))}})
         return {"id": p["id"]}
+    if op == "update_video":  # title / description / tags, and privacy or publish_at (goes public by itself then)
+        v = c.api("GET", "videos", {"part": "snippet,status", "id": o["id"]})["items"][0]
+        sn = {k: v["snippet"][k] for k in ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if k in v["snippet"]}
+        sn.update({k: o[k] for k in ("title", "description", "tags") if k in o})
+        body, parts = {"id": o["id"], "snippet": sn}, "snippet"
+        if o.get("publish_at") or o.get("privacy"):
+            st = {k: v["status"][k] for k in ("license", "embeddable", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia") if k in v["status"]}
+            st["privacyStatus"] = "private" if o.get("publish_at") else o["privacy"]
+            if o.get("publish_at"):
+                st["publishAt"] = o["publish_at"]
+            body["status"], parts = st, "snippet,status"
+        r = c.api("PUT", "videos", {"part": parts}, body)
+        return {"id": r["id"], "status": r.get("status")}
     if op == "comment":
         return c.api("POST", "commentThreads", {"part": "snippet"}, {"snippet": {"channelId": yt_client.CHANNEL_ID, "videoId": o["id"],
                      "topLevelComment": {"snippet": {"textOriginal": o["text"]}}}}).get("id")

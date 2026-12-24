@@ -11,6 +11,8 @@ if anything is >40 min late. No Claude session triggers or watches posting any m
 build does NOT dispatch post.yml/videos.yml except to post something it built for a time that has already passed.
 Token rules: keep the nightly run short. Build, check, commit, push, then stop. Don't read images unless you have to. Don't poll in loops. No chat messages unless something needs Roland.
 
+## STATUS (24 Dec 2026 nightly): built 26 + 27 Dec: howto-cv (39 s) and howto-scamcheck (34 s), 13:00 UTC, made with the ai-reel workflow (Kokoro voice, MusicGen, library images in assets/gen; Fish needs the browser, not reachable from the cloud). Keywords JOB and MONEY already in config/keyword_replies.json. 24 Dec week-future posted (IG + YouTube), Notion updated. Next: build 28 + 29 Dec at the 26 Dec nightly at the latest (no unvoiced how-to specs left in studio/reels/howto.py).
+
 ## STATUS (23 Dec 2026 nightly): nothing built; queue runs to 25 Dec (one AI Reel a day, 13:00 UTC). 23 Dec week-agent posted to Instagram, YouTube and Facebook, no failures; Notion updated. Next: build 26 + 27 Dec at the 24 Dec nightly (queue must stay 2 days ahead).
 
 ## STATUS (22 Dec 2026 nightly): nothing built; queue runs to 25 Dec (one AI Reel a day, 13:00 UTC). 22 Dec week-xmas posted to Instagram, YouTube and Facebook, no failures; Notion updated. Next: build from 26 Dec, due by the 24 Dec nightly.

@@ -11,6 +11,8 @@ if anything is >40 min late. No Claude session triggers or watches posting any m
 build does NOT dispatch post.yml/videos.yml except to post something it built for a time that has already passed.
 Token rules: keep the nightly run short. Build, check, commit, push, then stop. Don't read images unless you have to. Don't poll in loops. No chat messages unless something needs Roland.
 
+## STATUS (26 Dec 2026 nightly): built 28 + 29 Dec: howto-voiceclone (36 s, keyword SAFE) and howto-goals (39 s, keyword GOALS), 13:00 UTC, ai-reel workflow (Kokoro, library images). 26 Dec howto-cv: IG Reel + story + Facebook posted, YouTube FAILED (sign-in expired, invalid_grant): Roland must run youtube-connect; 27 Dec YouTube will fail until then. Notion updated. Next: build 30 + 31 Dec at the 28 Dec nightly.
+
 ## STATUS (25 Dec 2026 nightly): nothing built; queue runs to 27 Dec (howto-cv 26 Dec, howto-scamcheck 27 Dec, 13:00 UTC). 25 Dec week-hustle posted (IG Reel + story + YouTube), no failures; Notion updated. Next: build 28 + 29 Dec at the 26 Dec nightly (needs new how-to specs + voice).
 
 ## STATUS (24 Dec 2026 nightly): built 26 + 27 Dec: howto-cv (39 s) and howto-scamcheck (34 s), 13:00 UTC, made with the ai-reel workflow (Kokoro voice, MusicGen, library images in assets/gen; Fish needs the browser, not reachable from the cloud). Keywords JOB and MONEY already in config/keyword_replies.json. 24 Dec week-future posted (IG + YouTube), Notion updated. Next: build 28 + 29 Dec at the 26 Dec nightly at the latest (no unvoiced how-to specs left in studio/reels/howto.py).

@@ -161,6 +161,26 @@
         "Just sent it 📩",
         "In your DMs now 📬"
       ]
+    },
+    "SAFE": {
+      "video": "How to stop an AI voice clone scam (family safe word)",
+      "dm": "Hey {name}! Family safe word setup 👇\n\n☐ Pick a word or short phrase nobody could guess: not a pet's name, birthday or street.\n☐ Share it in person or on a call. Never in a group chat, never online.\n☐ Everyone in the family uses the same rule: no safe word, no money, no codes, no exceptions.\n☐ Urgent call asking for money? Hang up and call back on the number you already have.\n☐ Make your social media voice clips private if you can. About 3 seconds of audio is enough to clone a voice (McAfee).\n☐ Change the word if anyone ever posts it or uses it by mistake.\n\nThe FBI recommends a secret word too. Want my 5 checks for make-money-with-AI offers? Reply MONEY.",
+      "comment_replies": [
+        "Sent! Check your DMs 📩",
+        "Just sent it 📩",
+        "In your DMs now 📬",
+        "Sent, check your inbox 📩"
+      ]
+    },
+    "GOALS": {
+      "video": "How to turn your 2027 goal into a weekly plan with free AI",
+      "dm": "Hey {name}! Copy-paste goal prompts 👇\n\n1️⃣ \"My one goal for 2027 is [goal]. I have [X] hours a week. Ask me 5 questions before you plan anything.\"\n2️⃣ \"Split the year into 12 monthly milestones I can measure. Be realistic for my hours.\"\n3️⃣ \"Give me this week's 3 tasks, each under an hour, in the order I should do them.\"\n4️⃣ Every Sunday: \"Here's what I did this week: [list]. What should change next week?\"\n\nRule: the AI plans, you decide. Check any fact or number it gives you.\n\nWant my AI CV checklist? Reply JOB.",
+      "comment_replies": [
+        "Sent! Check your DMs 📩",
+        "Just sent it 📩",
+        "In your DMs now 📬",
+        "Sent, check your inbox 📩"
+      ]
     }
   }
 }

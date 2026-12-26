@@ -2,6 +2,11 @@
 
 Platforms: LinkedIn (RolandDivine2) and Instagram (@defi_ring_master) both post automatically from the queue (`instagram_autopost` is true). X is off: always set `"x": {"enabled": false}`. Never post anything directly.
 
+> **READ `studio/BRAND_LOCK.md` FIRST (Roland, 27 Dec 2026). It overrides every topic, audience, look and auto-posting rule below.**
+> Drafts are queued with `"approved": false` and sent to Roland (video + exact caption) for a yes or no. Never set `approved` yourself.
+> Never build with the ai-reel workflow (Kokoro voice, MusicGen, library images): Roland rejected that look. If the proper voice and images can't be made, build nothing and say so in the evening message.
+> howto-scamcheck, howto-voiceclone and howto-goals (27-29 Dec) are on hold: old format, off brand.
+
 > **Read `studio/STORY_GUIDE.md` first (Roland, 24 Oct 2026).** Every piece is designed with ABC (Act, Believe, Care) and delivered with STORY (Stage, Tension, Opportunity, Resolution, Yes), selling the audience's real desire. Run its checklist before anything ships.
 
 ## POSTING (Roland, 3 Nov 2026: back on GitHub's timer, Claude out of the loop)

@@ -34,6 +34,8 @@ def run_stories(dry_run=False, now_utc=None):
         issue = github.find_day_issue(day) if github.available() else None
         cmds = control.parse(github.owner_comments(issue["number"]) if issue else [])
         for st in json.loads(f.read_text(encoding="utf-8")):
+            if st.get("approved") is not True:  # nothing goes live without Roland's approval (27 Dec 2026)
+                continue
             key = f"{day}/story-{st['at']}"
             when = slot_datetime(day, st["at"])
             if (key, "instagram") in done or not (when <= now <= when + grace):
@@ -69,6 +71,9 @@ def run(dry_run=False, now_utc=None):
 
     for s in slots:
         data = s.load()
+        if data.get("approved") is not True:
+            print(f"{s.key}: waiting for Roland's approval, not posting")
+            continue
         issue = github.find_day_issue(s.date) if github.available() else None
         cmds = control.parse(github.owner_comments(issue["number"]) if issue else [])
         if cmds["pause"] is not None:

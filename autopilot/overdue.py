@@ -44,7 +44,7 @@ def main():
     vf = QUEUE / "vo" / f"posts-{day}.json"
     for key, v in (json.loads(vf.read_text()).items() if vf.exists() else []):
         at = v.get("at")
-        if at and not v.get("skip") and (day, key) not in vids:
+        if at and not v.get("skip") and v.get("approved") is True and (day, key) not in vids:
             h, m = map(int, at.split(":"))
             if now > dt.datetime(now.year, now.month, now.day, h, m, tzinfo=dt.timezone.utc) + LATE:
                 late.append(f"video {key} ({at} UTC)")

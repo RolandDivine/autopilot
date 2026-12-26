@@ -61,6 +61,9 @@ def run_day(day, now):
     for key, d in entries.items():
         if d.get("skip") or (day, key) in done:
             continue
+        if d.get("approved") is not True:  # Roland, 27 Dec 2026: nothing goes live without his approval
+            print(f"{key}: waiting for Roland's approval, not posting")
+            continue
         at = d.get("at") or next((v for k, v in DEFAULT.items() if key.startswith(k)), None)
         if not at:
             continue

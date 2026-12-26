@@ -6,6 +6,7 @@ def sh(*a): return subprocess.run(a, check=True, capture_output=True, text=True,
 sh("git", "pull", "-q")
 f, key = sys.argv[1], sys.argv[2]
 d = json.load(open(os.path.join(ROOT, f)))[key]
+if d.get("approved") is not True: sys.exit(f"{key}: not approved by Roland (set \"approved\": true only after he OKs the exact video and caption)")
 def now(): return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - 5))
 def run(wf, fields):
     t = now()

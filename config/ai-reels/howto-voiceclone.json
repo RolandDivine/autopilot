@@ -1,0 +1,68 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "music": "tense modern cinematic electronic beat, 100 bpm, pulsing synth bass, no vocals",
+ "beats": [
+  {
+   "text": "That panicked call from family could be AI.",
+   "clip": "assets/gen/phone-glow.jpg",
+   "key": [
+    "AI"
+   ]
+  },
+  {
+   "text": "Three seconds of their voice online is enough to clone it.",
+   "clip": "assets/gen/twin-keys.jpg",
+   "key": [
+    "Three",
+    "clone"
+   ]
+  },
+  {
+   "text": "One in four people say they, or someone they know, have faced a voice scam.",
+   "clip": "assets/gen/fake-alert.png",
+   "key": [
+    "four"
+   ]
+  },
+  {
+   "text": "Step one: agree a family safe word tonight. Never post it online.",
+   "clip": "assets/gen/glass-keys.jpg",
+   "key": [
+    "one",
+    "safe"
+   ]
+  },
+  {
+   "text": "Step two: if a call asks for money fast, hang up.",
+   "clip": "assets/gen/chrome-hourglass.jpg",
+   "key": [
+    "two",
+    "hang"
+   ]
+  },
+  {
+   "text": "Step three: call them back on the number you already have.",
+   "clip": "assets/gen/phone-ore.jpg",
+   "key": [
+    "three",
+    "back"
+   ]
+  },
+  {
+   "text": "No safe word, no money. Even if it sounds exactly like them.",
+   "clip": "assets/gen/circuit-lock.jpg",
+   "key": [
+    "No",
+    "money"
+   ]
+  },
+  {
+   "text": "Comment SAFE for the setup guide, and send this to your family group chat.",
+   "clip": "assets/gen/jar-notes.jpg",
+   "key": [
+    "SAFE"
+   ]
+  }
+ ]
+}

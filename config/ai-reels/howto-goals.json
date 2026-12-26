@@ -1,0 +1,68 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "music": "uplifting modern electronic beat, 110 bpm, warm synths, hopeful, no vocals",
+ "beats": [
+  {
+   "text": "Turn your 2027 goal into a weekly plan in five minutes.",
+   "clip": "assets/gen/arrow-hourglass.png",
+   "key": [
+    "2027",
+    "five"
+   ]
+  },
+  {
+   "text": "Big goals fail when there's no next step.",
+   "clip": "assets/gen/hourglass-half.jpg",
+   "key": [
+    "fail"
+   ]
+  },
+  {
+   "text": "Step one: tell any free AI chat your one goal, and your real weekly hours.",
+   "clip": "assets/gen/typewriter-app.jpg",
+   "key": [
+    "one",
+    "hours"
+   ]
+  },
+  {
+   "text": "Step two: ask it to split the year into twelve monthly milestones.",
+   "clip": "assets/gen/clockwork-receipts.jpg",
+   "key": [
+    "two",
+    "twelve"
+   ]
+  },
+  {
+   "text": "Step three: ask for this week's three tasks, each under an hour.",
+   "clip": "assets/gen/paper-robot.jpg",
+   "key": [
+    "three",
+    "hour"
+   ]
+  },
+  {
+   "text": "Step four: put them in your calendar right now.",
+   "clip": "assets/gen/glass-pen-coins.jpg",
+   "key": [
+    "four",
+    "now"
+   ]
+  },
+  {
+   "text": "Every Sunday, paste what you did, and ask it to adjust next week.",
+   "clip": "assets/gen/black-cube.jpg",
+   "key": [
+    "Sunday"
+   ]
+  },
+  {
+   "text": "Comment GOALS for my copy-paste prompts, and send this to the friend you're starting 2027 with.",
+   "clip": "assets/gen/anchor-coin.jpg",
+   "key": [
+    "GOALS"
+   ]
+  }
+ ]
+}

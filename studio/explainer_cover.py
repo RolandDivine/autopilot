@@ -10,8 +10,8 @@ def cover(img, out, kick, lines, pos="center 45%"):
     s = min(148, int(1850 / max(8, max(len(l.strip("*")) for l in lines))))
     css = f"""@font-face{{font-family:A;src:url(data:font/woff2;base64,{b64(F+'/anton-400.woff2')})}}@font-face{{font-family:I;font-weight:800;src:url(data:font/woff2;base64,{b64(F+'/inter-800.woff2')})}}
 body{{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B1426}}
-.bg{{position:absolute;inset:-60px;background:url('{im}') center/cover;filter:blur(26px) brightness(.45) saturate(1.2)}}
-.shade{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,14,30,.92) 0%,rgba(8,14,30,.55) 40%,rgba(8,14,30,.35) 70%,rgba(8,14,30,.9) 100%)}}
+.bg{{position:absolute;inset:-60px;background:url('{im}') center/cover;filter:blur(26px) brightness(.8) saturate(1.45)}}
+.shade{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,14,30,.72) 0%,rgba(8,14,30,.4) 40%,rgba(8,14,30,.1) 70%,rgba(8,14,30,.6) 100%)}}
 .grid{{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:60px 60px}}
 .top{{position:absolute;top:270px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center}}
 .brand{{font:800 30px I;color:#fff;letter-spacing:1px;display:flex;align-items:center;gap:12px}}.brand i{{width:34px;height:34px;border-radius:9px;background:#C6FF3D}}

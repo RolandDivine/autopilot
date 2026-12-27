@@ -14,9 +14,20 @@ References (FORMAT only, never their script, topic or wording): finance_90second
 ## Added 27 Dec 2026 (Roland)
 - **Follow + share ending, always:** spoken and on screen. "Follow me for the next story" + "send this to one person who ...". One specific person, fitted to the story.
 - **Cover, always:** `studio/explainer_cover.py` (19 Dec branding: navy gradient, Roland Divine tag, white label, 3-line headline with one lime line, tilted picture). Put its path in the queue entry as `"cover"`; without one the video won't post.
-- **Gradient background:** navy to deep green with a faint grid, never flat black.
 - Plan: "2027 video catalog" https://claude.ai/artifact/4e5UpNeyuBFTizCmdzBuLo (40 stories, first ten in order).
 - Never say "buy this now". Say what Roland is watching, why, and what would change his mind. Don't claim fiat is ending.
 
 - Facebook covers: after posting, run facebook-admin op video_thumb with the video id and the cover.
 - Roland approved the first ten in the catalog (27 Dec 2026). Each finished video still needs his yes.
+
+# LOOK 2: BRIGHT CINEMA (Roland, 27 Dec 2026). This replaces the hatched stick-man look above for all new videos.
+Not only green and yellow, not only a stick man. Same quality as "My Dog's Starbucks Wrapped" and "Drink Fits": rich realistic pictures, a different colour world every scene.
+Reference build: studio/explainers/ten-giants-one-building/ (index.html = the edit engine, r.py = render, SHOTS list at the top).
+- 8 to 12 pictures per video, a cut every 2-4s, 2-4 full-colour gradient cards for the big number and the guess (purple/pink, lime, orange/pink).
+- One visual metaphor and one recurring hero across the video (here: a man in a coral suit, crystal giants). Vary hero, place and palette from video to video.
+- Headline: Anton, 2 lines, white + one accent that changes with the scene. Coloured topic pill, progress bars, word-synced captions, white flash and punch-in on cuts.
+- Depth: cut the subject out (rembg, isnet-general-use), move it faster than the background. Particles, light rays, rain, fog. No still slides.
+## Image prompt (Fish Audio > Image & Video > Seedream 4.5, 9:16, 2K, 500 credits each)
+"[Hero with fixed clothes, age, colour] [doing one clear action] in [surreal place that IS the metaphor], [main colour] and [contrast colour], rich saturated colour, glossy highlights, dramatic rim light, clear simple background in the top third, surreal cinematic photograph, photorealistic, high detail, no text, no logos, no symbols, no watermark, vertical 9:16"
+- Repeat the hero description word for word in every prompt. Give each scene its own two colours. Check every picture for stray logos, wrong animals, bad hands; regenerate.
+- Images download straight from platform.r2.fish.audio. AI video clips cost about 12,500 credits each: ask Roland first.

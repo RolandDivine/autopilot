@@ -64,6 +64,9 @@ def run_day(day, now):
         if d.get("approved") is not True:  # Roland, 27 Dec 2026: nothing goes live without his approval
             print(f"{key}: waiting for Roland's approval, not posting")
             continue
+        if not d.get("cover") or not os.path.exists(os.path.join(ROOT, d["cover"])):  # Roland: every video needs a cover
+            print(f"{key}: no cover, not posting")
+            continue
         at = d.get("at") or next((v for k, v in DEFAULT.items() if key.startswith(k)), None)
         if not at:
             continue

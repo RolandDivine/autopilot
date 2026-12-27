@@ -28,7 +28,8 @@ elif os.environ.get("KIND") == "reel":
         try:
             sp = lambda k: [v.lstrip("@") for v in os.environ.get(k, "").split() if v]
             mid, link = c.publish_reel(u, os.environ.get("CAPTION", ""), collaborators=sp("COLLABORATORS"),
-                                       user_tags=sp("USER_TAGS"), thumb_offset=os.environ.get("THUMB_MS") or None)
+                                       user_tags=sp("USER_TAGS"), thumb_offset=os.environ.get("THUMB_MS") or None,
+                                       cover_url=f"https://raw.githubusercontent.com/{repo}/main/{os.environ['COVER']}" if os.environ.get("COVER") else None)
             print(f"::notice title=reel published::{link or mid}")
             if os.environ.get("FIRST_COMMENT"):
                 try:

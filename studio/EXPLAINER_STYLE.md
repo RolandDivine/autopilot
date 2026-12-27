@@ -10,3 +10,10 @@ References (FORMAT only, never their script, topic or wording): finance_90second
 - AI Roland (assets/brand/profile-picture.jpg) only in the opening or closing frame.
 - Caption: hook, 3 short Q&As, honest caveat, either/or question, max 5 hashtags. Verify every number and cite it. Education only.
 - Send Roland the video + exact caption; post only after his yes. Ship at 80%.
+
+## Added 27 Dec 2026 (Roland)
+- **Follow + share ending, always:** spoken and on screen. "Follow me for the next story" + "send this to one person who ...". One specific person, fitted to the story.
+- **Cover, always:** `studio/explainer_cover.py` (19 Dec branding: navy gradient, Roland Divine tag, white label, 3-line headline with one lime line, tilted picture). Put its path in the queue entry as `"cover"`; without one the video won't post.
+- **Gradient background:** navy to deep green with a faint grid, never flat black.
+- Plan: "2027 video catalog" https://claude.ai/artifact/4e5UpNeyuBFTizCmdzBuLo (40 stories, first ten in order).
+- Never say "buy this now". Say what Roland is watching, why, and what would change his mind. Don't claim fiat is ending.

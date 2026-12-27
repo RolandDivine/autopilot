@@ -12,6 +12,8 @@ Education, not financial advice. AI-made animation and voice.
 
 Crypto or stocks: which one fell harder on you?
 
+Follow for the next story, and send this to one person who's waiting to get back.
+
 #Bitcoin #Investing #StockMarket #Crypto #MoneyLessons
 
 Sources: CoinGecko (prices), Bloomberg via FA-mag (low). Chart line is simplified between the October 2025 peak and late December 2025.

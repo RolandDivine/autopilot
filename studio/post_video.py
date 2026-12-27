@@ -7,6 +7,7 @@ sh("git", "pull", "-q")
 f, key = sys.argv[1], sys.argv[2]
 d = json.load(open(os.path.join(ROOT, f)))[key]
 if d.get("approved") is not True: sys.exit(f"{key}: not approved by Roland (set \"approved\": true only after he OKs the exact video and caption)")
+if not d.get("cover") or not os.path.exists(os.path.join(ROOT, d["cover"])): sys.exit(f"{key}: no cover. Make one with studio/explainer_cover.py (Roland, 27 Dec 2026: every video needs a branded cover)")
 def now(): return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - 5))
 def run(wf, fields):
     t = now()
@@ -32,13 +33,14 @@ def yt():
     tags = ",".join(re.findall(r"#(\w+)", d["reel_caption"])) or "ai,crypto"
     res = run("youtube-publish.yml", {"paths": d["video"], "title": (d["title"][:90] + " #Shorts"), "description": desc, "tags": tags, "privacy": "public"})
     m = re.search(r"youtube\.com/shorts/([\w-]+)", res[2])
+    if m: print(run("youtube-admin.yml", {"ops": json.dumps([{"op": "thumbnail", "id": m.group(1), "path": d["cover"]}])}))
     if m and d.get("playlist"):
         run("youtube-admin.yml", {"ops": json.dumps([{"op": "add_to_playlist", "playlist": d["playlist"], "video_ids": [m.group(1)]}])})
     return res
 if "ytonly" in sys.argv:
     print(yt()); sys.exit()
 if d.get("instagram_reel", True):  # 1 Reel a day on Instagram (21 Oct review): the second video goes to Stories + LinkedIn only
-    print(run("instagram-publish.yml", {"kind": "reel", "paths": d["video"], "caption": d["reel_caption"]}))
+    print(run("instagram-publish.yml", {"kind": "reel", "paths": d["video"], "caption": d["reel_caption"], "extras": json.dumps({"cover": d["cover"]})}))
 if d.get("linkedin", False):  # LinkedIn = 1 post a day, Mon-Fri, from the day slots (21 Oct 2026); videos opt in
     print(run("linkedin-publish.yml", {"media": d["video"], "text": d["li_text"], "title": d["title"]}))
 def story_parts(video):

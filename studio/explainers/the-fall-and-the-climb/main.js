@@ -1,6 +1,6 @@
 import * as T from 'three';
 const W=1080,H=1920,S=.16;
-const INK='#e8efe6',GREEN='#19e36b',GOLD='#f2b632',RED='#ff4b4b',DARK='#070b09';
+const INK='#e8efe6',GREEN='#19e36b',GOLD='#f2b632',RED='#ff4b4b',DARK='#0B1426';
 // Bitcoin: record high (Oct 6 2025), then CoinGecko prices Dec 28 2025 - Dec 5 2026 (every 3rd point), then the Dec 5 low. $ thousands
 const P=[104,112,126.2,87.9,93.9,90.9,94.8,89.1,84.1,62.8,67.1,67.6,64.7,65.8,66.0,71.1,70.5,68.7,68.0,71.7,74.5,73.8,78.6,78.7,80.2,81.1,77.5,75.9,71.3,63.1,65.7,64.3,60.0,61.5,62.2,65.0,66.5,63.7,63.5,64.9,63.0,73.0,79.0,77.4,78.5,78.2,81.2,84.4,84.5,81.7,81.6,84.1,80.8,76.7,74.7,64.1,58.8,60.5,58.9,40.9];
 const SPAN=17,PEAK=2; const px=i=>i<PEAK?-3+(i)*1.5:(i-PEAK)/(P.length-1-PEAK)*SPAN; const LOWX=SPAN,LOW=40.9*S,TOP=126.2*S;
@@ -16,10 +16,10 @@ function mat(col,o={}){return new T.ShaderMaterial({uniforms:{uC:{value:new T.Co
  float ln(vec2 p,float a,float w){p+=vec2(ns(p*.018+uB),ns(p*.018+9.+uB))*7.;float d=dot(p,vec2(cos(a),sin(a)))/uD;return smoothstep(w+.14,w-.06,abs(fract(d)-.5)*2.);}
  void main(){vec3 N=normalize(n);float L=dot(N,normalize(vec3(.45,.8,.65)))*.5+.5;L=clamp(L+uGlow,0.,1.);vec2 p=gl_FragCoord.xy;
  float k=ln(p,.75,clamp(L*1.25-.12,.05,.98));if(L<.62)k*=.55+.45*ln(p,2.35,clamp(L*1.5,.1,.95));
- vec3 c=mix(uC*uDark,uC,k);float fog=smoothstep(58.,120.,dz);c=mix(c,vec3(.027,.043,.035),fog);gl_FragColor=vec4(c,1.);}`})}
-const inkM=(w=.035,c=INK)=>new T.ShaderMaterial({side:T.BackSide,uniforms:{uB:uni.uB,uC:{value:new T.Color(c)}},vertexShader:`uniform float uB;varying float dz;void main(){vec4 m=modelViewMatrix*vec4(position,1.);dz=-m.z;vec3 nn=normalize(normalMatrix*normal);float j=1.+.35*sin(position.x*9.+position.y*7.+uB*5.);m.xyz+=nn*${w.toFixed(3)}*j*clamp(dz/11.,.35,2.6);gl_Position=projectionMatrix*m;}`,fragmentShader:`uniform vec3 uC;varying float dz;void main(){gl_FragColor=vec4(mix(uC,vec3(.027,.043,.035),smoothstep(60.,125.,dz)),1.);}`});
+ vec3 c=mix(uC*uDark,uC,k);float fog=smoothstep(58.,120.,dz);c=mix(c,vec3(.043,.078,.149),fog);gl_FragColor=vec4(c,1.);}`})}
+const inkM=(w=.035,c=INK)=>new T.ShaderMaterial({side:T.BackSide,uniforms:{uB:uni.uB,uC:{value:new T.Color(c)}},vertexShader:`uniform float uB;varying float dz;void main(){vec4 m=modelViewMatrix*vec4(position,1.);dz=-m.z;vec3 nn=normalize(normalMatrix*normal);float j=1.+.35*sin(position.x*9.+position.y*7.+uB*5.);m.xyz+=nn*${w.toFixed(3)}*j*clamp(dz/11.,.35,2.6);gl_Position=projectionMatrix*m;}`,fragmentShader:`uniform vec3 uC;varying float dz;void main(){gl_FragColor=vec4(mix(uC,vec3(.043,.078,.149),smoothstep(60.,125.,dz)),1.);}`});
 const scene=new T.Scene(),cam=new T.PerspectiveCamera(42,W/H,.1,300);
-const gl=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});gl.setSize(W,H,false);gl.outputColorSpace=T.LinearSRGBColorSpace;T.ColorManagement.enabled=false;gl.setClearColor(0x070b09,1);
+const gl=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});gl.setSize(W,H,false);gl.outputColorSpace=T.LinearSRGBColorSpace;T.ColorManagement.enabled=false;gl.setClearColor(0x000000,0);
 const mesh=(g,m,ink=.035,par=scene)=>{const o=new T.Mesh(g,m);par.add(o);if(ink){const b=new T.Mesh(g,inkM(ink));o.add(b)}return o};
 const box=(w,h,d)=>new T.BoxGeometry(w,h,d);
 // ---- world A: the cliff
@@ -66,7 +66,7 @@ const K=[[0,[-3.2,TOP+3,8.6],[.35,TOP+1.0,0]],[.45,[-2.6,TOP+2.6,8.4],[.6,TOP+.9
 [35.91,[LOWX-2,13,43],[LOWX-2,12.4,0]],[39.6,[LOWX-2,12.8,39.5],[LOWX-1.8,12.2,0]],[39.61,[-3.1,-497,12.5],[-3.1,-498.2,0]],[41.5,[-3.1,-497,12],[-3.1,-498.2,0]],[42.1,[0,-496.6,13],[0,-498,0]],[43.4,[0,-496.4,13],[0,-498,0]],[43.9,[2.9,-496.4,15],[2.6,-497.8,0]],[45,[.8,-491.5,43],[.4,-493.2,0]],[45.8,[.8,-491.3,44],[.4,-493,0]],
 [45.81,[LOWX+6.5,LOW+3,10],[LOWX+3.6,LOW+1.5,0]],[49.5,[LOWX+5.6,LOW+2.6,8.8],[LOWX+3.8,LOW+1.5,0]],[49.51,[4.6,TOP+4.6,9.5],[.6,TOP+.9,0]],[53.2,[-3.2,TOP+3,8.6],[.35,TOP+1.0,0]],[60,[-3.2,TOP+3,8.6],[.35,TOP+1.0,0]]];
 function camAt(t){let i=1;while(i<K.length-1&&t>K[i][0])i++;const a=K[i-1],b=K[i],k=ss(seg(t,a[0],b[0]));cam.position.set(...a[1].map((v,j)=>lerp(v,b[1][j],k)));let q=a[2].map((v,j)=>lerp(v,b[2][j],k));if(t>.42&&t<2.95){const u=seg(t,.42,2.45),x=LOWX*Math.pow(u,1.25),y=lineY(x),e=ss(seg(t,.42,.75))*(1-ss(seg(t,2.4,2.95)));const sm=[-.35,-.15,0,.15,.35].reduce((m,d)=>m+lineY(x+d),0)/5;q=q.map((v,j)=>lerp(v,[x+.3,sm-.1,0][j],e));cam.position.lerp(v3(x+2.5,sm+3.2,10.5),e)}cam.lookAt(...q)}
-window.END=55.8;
+window.END=59.4;
 window.draw=t=>{uni.uB.value=Math.floor(t*8)*1.7;const ta=Math.floor(t*12)/12;camAt(t);
  dash.visible=t>8.1&&t<45||t>46;setLad(t<17.3?0:t<23.15?4.45*out(seg(t,17.6,19.6)):t<25.2?lerp(4.45,TOP-LOW,out(seg(t,23.15,24.0))):t<45.8?TOP-LOW:0);downB.visible=t>35.9&&t<39.6;upB.visible=t>37.5&&t<39.6;
  lad.visible=lad.visible&&!(t>35.9);
@@ -90,9 +90,11 @@ window.draw=t=>{uni.uB.value=Math.floor(t*8)*1.7;const ta=Math.floor(t*12)/12;ca
   else if(t<30.8){const u=t-28.05-(99-i)*.006;if(u>0){const a=i*2.4;m.position.set(Math.cos(a)*u*7,i*.1+3*u-9*u*u,Math.sin(a)*u*5);m.rotation.set(u*5,0,u*7);m.visible=m.position.y>-.3}else{m.position.set(0,i*.1,0)}}
   else{m.rotation.set(0,0,0);m.position.set(0,i*.1,0);m.material=cg2;m.visible=i<n}});ringB.visible=t>30.4;
  bars.forEach((b,i)=>{const t0=[39.7,41.7,43.6][i],u0=[40.75,42.55,44.55][i],q=.0165;b.a.scale.y=Math.max(.01,b.d*q*out(seg(t,t0,t0+.4)));b.b.scale.y=Math.max(.01,b.u*q*out(seg(t,u0,u0+(i==2?.8:.4))));b.a.visible=t>t0;b.b.visible=t>u0});
- gl.render(scene,cam);g.globalAlpha=1;g.drawImage(gl.domElement,0,0);
+ gl.render(scene,cam);g.globalAlpha=1;{const b=g.createLinearGradient(0,0,0,H);b.addColorStop(0,'#080e1e');b.addColorStop(.42,'#12264a');b.addColorStop(.72,'#0f3a3a');b.addColorStop(1,'#080e1e');g.fillStyle=b;g.fillRect(0,0,W,H);const q=g.createRadialGradient(W*.72,H*.3,40,W*.72,H*.3,900);q.addColorStop(0,'rgba(60,120,220,.34)');q.addColorStop(1,'rgba(60,120,220,0)');g.fillStyle=q;g.fillRect(0,0,W,H);g.strokeStyle='rgba(255,255,255,.045)';g.lineWidth=1;g.beginPath();for(let x=0;x<W;x+=60){g.moveTo(x+.5,0);g.lineTo(x+.5,H)}for(let y=0;y<H;y+=60){g.moveTo(0,y+.5);g.lineTo(W,y+.5)}g.stroke()}
+ g.drawImage(gl.domElement,0,0);
+ if(window.CLEAN)return;
  // vignette + ruled paper hint
- const vg=g.createRadialGradient(W/2,H*.46,500,W/2,H*.46,1250);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.62)');g.fillStyle=vg;g.fillRect(0,0,W,H);
+ const vg=g.createRadialGradient(W/2,H*.46,500,W/2,H*.46,1250);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(4,8,18,.5)');g.fillStyle=vg;g.fillRect(0,0,W,H);
  // headlines
  if(t<2.9){const pc=Math.round(68*seg(t,.42,2.3));pop(t,0,2.95,k=>{g.translate(W/2,360);txt(t<.42?'WATCH HIM FALL':'−'+pc+'%',0,0,t<.42?130:250,t<.42?INK:RED,{f:'A'})})}
  H1(t,3.0,5.6,'NOW CLIMB BACK.',GREEN,340,130,'A');
@@ -113,13 +115,16 @@ window.draw=t=>{uni.uB.value=Math.floor(t*8)*1.7;const ta=Math.floor(t*12)/12;ca
  H1(t,39.7,45.75,'DEEPER HOLE, LONGER LADDER',INK,300,92,'A');
  H1(t,46.0,49.45,'HONEST PART',GOLD,320,130,'A');[0,1,2].forEach(i=>tag(t,47+i*.35,49.45,LOWX+3.5+i*.75,LOW+2.3+i*.4,0,'?',INK,120-i*18));
  H1(t,49.7,53.25,t<51.5?'NOT “HOW HIGH?”':'“HOW FAR CAN I FALL?”',t<51.5?INK:RED,330,128,'A');
+ // closing frame
+ if(t>53.15){const k=ss(seg(t,53.15,53.45));g.globalAlpha=k*.93;g.fillStyle=DARK;g.fillRect(0,0,W,H);g.globalAlpha=k;const r=230*(.9+.1*back(seg(t,53.2,53.6)));g.save();g.beginPath();g.arc(W/2,520,r,0,7);g.clip();g.drawImage(face,W/2-r,520-r,2*r,2*r);g.restore();g.lineWidth=10;g.strokeStyle=GREEN;g.beginPath();g.arc(W/2,520,r+8,0,7);g.stroke();
+  txt('ROLAND DIVINE | GEN 12',W/2,825,48,GOLD);
+  pop(t,53.55,99,q=>{g.translate(W/2,965);const u=(1+.03*Math.sin(t*6))*(.8+.2*q);g.scale(u,u);g.fillStyle=GREEN;g.beginPath();g.roundRect(-430,-85,860,170,85);g.fill();g.font='70px Anton';g.textAlign='center';g.textBaseline='middle';g.fillStyle='#06130c';g.fillText('FOLLOW FOR THE NEXT STORY',0,4)});
+  pop(t,55.2,99,q=>{g.translate(W/2,1165);g.scale(.8+.2*q,.8+.2*q);txt('SEND THIS TO ONE PERSON',0,0,88,INK,{f:'A'});txt('WAITING TO GET BACK',0,104,88,GOLD,{f:'A'})});
+  txt('Crypto or stocks: which fell harder on you?',W/2,1395,40,INK);txt('Education, not financial advice · AI-generated visuals and voice',W/2,1690,27,'#9db3a6');g.globalAlpha=1}
+ else txt('Education, not financial advice · AI-made animation',W/2,1690,25,'#9db3a6');
  // captions
  const ch=chunks.find((q,i)=>t>=words[q[0]][0]-.04&&(i==chunks.length-1||t<words[chunks[i+1][0]][0]-.04));
- if(ch&&t<53.25){const sz=66;g.font=`800 ${sz}px InterX`;const sp=20,ws=ch.map(i=>g.measureText(words[i][1]).width),tw=ws.reduce((a,b)=>a+b,0)+sp*(ch.length-1),k=Math.min(1,900/tw);g.save();g.translate(W/2,1545);g.scale(k,k);let x=-tw/2;g.fillStyle='rgba(5,9,7,.72)';g.beginPath();g.roundRect(-tw/2-34,-62,tw+68,124,26);g.fill();ch.forEach((i,j)=>{const on=t>=words[i][0]-.03;txt(words[i][1],x+ws[j]/2,0,sz,on&&(j==ch.length-1||t<words[ch[j+1]][0]-.03)?GREEN:INK,{mw:2000});x+=ws[j]+sp});g.restore()}
- // closing frame
- if(t>53.15){const k=ss(seg(t,53.15,53.45));g.globalAlpha=k*.94;g.fillStyle=DARK;g.fillRect(0,0,W,H);g.globalAlpha=k;const r=300*(.9+.1*back(seg(t,53.2,53.6)));g.save();g.beginPath();g.arc(W/2,640,r,0,7);g.clip();g.drawImage(face,W/2-r,640-r,2*r,2*r);g.restore();g.lineWidth=10;g.strokeStyle=GREEN;g.beginPath();g.arc(W/2,640,r+8,0,7);g.stroke();
-  txt('CRYPTO OR STOCKS:',W/2,1070,104,INK,{f:'A'});txt('WHICH FELL HARDER ON YOU?',W/2,1190,104,GREEN,{f:'A'});txt('ROLAND DIVINE | GEN 12',W/2,1370,52,GOLD);txt('INVEST. BUILD. BECOME.',W/2,1445,36,INK);txt('Education, not financial advice · AI-generated visuals',W/2,1560,30,'#9db3a6');g.globalAlpha=1}
- else txt('Education, not financial advice · AI-made animation',W/2,1690,25,'#9db3a6');
+ if(ch&&(t<53.25||t>53.55&&t<58.6)){const sz=66;g.font=`800 ${sz}px InterX`;const sp=20,ws=ch.map(i=>g.measureText(words[i][1]).width),tw=ws.reduce((a,b)=>a+b,0)+sp*(ch.length-1),k=Math.min(1,900/tw);g.save();g.translate(W/2,1545);g.scale(k,k);let x=-tw/2;g.fillStyle='rgba(5,9,7,.72)';g.beginPath();g.roundRect(-tw/2-34,-62,tw+68,124,26);g.fill();ch.forEach((i,j)=>{const on=t>=words[i][0]-.03;txt(words[i][1],x+ws[j]/2,0,sz,on&&(j==ch.length-1||t<words[ch[j+1]][0]-.03)?GREEN:INK,{mw:2000});x+=ws[j]+sp});g.restore()}
 };
 function count(t){return t<27.4?100*out(seg(t,25.25,26.9)):t<30.8?lerp(100,32,out(seg(t,28.05,29.1))):lerp(32,54,ss(seg(t,31.0,32.9)))}
 window.grab=t=>{draw(t);return c.toDataURL('image/jpeg',.93)};

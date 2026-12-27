@@ -1,4 +1,4 @@
-status: POSTED 27 Dec 2026 (Roland approved): Instagram https://www.instagram.com/reel/Dhd2NBBuybF/ | LinkedIn urn:li:ugcPost:7543058876749910016 | YouTube https://youtube.com/shorts/BeAUgq7dQSs | Facebook video 2050457668977412
+status: BEING TAKEN DOWN (Roland, 27 Dec 22:41: hold it so story 1 keeps its reach; YouTube set to private). Was POSTED 27 Dec 2026 (Roland approved): Instagram https://www.instagram.com/reel/Dhd2NBBuybF/ | LinkedIn urn:li:ugcPost:7543058876749910016 | YouTube https://youtube.com/shorts/BeAUgq7dQSs | Facebook video 2050457668977412
 
 He owns 500 companies. Ten of them hold up his roof.
 

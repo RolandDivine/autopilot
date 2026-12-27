@@ -37,3 +37,8 @@ Reference build: studio/explainers/ten-giants-one-building/ (index.html = the ed
 - Every video ends its lesson with a numbered checklist card worth saving ("SAVE THIS"), then follow + send to one person.
 - Reusable engine: studio/explainers/engine (cfg.js holds each video's shots; words + pictures are the only new parts).
 - Fish safety: check the button says "1 image will cost 500 credits" before EVERY click. It can stay in Video mode (12,488).
+
+## Posting and format (Roland, 27 Dec 2026, 22:41)
+- **One video a day.** Give each 24 hours of reach before the next.
+- **Real animation, not moving pictures.** Story 1 worked because things moved. Characters act, camera travels, worlds change; keep the bright colours.
+- Facebook: facebook-sync copies every Instagram post by itself. Do NOT also post the video by hand (it doubled story 1).

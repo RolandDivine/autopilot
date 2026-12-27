@@ -17,3 +17,6 @@ References (FORMAT only, never their script, topic or wording): finance_90second
 - **Gradient background:** navy to deep green with a faint grid, never flat black.
 - Plan: "2027 video catalog" https://claude.ai/artifact/4e5UpNeyuBFTizCmdzBuLo (40 stories, first ten in order).
 - Never say "buy this now". Say what Roland is watching, why, and what would change his mind. Don't claim fiat is ending.
+
+- Facebook covers: after posting, run facebook-admin op video_thumb with the video id and the cover.
+- Roland approved the first ten in the catalog (27 Dec 2026). Each finished video still needs his yes.

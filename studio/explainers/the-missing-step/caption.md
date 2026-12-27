@@ -1,8 +1,8 @@
 status: ON HOLD, waiting for Roland's approval. Do not post.
 
-You will probably quit in the second week of January. Not because you're lazy.
+Starting something on 1 January? Watch out for day 8.
 
-Is that real? It's so common that the running app Strava named it Quitter's Day.
+Why day 8? So many people stop in the second week that the running app Strava named it Quitter's Day.
 
 Does one missed day ruin a habit? No. Researchers at UCL found that missing one day made almost no difference.
 

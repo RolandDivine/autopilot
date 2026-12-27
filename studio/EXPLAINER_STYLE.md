@@ -43,3 +43,7 @@ Reference build: studio/explainers/ten-giants-one-building/ (index.html = the ed
 - **Real animation, not moving pictures.** Story 1 worked because things moved. Characters act, camera travels, worlds change; keep the bright colours.
 - Facebook: facebook-sync copies every Instagram post by itself. Do NOT also post the video by hand (it doubled story 1).
 - **LOOK 3: BRIGHT 3D ANIMATION (use this).** Reference build: studio/explainers/the-missing-step (w.js = 3D world, posable characters with faces, run/sit/fall/jump; cfg.js = shots, sky colours, text). Cartoon-shaded, dark outline, a new sky colour per scene, sound for every step, crash and landing. Fish not needed. About 0.2s per frame.
+
+## Schedule and the four walls (Roland, 27 Dec 2026, 23:33; from the Passlora reel he sent, Dhb6ePXosAx)
+One a day, 17:00 Lagos (at "16:00" UTC), on Instagram, YouTube, LinkedIn; facebook-sync copies to Facebook. Order: 28 Missing step, 29 Ten giants, 30 Confident stranger, 31 Coin that stands still, 1 Jan Grandpa's newspaper (needs voice note; else He has been here before), 2 He has been here before, 3 Melting banknote, 4 Tomato, 5 Borrowed ladder, 8 Jan reshare Missing step. All need Roland's yes; then set "approved": true. Old how-tos (scamcheck, voiceclone, goals) are skipped. Ten giants, Confident stranger and Coin must be rebuilt in LOOK 3 animation first.
+Every video: name the viewer in line one (100 wall) · open on the biggest moment (1K) · about 40s, one number on screen that keeps moving, 1.07x pace (10K) · one person to send it to (100K).

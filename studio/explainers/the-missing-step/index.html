@@ -30,7 +30,7 @@ window.draw=(t,clean)=>{let i=S.length-1;while(i&&t<S[i][0])i--;const s=S[i],[t0
  if(clean)return;fx(typeof k=='string'?k:'',t,u,acc,t0);
  const fl=1-sg(t,t0,t0+.12);if(i&&fl>0){g.globalAlpha=fl*.55;g.fillStyle='#fff';g.fillRect(0,0,W,H);g.globalAlpha=1}
  // progress + pill
- if(n!='end'){const N=8;for(let j=0;j<N;j++){const w=(W-100-(N-1)*12)/N,x=50+j*(w+12);g.fillStyle='rgba(255,255,255,.35)';g.beginPath();g.roundRect(x,112,w,8,4);g.fill();g.fillStyle='#fff';g.beginPath();g.roundRect(x,112,w*cl(t/CT*N-j),8,4);g.fill()}pl(PILL,W/2,190,30,pc,k.dark?LIME:'#fff',28)}
+ if(n!='end'){const N=8;for(let j=0;j<N;j++){const w=(W-100-(N-1)*12)/N,x=50+j*(w+12);g.fillStyle='rgba(255,255,255,.35)';g.beginPath();g.roundRect(x,112,w,8,4);g.fill();g.fillStyle='#fff';g.beginPath();g.roundRect(x,112,w*cl(t/CT*N-j),8,4);g.fill()}pl('DAY '+DAY(t),W/2,196,50,pc,'#fff',44)}
  const L=(j,d)=>{const q=back(sg(t,t0+d-(i?0:.6),t0+d+.32-(i?0:.6)));return q};
  ln.forEach((x,j)=>{const q=L(j,j*.14);if(q<=0)return;g.save();const cY=(n=='card'?820:typeof k=='object'&&k.low?1190:330)+j*(n=='card'?240:158);g.translate(W/2,cY);g.scale(.7+.3*q,.7+.3*q);g.globalAlpha=cl(q*2);T(x,0,0,n=='card'?235:152,j==ln.length-1?acc:WH);g.restore()});
  if(k&&typeof k=='object'&&k.big){const q=back(sg(t,t0+.05,t0+.42)),cc=k.dark?'#0b1406':'#fff';let v=k.big;if(k.n){v=k.big.replace('#',Math.round(k.n*out(sg(t,t0,t0+.45))).toLocaleString('en-US'))}g.save();g.translate(W/2,840);g.scale(.5+.5*q,.5+.5*q);T(v,0,0,k.sz||560,cc,1,960,!k.dark);g.restore();T(k.a,W/2,1200,120,k.dark?cc:acc,1,940,!k.dark);if(k.b)T(k.b,W/2,1320,46,cc,0,920,!k.dark)}

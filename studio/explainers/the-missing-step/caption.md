@@ -14,7 +14,7 @@ Big start or small daily steps: which one are you?
 
 Follow for the next story, and send this to the person you're starting 2027 with.
 
-AI-made visuals and voice.
+AI-made animation and voice.
 
 #Discipline #Habits #NewYear2027 #SelfImprovement #Mindset
 

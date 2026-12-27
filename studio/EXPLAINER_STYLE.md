@@ -42,3 +42,4 @@ Reference build: studio/explainers/ten-giants-one-building/ (index.html = the ed
 - **One video a day.** Give each 24 hours of reach before the next.
 - **Real animation, not moving pictures.** Story 1 worked because things moved. Characters act, camera travels, worlds change; keep the bright colours.
 - Facebook: facebook-sync copies every Instagram post by itself. Do NOT also post the video by hand (it doubled story 1).
+- **LOOK 3: BRIGHT 3D ANIMATION (use this).** Reference build: studio/explainers/the-missing-step (w.js = 3D world, posable characters with faces, run/sit/fall/jump; cfg.js = shots, sky colours, text). Cartoon-shaded, dark outline, a new sky colour per scene, sound for every step, crash and landing. Fish not needed. About 0.2s per frame.

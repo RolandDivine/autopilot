@@ -31,3 +31,9 @@ Reference build: studio/explainers/ten-giants-one-building/ (index.html = the ed
 "[Hero with fixed clothes, age, colour] [doing one clear action] in [surreal place that IS the metaphor], [main colour] and [contrast colour], rich saturated colour, glossy highlights, dramatic rim light, clear simple background in the top third, surreal cinematic photograph, photorealistic, high detail, no text, no logos, no symbols, no watermark, vertical 9:16"
 - Repeat the hero description word for word in every prompt. Give each scene its own two colours. Check every picture for stray logos, wrong animals, bad hands; regenerate.
 - Images download straight from platform.r2.fish.audio. AI video clips cost about 12,500 credits each: ask Roland first.
+
+## Lessons from the first numbers (27 Dec 2026)
+- Viewers watched about 20s of a 59s video, with 0 saves and 0 shares. So: 42-45s, script 105-125 words, speak to "you" in the first second, headline visible on frame 1.
+- Every video ends its lesson with a numbered checklist card worth saving ("SAVE THIS"), then follow + send to one person.
+- Reusable engine: studio/explainers/engine (cfg.js holds each video's shots; words + pictures are the only new parts).
+- Fish safety: check the button says "1 image will cost 500 credits" before EVERY click. It can stay in Video mode (12,488).

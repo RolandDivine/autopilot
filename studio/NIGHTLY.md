@@ -3,7 +3,7 @@
 Platforms: LinkedIn (RolandDivine2) and Instagram (@defi_ring_master) both post automatically from the queue (`instagram_autopost` is true). X is off: always set `"x": {"enabled": false}`. Never post anything directly.
 
 > **READ `studio/BRAND_LOCK.md` and `studio/EXPLAINER_STYLE.md` FIRST (Roland, 27 Dec 2026). It overrides every topic, audience, look and auto-posting rule below.**
-> Drafts are queued with `"approved": false` and sent to Roland (video + exact caption) for a yes or no. Never set `approved` yourself.
+> **Standing approval (Roland, 27 Dec 2026, 23:56): don't ask him to approve posts. Pick the best and go.** Set `"approved": true` once facts, stills and voice are checked.
 > Never build with the ai-reel workflow (Kokoro voice, MusicGen, library images): Roland rejected that look. If the proper voice and images can't be made, build nothing and say so in the evening message.
 > howto-scamcheck, howto-voiceclone and howto-goals (27-29 Dec) are on hold: old format, off brand.
 
@@ -15,6 +15,8 @@ and not yet logged, so a late or dropped GitHub tick is covered by the next one.
 if anything is >40 min late. No Claude session triggers or watches posting any more (that cost far too many tokens). The nightly
 build does NOT dispatch post.yml/videos.yml except to post something it built for a time that has already passed.
 Token rules: keep the nightly run short. Build, check, commit, push, then stop. Don't read images unless you have to. Don't poll in loops. No chat messages unless something needs Roland.
+
+## STATUS (28 Dec 2026): animated stories are made and queued one a day at 16:00 UTC from 28 Dec to 23 Jan (queue/vo/posts-<date>.json). Don't build new videos for those days. The daily task checks results and facts and sharpens tomorrow's title, first caption line and hashtags. Next batch (from 24 Jan) uses studio/kit (one JSON per video, see KIT.md).
 
 ## STATUS (27 Dec 2026 nightly): nothing built. New videos need Bright Cinema images + voice from fish.audio in the built-in browser, which a cloud run can't reach (brand lock: build nothing rather than use the ai-reel look). 27-29 Dec howto entries stay on hold (approved false); Notion rows set to Skipped. 26 Dec howto-cv already reconciled (IG posted, YouTube failed). Ten giants, one building is rendered and waits for Roland's yes. Next: build the next catalog video when Roland's computer is online.
 

@@ -129,6 +129,9 @@ def sync(ig, fb):
     n = 0
     for m in new:
         head = first_line(m.get("caption"))
+        if "#60secondfilm" in (m.get("caption") or "").lower():  # Roland, 28 Dec 2026: action films are YouTube + Instagram only
+            record({"ig_id": m["id"], "kind": "skipped", "reason": "60-second film: YouTube and Instagram only"})
+            continue
         if head and head in seen:
             record({"ig_id": m["id"], "kind": "skipped", "reason": "duplicate of an Instagram post already copied"})
             print(f"SKIP duplicate {m['id']}: {head[:60]}")

@@ -21,3 +21,8 @@
 3. `node film.js times > T.json` · `node film.js still 1,5,9` (look at them) · `node film.js go 0 2` and `go 1 2` (about 4 minutes) · `node film.js cover`.
 4. Copy mix_ai_building.py per video, change mode() and the effects; run it; join with ffmpeg.
 5. Check: contact sheet of 20 frames, transcribe the final file to the last word, loudness.
+
+## The fast engine (28 Dec 2026): one short story file = one finished video in about 75 seconds
+`studio/cutaway/engine`: `props.js` = 80 drawn props, `cut.js` = rooms, people, camera, labels, captions, cover, `score.py` = music and sound that follow the story (needs orchestra.py + the VSCO clone), `stories.js`/`s2.js`/`s3.js` = the 27 stories of 4-10 January as examples.
+Story: shell (house, tower, phone, head, castle, box, book, card, theatre, shop, stadium), cast, 6-9 rooms with props and people, shots [phrase, room, zoom, x, y, LABEL, LABEL2], nums, mood, cover. Timing comes from phrases copied word for word from the script.
+Steps: voice mp3 + word json in studio/scripts/voice -> prep.py -> `bash sheets.sh name slug` (LOOK at the sheet) -> `./one.sh slug` -> `python3 qc.py slug` (words, loudness, frozen or dark parts).

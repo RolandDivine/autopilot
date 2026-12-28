@@ -1,0 +1,100 @@
+const LIME='#C6FF3D';const X=module.exports={};
+const A={skin:'#8d5636',hair:'#241a18'},Bk={skin:'#5f3a26',hair:'#17100e'},E={skin:'#e8b58c',hair:'#2a1c16'},Wh={skin:'#f0c39c',hair:'#8a4b20'};
+X['her-handwriting']={shell:'house',sky:'dusk',cast:{her:{...A,shirt:'#ffb52e',style:1},mum:{...A,hair:'#b9bccb',shirt:'#e2453c',style:3}},
+rooms:[{items:[['drawer',760],['window',280,{y:470,rain:1}],['p',380,'her','sad',{acts:[['She finds','read']]}],['photo',760,{y:560,s:1.1,rib:1}]]},
+{items:[['bigtable',500],['book',500,{y:650,open:1,s:1.9,fade:'ink is almost'}],['bubble',700,{y:300,t:"a pinch,|you'll know",a:'a pinch',w:420}]]},
+{items:[['p',300,'her','shrug',{acts:[['So she takes','phone']]}],['phone',720,{s:1.35,a:'So she takes',t:"2 cups flour||1 onion|chopped"}]],fx:[['q',"But she doesn't",'So she takes']]},
+{items:[['robot',260,{d:'work',m:'talk'}],['paper',640,{y:800,s:1.7,t:"flour|onion|butter|a pinch of ?",z2:42,a:'It reads'}]],wall:'#cfe9e4'},
+{items:[['stove',720,{s:1.2}],['p',400,'mum','talk',{s:1.05}],['bubble',560,{y:260,t:'only she|knows this',a:'Only her',w:380}]],wall:'#ffd3d3'},
+{items:[['stove',800],['p',560,'mum','talk',{fl:-1}],['p',240,'her','phone',{acts:[['Ask what','hug']]}]],fx:[['hearts','AI can save',null]]}],
+shots:[[0,0,1.0,470,420],['She finds',0,1.35,560,470],['The ink',1,1.02,500,470,'THE INK','IS FADING'],['a pinch',1,1.15,560,380],["But she doesn't",2,1.05,430,450],['So she takes',2,1.02,560,440],['It reads',3,1.0,480,430,'AI CAN READ','FADED INK'],['It even marks',3,1.35,640,560],["But it can't",4,1.05,520,450],['So if yours',5,1.0,480,440,'CALL HER','TONIGHT'],['Ask what',5,1.25,430,470],['AI can save',-1,1]],
+mood:[[0,'dark'],['So she takes','light'],["But it can't",'dark'],['So if yours','warm']],send:'YOUR BROTHER|OR YOUR SISTER',end:5,cover:["YOUR MUM'S RECIPES",'ARE FADING','SAVE THEM TONIGHT',1,2],key:0,bpm:84};
+X['the-message-he-couldnt-send']={shell:'phone',shellc:'#dfe6f5',sky:'night',cast:{son:{...E,shirt:'#38b6a5'},dad:{...E,hair:'#c7cbd8',shirt:'#8a5230'}},
+rooms:[{items:[['window',240,{y:480,n:1}],['chair',430],['p',440,'son','sadphone',{sit:1,y:830}],['clock',800,{y:480,h:11,v:.5}],['table',780]]},
+{items:[['robot',250,{d:'work',m:'talk'}],['paper',650,{s:1.75,y:800,a:"It's perfect",t:'DEAR FATHER,|I sincerely|regret any|inconvenience.',z2:34}],['check',880,{y:360,s:.7,a:'in the right'}]],wall:'#cfe9e4'},
+{items:[['p',330,'son','read',{acts:[['and feels nothing','sad'],['So he deletes','type']]}],['paper',700,{s:1.5,y:760,t:'DEAR FATHER,|I sincerely...',z2:36,z:'So he deletes'}],['x',700,{y:660,a:'So he deletes',z:'He writes'}]],wall:'#d9d2f7'},
+{items:[['phone',680,{s:1.6,a:'He writes',t:"Dad, I don't|know how to|start this."}],['p',280,'son','phone'],['heart',300,{y:420,a:'the truest'}]],wall:'#ffd3d3'},
+{items:[['robot',240,{d:'work'}],['paper',520,{y:800,t:'FORM',z2:70,a:'The form'}],['envelope',790,{y:800,t:'BANK',a:'The email to'}],['check',520,{y:460,s:.6,a:'The form'}],['check',790,{y:560,s:.6,a:'The email to'}]],wall:'#fff0b8'},
+{items:[['door',780,{o:'send you',lit:1,in:'#ffe48a',c:'#8a5230'}],['p',790,'dad','stand',{fl:-1,a:'send you',to:[600,null,"Even if it's",1],acts:[["Even if it's",'hug']]}],['p',220,'son','sad',{to:[430,null,"Even if it's",1],acts:[["Even if it's",'hug']]}]],fx:[['hearts','Follow me',null]]}],
+shots:[[0,0,1.05,450,470],['Tonight he',0,1.4,460,480],['It takes three',1,1.02,480,440,'3 SECONDS','PERFECT'],['He reads it',2,1.02,480,450],['And his father',2,1.3,340,440],['So he deletes',2,1.05,600,480],['He writes',3,1.0,480,430],["it's the truest",3,1.2,560,420,'THE TRUEST','LINE'],['Use AI for',4,1.0,500,470,'USE AI','FOR THIS'],['But when someone',5,1.0,500,450],['send you',5,1.12,560,460,'SEND YOU']],
+mood:[[0,'dark'],['It takes three','light'],['and feels nothing','dark'],['He writes','warm']],snd:[['So he deletes','slam'],['send you','harp']],send:'SOMEONE YOU SHOULD|HAVE CALLED',end:5,cover:["DON'T LET AI",'SAY SORRY','FOR YOU',3,'the truest'],key:-2,bpm:80};
+
+X['the-friend-who-always-agrees']={shell:'theatre',shellc:'#5a63c9',sky:'dusk',cast:{her:{...Wh,shirt:'#c25a9e',style:3},pal:{...Bk,shirt:'#ffb52e',style:1}},
+rooms:[{items:[['p',300,'her','cross',{fl:-1}],['p',720,'pal','cross'],['fire',510,{r:1.1}]],wall:'#ffd3d3'},
+{items:[['p',280,'her','phone',{acts:[["She feels so",'cheer']]}],['robot',720,{m:'talk',d:'wave'}],['bubble',640,{y:330,t:'You were right!',a:'It says',w:460}]],wall:'#cfe9e4'},
+{items:[['bars',500,{v:[.78,1.16],g:'On average they',t:'PEOPLE||AI',cs:['#ffb52e','#5dff8f']}]],wall:'#d9d2f7'},
+{items:[['p',330,'her','cross'],['mirror',700,{h:560,w:300}],['p',700,'her','cheer',{s:.75,y:830}],['bubble',300,{y:330,t:"I'm not sorry",a:'people were less',w:400}]],wall:'#fff0b8'},
+{items:[['p',760,'pal','sad',{to:[1160,null,'it cost her',1.6]}],['p',300,'her','sad'],['door',880,{o:'it cost her',c:'#8a5230'}]],dark:['it cost her',null]},
+{items:[['robot',240,{m:'talk'}],['list',640,{y:810,g:'argue the other',d:1.5,w:600,t:"Argue the other side|What am I not seeing?|What would she say?",ck:1}]],wall:'#cfe9e4'},
+{items:[['p',340,'her','hug'],['p',620,'pal','hug',{fl:-1}],['robot',870,{s:.7,d:'wave'}]],fx:[['hearts','A good friend',null]],wall:'#d5ecc8'}],
+shots:[[0,0,1.05,500,470],['she asks AI',1,1.0,500,440],['She feels so',1,1.35,320,460],["And that's the",1,1.1,620,430],['Researchers tested',2,1.0,500,430],['And after talking',3,1.02,500,450,'LESS WILLING','TO SAY SORRY'],['So the machine',4,1.05,560,460],['Next time',5,1.0,500,470,'ASK IT','DIFFERENTLY'],['Tell me what',5,1.12,600,480],['A good friend',6,1.02,500,450]],
+nums:[{a:'forty-nine percent',z:'And after talking',to:49,post:'%',sub:'more often on your side'}],
+mood:[[0,'tense'],['she asks AI','light'],["And that's the",'dark'],['Next time','light'],['A good friend','warm']],snd:[['it cost her','slam']],send:'A FRIEND WHO|TELLS YOU THE TRUTH',end:6,cover:['WHY CHATGPT','ALWAYS AGREES','WITH YOU',1,'It says'],key:2,bpm:98};
+
+X['the-student-in-the-glass']={shell:'head',shellc:'#8d5636',sky:'teal',cast:{boy:{...A,shirt:'#5a8bff'},t:{...Wh,hair:'#b9bccb',shirt:'#8a5230',style:3}},
+rooms:[{items:[['p',330,'boy','cheer'],['paper',690,{s:1.4,y:760,t:'A+',z2:150,f:'#2fae5a'}]],fx:[['confetti',.2,"he can't remember"]],wall:'#fff0b8'},
+{items:[['robot',330,{d:'work',m:'talk'}],['desk',700],['switch',500,{y:470,on:'He pressed send'}]],wall:'#cfe9e4'},
+{items:[['brain',500,{y:760,s:1.6,off:'the room inside'}],['p',150,'t','talk',{s:.9}],['bubble',310,{y:290,t:'So, what does|it mean?',a:'the teacher asks',w:380}]],dark:['the room inside','At MIT']},
+{items:[['p',170,'boy','write',{s:.9}],['brain',500,{y:560,s:.9}],['rack',820],['list',500,{y:830,w:460,t:'54 people|weakest activity|small, early study',g:'while they wrote',d:2.6}]],wall:'#d9d2f7'},
+{items:[['p',280,'boy','think'],['paper',650,{s:1.3,y:800,t:'my essay?',a:'they struggled'}]],fx:[['q','they struggled',"It's a small"]],wall:'#ffd3d3'},
+{items:[['desk',330],['p',200,'boy','write'],['paper',700,{s:1.5,y:640,a:'Write it badly',t:'my own|messy draft',z2:54}],['robot',820,{a:'Then ask AI',m:'talk'}],['bubble',560,{y:250,t:'Why do you|think that?',a:'question you',w:360}]],wall:'#d5ecc8'},
+{items:[['p',430,'boy','lift',{s:1.05}],['dumbbell',430,{y:400,s:1.4}],['brain',800,{y:520,s:.8,on:'Your brain is'}],['robot',820,{s:.6,d:'idle'}]],wall:'#ffe3c2'}],
+shots:[[0,0,1.05,500,450],['AI wrote the',1,1.02,450,460],['Now the teacher',2,1.05,450,440],['the room inside',2,1.3,500,470,'LIGHTS OUT'],['At MIT',3,1.0,500,450,'MIT STUDY'],['and they struggled',4,1.05,470,460,"CAN'T QUOTE",'THEIR OWN ESSAY'],['But you already',4,1.35,320,440],['So flip it',5,1.0,480,450,'WRITE IT BADLY','FIRST'],['Then ask AI',5,1.15,640,420],['Your brain is',6,1.02,520,440,'YOUR BRAIN','IS A GYM']],
+mood:[[0,'light'],['the room inside','dark'],['At MIT','light'],['So flip it','drive']],snd:[['the room inside','gong'],['Your brain is','boom']],send:'A STUDENT|YOU LOVE',end:6,cover:['IS CHATGPT MAKING','YOUR BRAIN','GO DARK?',2,'the room inside'],key:-3,bpm:104};
+
+X['the-new-intern']={shell:'tower',shellc:'#5a63c9',sky:'night',cast:{boss:{...Bk,shirt:'#ffb52e',style:1},fake:{...Wh,shirt:'#39405f',hair:'#444'}},
+rooms:[{items:[['door',180,{h:420,c:'#e2453c'}],['door',820,{h:420,c:'#38b6a5'}],['robot',500,{d:'grab',s:1.15}],['key',700,{y:660,a:'every key',s:.9}],['key',760,{y:660,r:.5,a:'every key'}],['key',640,{y:660,r:-.5,a:'every key'}]]},
+{items:[['robot',240,{d:'work'}],['envelope',480,{y:520,a:'It can open',s:.8}],['files',760,{a:'move your files',s:.9}],['coins',480,{n:8,a:'spend your money',s:1.2}]],wall:'#fff0b8'},
+{items:[['robot',230,{d:'work'}],['envelope',640,{y:820,a:'So it cleans'}],['envelope',740,{y:640,a:'So it cleans'}],['envelope',560,{y:500,a:'So it cleans'}]],wall:'#cfe9e4'},
+{items:[['envelope',330,{y:800,s:1.3}],['paper',330,{y:640,s:1,c:'#ffd3d3',t:'SEND ME|THE MONEY',z2:48,f:'#c0394a',a:'has a hidden'}],['p',800,'fake','laugh',{fl:-1,a:"can't tell a"}],['robot',580,{a:"can't tell a"}]],wall:'#ffd3d3',fx:[['q',"can't tell a",'So treat it']]},
+{items:[['p',220,'boss','point'],['key',470,{y:680,s:1.1,a:'Give it one'}],['robot',720,{d:'wave'}],['door',900,{h:460,c:'#38b6a5'}]],wall:'#d5ecc8'},
+{items:[['robot',240,{d:'work'}],['desk',500],['p',800,'boss','point',{fl:-1}],['sign',640,{y:420,t:'YOU PRESS SEND',a:'but you press',w:460,c:LIME}]],wall:'#d9d2f7'},
+{items:[['p',300,'boss','hug'],['robot',620,{d:'grab'}],['key',460,{y:640,a:'give it another'}],['key',520,{y:640,r:.4,a:'give it another'}]],wall:'#ffe3c2',fx:[['confetti','Trust is',null]]}],
+shots:[[0,-1,1],['It never sleeps',0,1.05,500,470],['every key',0,1.3,640,450,'EVERY KEY!'],["That's an AI",0,1.05,500,450,'AN AI AGENT'],['A chatbot talks',1,1.0,500,470],["It's told to",2,1.02,460,460],['And one of',3,1.05,420,460,'A HIDDEN','INSTRUCTION'],["can't tell a",3,1.1,640,450],['So treat it',4,1.02,480,460,'ONE KEY','ONE ROOM'],['Let it write',5,1.02,520,470],['Then when',6,1.05,480,460],['Trust is',-1,1.05]],
+mood:[[0,'light'],['And one of','tense'],['So treat it','light'],['Trust is','warm']],snd:[['has a hidden','gong']],send:'SOMEONE WHO JUST|SWITCHED ON AN AGENT',end:6,cover:['WHAT IS AN','AI AGENT?','GIVE IT ONE KEY',0,'every key'],key:1,bpm:106};
+
+X['the-secret-at-3am']={shell:'house',shellc:'#4d568c',roofc:'#39406a',sky:'night',ground:'#2b3b52',cast:{him:{...A,shirt:'#5a8bff'},pal:{...E,shirt:'#ffb52e'}},
+rooms:[{items:[['window',210,{y:460,n:1}],['bed',640],['p',560,'him','phone',{sit:1,y:812}],['clock',850,{y:420,h:3,m:0,v:0,r:80}]],wall:'#a9acd8'},
+{items:[['robot',650,{m:'talk',s:1.15}],['p',280,'him','talk'],['heart',470,{y:460,a:"It's kind",s:.8}]],wall:'#b9d6e0'},
+{items:[['pipe',500,{h:900}],['p',210,'him','think']],wall:'#c7c1ea'},
+{items:[['pipe',180,{h:900}],['files',560],['files',560,{y:400,s:.8}],['paper',850,{y:700,a:'it can be',t:'KEPT',z2:80,r:.1}]],wall:'#aab6d6'},
+{items:[['list',470,{y:800,w:640,g:'No passwords',d:1.1,t:"No passwords|No bank numbers|No one else's secrets"}],['x',850,{y:640,s:.8,a:'No passwords'}]],wall:'#e6c3c9'},
+{items:[['desk',300],['p',160,'him','type'],['sign',660,{y:430,t:'TRAINING',w:360,c:'#fff'}],['switch',660,{y:640,s:1.2,on:'turn off training'}]],wall:'#c3dcc9'},
+{items:[['sofa',500],['p',380,'him','cry',{sit:1,y:830,acts:[["It can't come",'sad']]}],['p',1200,'pal','stand',{to:[620,null,'let one human',1.6],acts:[['A machine can','hug']],fl:-1}],['lamp',850]],wall:'#ffe3c2',fx:[['hearts','sit with you',null]]}],
+shots:[[0,0,1.05,520,460],['It listens',1,1.02,460,450],['But look underneath',2,1.0,480,480,'LOOK','UNDERNEATH'],['Everything he types',3,1.0,480,450],['it can be kept',3,1.15,600,430],["That doesn't mean",1,1.2,470,450],['No passwords',4,1.02,520,480,'NEVER TYPE','THESE'],['Check the privacy',5,1.02,500,480,'CHECK','SETTINGS'],["And if it's",6,1.02,520,460],['A machine can',6,1.2,500,480]],
+mood:[[0,'dark'],['It listens','warm'],['But look underneath','tense'],['No passwords','light'],["And if it's",'warm']],send:"SOMEONE WHO'S BEEN|QUIET LATELY",end:6,cover:['NEVER TELL','CHATGPT','THIS',4,'No one elses'],key:-4,bpm:78};
+
+X['the-interview-in-the-mirror']={shell:'theatre',shellc:'#a62f24',sky:'dusk',cast:{him:{...Bk,shirt:'#ffffff'},boss:{...Wh,shirt:'#39405f',hair:'#777'},n1:{...E,shirt:'#e2453c',s:.55},n2:{...A,shirt:'#ffd23f',s:.55},n3:{...Bk,shirt:'#38b6a5',s:.55}},
+rooms:[{items:[['curtain',500],['table',640],['p',830,'boss','shrug',{fl:-1}],['p',300,'him','sad'],['bubble',620,{y:360,t:"We've gone with|someone else",w:440,a:'eleven times'}]],wall:'#5a2030',floor:'#7a4a2c'},
+{items:[['rope',500,{n:7}],['p',200,'n1','run',{to:[800,null,'pulling every',1.6]}],['p',500,'n2','scared'],['p',780,'n3','run',{fl:-1,to:[250,null,'pulling every',1.6]}]],wall:'#d9d2f7'},
+{items:[['desk',340],['p',200,'him','type'],['paper',640,{y:560,t:'JOB ADVERT',a:'He pastes in',z2:50}],['robot',800,{m:'talk'}],['bubble',560,{y:260,t:"You're the|interviewer",a:"you're the interviewer",w:380}]],wall:'#cfe9e4'},
+{items:[['p',300,'him','scared',{acts:[['The fifth','talk'],['By the tenth','calm']]}],['robot',760,{m:'talk'}],['sign',520,{y:380,t:'ANSWER 1',a:'The first answer',z:'The fifth',c:'#ff8a7a'}],['sign',520,{y:380,t:'ANSWER 5',a:'The fifth',z:'By the tenth'}],['sign',520,{y:380,t:'ANSWER 10',a:'By the tenth',c:LIME}]],wall:'#fff0b8'},
+{items:[['spot',330,{w:220}],['p',330,'him','talk'],['table',700],['p',860,'boss','stand',{fl:-1,acts:[["You don't have",'cheer']]}],['check',620,{y:460,s:.7,a:'for the first'}]],wall:'#ffd3d3',fx:[['confetti',"You don't have",null]]}],cols:1,
+shots:[[0,0,1.05,520,460],["He's not bad",0,1.35,340,470],['Under the stage',1,1.02,500,470,'YOUR NERVES'],['So tonight',2,1.0,500,450],['Ask me one',2,1.25,700,440,'ONE QUESTION','AT A TIME'],['The first answer',3,1.02,520,460],['By the tenth',3,1.2,420,460],["It won't promise",4,1.02,540,460],["You don't have",4,1.2,460,450,"YOU'VE BEEN",'HERE BEFORE']],
+mood:[[0,'dark'],['Under the stage','tense'],['So tonight','light'],['By the tenth','drive']],snd:[['eleven times','slam'],["You don't have",'cheer']],send:'SOMEONE|STILL LOOKING',end:4,cover:['11 INTERVIEWS','11 TIMES NO','THEN HE TRIED THIS',0,'eleven times'],key:3,bpm:108};
+
+X['the-photo-that-lied']={shell:'box',shellc:'#ffb52e',sky:'day',cast:{her:{...Wh,shirt:'#38b6a5',style:1},kid:{...A,shirt:'#ffd23f',s:.6},guy:{...E,shirt:'#39405f'}},
+rooms:[{items:[['sofa',420],['p',400,'her','cry',{sit:1,y:830}],['tv',760,{y:560,t:'',c:'#9fc3dd',s:.8}],['p',740,'kid','cry',{y:500,s:.62}]],wall:'#d9d2f7'},
+{items:[['house',240,{s:.8}],['p',560,'kid','cry'],['p',800,'kid','sad',{s:.7}]],out:'storm',floor:'#4f7fa8',fx:[['rain',0,null]]},
+{items:[['crowd',500,{n:8}],['rain',500,{k:'tear',n:10}],['phone',500,{y:540,s:.8,c:'#ff9ab8',t:'SHARED'}]],wall:'#ffd3d3'},
+{items:[['filmcam',230],['tv',640,{y:700,t:'NO FLOOD|NO CHILD',c:'#5dff8f'}],['robot',860,{d:'work',s:.85}],['spot',620,{w:260}]],wall:'#b9bfe0'},
+{items:[['p',260,'her','think'],['paper',650,{y:780,s:1.3,t:'1 2 3 4 5 6?',z2:60}],['x',650,{y:700,a:'getting harder'}]],wall:'#fff0b8'},
+{items:[['list',500,{y:810,w:700,g:'Who posted it',d:1.5,ck:1,t:'Who posted it first?|Is real news showing it?|Search the picture|How old is it?'}]],wall:'#cfe9e4'},
+{items:[['p',250,'guy','laugh'],['sign',640,{y:560,t:'DONATE NOW',c:'#ff5a4a',f:'#fff',w:480}],['coins',560,{n:7}],['coins',700,{n:10}]],wall:'#ffd3d3'},
+{items:[['heart',330,{y:760,s:2}],['door',330,{y:830,s:.5,o:'using it as',c:'#8e1f3a',lit:1}],['p',760,'guy','walk',{fl:-1,to:[420,null,'using it as',1.4]}]],wall:'#f3d3ea'}],
+shots:[[0,0,1.05,520,470],['What if nobody',0,1.5,740,420],['A child',1,1.02,500,470],['A million people',2,1.0,500,450],['Now walk behind',3,1.02,540,460,'BEHIND THE','PICTURE'],['Just a machine',3,1.25,760,470],['Counting fingers',4,1.05,480,460],["So don't look",5,1.0,500,480,'LOOK AROUND','IT'],['Search the picture',5,1.12,500,520],['And watch for',6,1.02,480,460,'WATCH FOR','THIS BUTTON'],["Your heart isn't",7,1.05,460,470]],
+mood:[[0,'dark'],['Now walk behind','tense'],['Counting fingers','light'],['And watch for','tense'],["Your heart isn't",'warm']],snd:[['Now walk behind','swell']],send:'WHOEVER SHARES|EVERYTHING',end:7,cover:['YOU CRIED AT','A FAKE PHOTO','HOW TO TELL',0,1],key:0,bpm:92};
+
+X['the-password-he-never-told']={shell:'house',shellc:'#8a7fb4',roofc:'#5a3f8a',sky:'dusk',cast:{wife:{...A,shirt:'#c25a9e',style:3},him:{...A,shirt:'#5a63c9',hair:'#9a9eb0'},law:{...E,shirt:'#39405f'}},
+rooms:[{items:[['p',340,'him','hug'],['p',600,'wife','hug',{fl:-1}],['photo',850,{y:520}],['plant',140]],wall:'#ffe3c2'},
+{items:[['drawer',680],['p',340,'wife','sad'],['crate',680,{y:560,s:.55,t:'?',a:'she finds'}],['photo',180,{y:420,rib:1,k:'#8d5636'}]],wall:'#d9d2f7'},
+{items:[['vault',620,{s:1.4,sp:1}],['p',220,'wife','think'],['bubble',260,{y:300,t:'his birthday?',a:'She tries his',z:'She tries hers',w:360}],['bubble',260,{y:300,t:'my birthday?',a:'She tries hers',z:'The vault',w:360}],['x',620,{y:600,a:"doesn't care",s:1.2}]],wall:'#b9bfe0'},
+{items:[['counter',500,{t:'MANAGER'}],['sign',500,{y:480,t:'NOBODY HERE',c:'#ff8a7a',a:"There's no manager"}]],wall:'#cfe9e4',dark:["There's no manager",'Analysts at']},
+{items:[['rain',500,{n:4}],['coins',200,{n:14}],['coins',330,{n:9}],['coins',480,{n:16}],['coins',620,{n:7}],['coins',780,{n:13}],['x',500,{y:640,s:1.3,a:'gone for good'}]],wall:'#fff0b8'},
+{items:[['desk',300],['p',150,'him','write'],['list',700,{y:800,w:480,g:'Just what exists',d:.95,ck:1,t:'What exists|Where it is|Who can help'}]],wall:'#d5ecc8'},
+{items:[['lawyer',700],['p',300,'law','talk'],['x',500,{y:470,s:.7,a:'Never put'}],['phone',500,{y:760,s:.6,t:'secret|words',a:'Never put'}]],wall:'#dfe6f5'},
+{items:[['p',300,'wife','read'],['envelope',640,{y:700,s:1.3,heart:1}],['photo',880,{y:520}]],wall:'#ffd3d3',fx:[['hearts','You protected',null]]}],
+shots:[[0,0,1.05,500,470],["After he's gone",1,1.02,500,460],['Everything he saved',2,1.0,480,450],['The vault',2,1.25,620,440,"IT DOESN'T","CARE"],["There's no manager",3,1.05,500,460],['Analysts at',4,1.0,500,480],['So write a',5,1.0,480,470,'WRITE A','LETTER'],['Then ask a',6,1.02,480,460],['Never put',6,1.2,500,460],['You protected',7,1.02,480,460]],
+nums:[{a:'three point seven',z:'Some of that',to:3.7,dp:1,post:'M BTC',sub:'could be lost for good'}],
+mood:[[0,'warm'],["After he's gone",'dark'],['So write a','light'],['You protected','warm']],snd:[["doesn't care",'slam']],send:"THE PERSON YOU'D|LEAVE IT TO",end:7,cover:['HE DIED WITH','THE PASSWORD','TELL YOUR FAMILY',2,"doesn't care"],key:-1,bpm:82};
+for(const f of['./s2.js','./s3.js','./s4.js'])if(require('fs').existsSync(__dirname+'/'+f))Object.assign(X,require(f));

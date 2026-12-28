@@ -26,9 +26,10 @@ concurrency:
 jobs:
   videos:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
+        timeout-minutes: 6   # 28 Dec 2026: a frozen download blocked every post for an hour
       - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
       - run: |
           git config user.name "autopilot"

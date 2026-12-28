@@ -1,29 +1,54 @@
 {
- "liclip-inside-the-ai-building": {
-  "video": "studio/cutaway/inside-the-ai-building/inside-the-ai-building.mp4",
-  "cover": "assets/covers/inside-the-ai-building.jpg",
-  "title": "What Happens When You Ask AI a Question? Inside the Building",
+ "liclip-the-taxi-with-no-address": {
+  "video": "studio/explainers/the-taxi-with-no-address/the-taxi-with-no-address.mp4",
+  "cover": "assets/covers/the-taxi-with-no-address.jpg",
+  "title": "How to Write Better AI Prompts: The 4-Part Address",
   "youtube": true,
   "playlist": "AI Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Getting rubbish answers from AI? You forgot to give it the address.\n\nHow do I write a better AI prompt? Use 4 parts: role, task, context, format. Google's own guide uses the same four and calls the first one persona.\n\nBefore: \"Help my bakery.\" After: \"Act as a copywriter. Write 3 captions for my bakery's Saturday sale on sourdough. Audience: local families. Under 15 words each, friendly tone.\"\n\nHow long should it be? Google says its most successful prompts average about 21 words, while people often type fewer than 9.\n\nA better prompt gives a better draft, not a guaranteed fact. Check names, numbers and claims.\n\nShort prompt or long prompt: what do you use?\n\nFollow for the next story, and send this to someone who says AI is useless.\n\nAI-made animation and voice.\n\n#AIPrompts #ChatGPT #PromptEngineering #AITips #Productivity",
+  "li_text": "Getting rubbish answers from AI? You forgot to give it the address.\n\nHow do I write a better AI prompt? Use 4 parts: role, task, context, format. Google's own guide uses the same four and calls the first one persona.\n\nBefore: \"Help my bakery.\" After: \"Act as a copywriter. Write 3 captions for my bakery's Saturday sale on sourdough. Audience: local families. Under 15 words each, friendly tone.\"\n\nHow long should it be? Google says its most successful prompts average about 21 words, while people often type fewer than 9.\n\nA better prompt gives a better draft, not a guaranteed fact. Check names, numbers and claims.\n\nShort prompt or long prompt: what do you use?\n\nFollow for the next story, and send this to someone who says AI is useless.\n\nAI-made animation and voice.\n\n#AIPrompts #ChatGPT #PromptEngineering #AITips #Productivity",
+  "at": "10:00",
+  "approved": true
+ },
+ "liclip-he-has-been-here-before": {
+  "video": "studio/explainers/he-has-been-here-before/he-has-been-here-before.mp4",
+  "cover": "assets/covers/he-has-been-here-before.jpg",
+  "title": "Bitcoin Crash History: He Has Fallen Off This Cliff Before",
+  "youtube": true,
+  "playlist": "Crypto & Money Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Holding Bitcoin through a crash? It has been at the bottom of this cliff before.\n\nHow bad were past Bitcoin crashes? From December 2017 it fell 83% in about a year. From November 2021 it fell 74%.\n\nHow long did it take to come back? After those two bottoms, about 24 months and 16 months to reach a new high.\n\nWhere is it now? By 5 December 2026 it was down about 67% from its October 2025 high.\n\nTwo comebacks are not a rule. A new high may take far longer, or never come. Education, not financial advice.\n\nBig crash: do you freeze or do you plan?\n\nFollow for the next story, and send this to the friend who only checks on green days.\n\nAI-made animation and voice.\n\n#Bitcoin #BitcoinCrash #Crypto #Investing #MoneyLessons",
+  "li_text": "Holding Bitcoin through a crash? It has been at the bottom of this cliff before.\n\nHow bad were past Bitcoin crashes? From December 2017 it fell 83% in about a year. From November 2021 it fell 74%.\n\nHow long did it take to come back? After those two bottoms, about 24 months and 16 months to reach a new high.\n\nWhere is it now? By 5 December 2026 it was down about 67% from its October 2025 high.\n\nTwo comebacks are not a rule. A new high may take far longer, or never come. Education, not financial advice.\n\nBig crash: do you freeze or do you plan?\n\nFollow for the next story, and send this to the friend who only checks on green days.\n\nAI-made animation and voice.\n\n#Bitcoin #BitcoinCrash #Crypto #Investing #MoneyLessons",
+  "at": "13:00",
+  "approved": true
+ },
+ "liclip-push-the-car-first": {
+  "video": "studio/explainers/push-the-car-first/push-the-car-first.mp4",
+  "cover": "assets/covers/push-the-car-first.jpg",
+  "title": "How to Get Motivated: Stop Waiting, Push the Car",
+  "youtube": true,
+  "playlist": "Discipline & Growth",
   "linkedin": true,
   "facebook": false,
-  "reel_caption": "What happens when you ask AI a question? A whole building goes to work.\n\nHow hot does it get? One modern AI cabinet holds 72 chips and pulls about 120 kilowatts. That is roughly 80 space heaters in the space of a fridge.\n\nHow do they cool it? Cold air first, then liquid pressed right onto the chips, then fans on the roof.\n\nWhat if the power goes? Batteries take over straight away, then diesel generators start by themselves.\n\nDesigns differ. Not every data center uses liquid cooling or clean agent gas; some use other systems.\n\nWhich part surprised you more: the heat or the batteries?\n\nFollow for the next one, and send this to someone who thinks the cloud is in the sky.\n\nSources: NVIDIA, The Register, Schneider Electric, Uptime Institute. Animated in code, AI voice.\n\n#AI #DataCenter #HowItWorks #TechExplained #ChatGPT",
-  "li_text": "What happens when you ask AI a question? A whole building goes to work.\n\nHow hot does it get? One modern AI cabinet holds 72 chips and pulls about 120 kilowatts. That is roughly 80 space heaters in the space of a fridge.\n\nHow do they cool it? Cold air first, then liquid pressed right onto the chips, then fans on the roof.\n\nWhat if the power goes? Batteries take over straight away, then diesel generators start by themselves.\n\nDesigns differ. Not every data center uses liquid cooling or clean agent gas; some use other systems.\n\nWhich part surprised you more: the heat or the batteries?\n\nFollow for the next one, and send this to someone who thinks the cloud is in the sky.\n\nSources: NVIDIA, The Register, Schneider Electric, Uptime Institute. Animated in code, AI voice.\n\n#AI #DataCenter #HowItWorks #TechExplained #ChatGPT",
+  "reel_caption": "Still waiting to feel motivated? You have the order backwards.\n\nHow do I get motivated? Start before you feel it. Shoes on, page open, one bad first line. The feeling often turns up after you move.\n\nIs there proof? Behavioural activation is a therapy built on planned action. A 2014 review of 26 trials with 1,524 people found it clearly reduced depression.\n\nWhat if 5 minutes feels like nothing? Good. It's meant to be too small to argue with.\n\nThat research was on depression, not laziness, and many of the trials were low quality. If you feel very low, please speak to a professional.\n\nPush first or wait for the mood: which is you?\n\nFollow for the next story, and send this to someone who's stuck.\n\nAI-made animation and voice.\n\n#Motivation #Discipline #Procrastination #SelfImprovement #Mindset",
+  "li_text": "Still waiting to feel motivated? You have the order backwards.\n\nHow do I get motivated? Start before you feel it. Shoes on, page open, one bad first line. The feeling often turns up after you move.\n\nIs there proof? Behavioural activation is a therapy built on planned action. A 2014 review of 26 trials with 1,524 people found it clearly reduced depression.\n\nWhat if 5 minutes feels like nothing? Good. It's meant to be too small to argue with.\n\nThat research was on depression, not laziness, and many of the trials were low quality. If you feel very low, please speak to a professional.\n\nPush first or wait for the mood: which is you?\n\nFollow for the next story, and send this to someone who's stuck.\n\nAI-made animation and voice.\n\n#Motivation #Discipline #Procrastination #SelfImprovement #Mindset",
   "at": "16:00",
   "approved": true
  },
- "liclip-the-confident-stranger": {
-  "video": "studio/explainers/the-confident-stranger/the-confident-stranger.mp4",
-  "cover": "assets/covers/the-confident-stranger.jpg",
-  "title": "Can You Trust ChatGPT? He Smiled and Made It Up",
+ "liclip-the-shop-on-the-empty-island": {
+  "video": "studio/explainers/the-shop-on-the-empty-island/the-shop-on-the-empty-island.mp4",
+  "cover": "assets/covers/the-shop-on-the-empty-island.jpg",
+  "title": "Why Startups Fail: The App Nobody Asked For",
   "youtube": true,
-  "playlist": "AI Explained",
-  "linkedin": true,
+  "playlist": "Build a Business",
+  "linkedin": false,
   "facebook": false,
-  "reel_caption": "Do you trust ChatGPT at work? He smiles, and he may have made it all up.\n\nHas that happened? Yes. In 2023, two New York lawyers used six court cases that ChatGPT had invented. They and their firm were fined $5,000.\n\nWhy does AI do it? It predicts the next word. A wrong guess sounds just as sure as a right one.\n\nWhat should you ask? Where did you get this? Can you give me the link? What are you not sure about? Then open the link yourself.\n\nAI is still useful. Just check it before you rely on it. Save these for work tomorrow.\n\nAI: helpful friend or confident liar?\n\nFollow for the next story, and send this to one person who believes everything AI says.\n\nAI-made animation and voice.\n\n#AI #ChatGPT #AITips #TechExplained #WorkSmarter",
-  "li_text": "Do you trust ChatGPT at work? He smiles, and he may have made it all up.\n\nHas that happened? Yes. In 2023, two New York lawyers used six court cases that ChatGPT had invented. They and their firm were fined $5,000.\n\nWhy does AI do it? It predicts the next word. A wrong guess sounds just as sure as a right one.\n\nWhat should you ask? Where did you get this? Can you give me the link? What are you not sure about? Then open the link yourself.\n\nAI is still useful. Just check it before you rely on it. Save these for work tomorrow.\n\nAI: helpful friend or confident liar?\n\nFollow for the next story, and send this to one person who believes everything AI says.\n\nAI-made animation and voice.\n\n#AI #ChatGPT #AITips #TechExplained #WorkSmarter",
-  "at": "16:00",
-  "approved": false,
-  "hold_reason": "28 Dec 2026: slot taken by the first cutaway explainer; remake this story in studio/cutaway format"
+  "reel_caption": "Building an app right now? Talk to 5 people before you add another feature.\n\nWhy do startups fail? CB Insights studied 431 venture-backed companies that shut down since 2023. 43% had poor product-market fit, meaning too few people wanted it enough.\n\nIsn't money the real reason? 70% ran out of capital. Companies could list more than one reason, so the two overlap.\n\nWhat should I ask users? Not \"would you use this?\" Ask when the problem last hurt, what they did, and what it cost them.\n\n5 chats won't prove a market. They can show you a wrong turn while it's still cheap. Education, not financial advice.\n\nBuild first or ask first: which are you?\n\nFollow for the next story, and send this to the friend with a secret app idea.\n\nAI-made animation and voice.\n\n#Startups #StartupTips #Founders #ProductMarketFit #Entrepreneur",
+  "li_text": "Building an app right now? Talk to 5 people before you add another feature.\n\nWhy do startups fail? CB Insights studied 431 venture-backed companies that shut down since 2023. 43% had poor product-market fit, meaning too few people wanted it enough.\n\nIsn't money the real reason? 70% ran out of capital. Companies could list more than one reason, so the two overlap.\n\nWhat should I ask users? Not \"would you use this?\" Ask when the problem last hurt, what they did, and what it cost them.\n\n5 chats won't prove a market. They can show you a wrong turn while it's still cheap. Education, not financial advice.\n\nBuild first or ask first: which are you?\n\nFollow for the next story, and send this to the friend with a secret app idea.\n\nAI-made animation and voice.\n\n#Startups #StartupTips #Founders #ProductMarketFit #Entrepreneur",
+  "at": "20:00",
+  "approved": true
  }
 }

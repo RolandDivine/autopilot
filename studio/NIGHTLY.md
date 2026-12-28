@@ -16,6 +16,8 @@ if anything is >40 min late. No Claude session triggers or watches posting any m
 build does NOT dispatch post.yml/videos.yml except to post something it built for a time that has already passed.
 Token rules: keep the nightly run short. Build, check, commit, push, then stop. Don't read images unless you have to. Don't poll in loops. No chat messages unless something needs Roland.
 
+## FOUR A DAY (Roland, 28 Dec 2026, 19:42): post 4 videos a day at 10:00, 13:00, 16:00 and 20:00 UTC, all formats mixed, at least one AI. LinkedIn only gets the 16:00 one. This replaces "one a day" everywhere.
+
 ## NEW STANDARD (Roland, 28 Dec 2026, evening): every lesson uses the cutaway format, `studio/cutaway/CUTAWAY.md`
 The queued stories from 31 Dec to 23 Jan are the FALLBACK. Remake them one at a time in the cutaway format, nearest date first, reusing the checked facts; swap the queue entry only when the remake passes every check. If one can't be made well, leave the old one to post.
 

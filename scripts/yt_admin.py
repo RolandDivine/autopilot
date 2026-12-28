@@ -206,10 +206,11 @@ def run(o):
                 res[k] = f"unavailable: {str(e)[:150]}"
         say("channel_stats", res)
     elif op == "list_comments":
-        r = c.api("GET", "commentThreads", {"part": "snippet", "allThreadsRelatedToChannelId": CID, "maxResults": o.get("max", 50)})
+        r = c.api("GET", "commentThreads", {"part": "snippet,replies", "allThreadsRelatedToChannelId": CID, "maxResults": o.get("max", 50)})
         say("comments", [{"id": t["snippet"]["topLevelComment"]["id"], "video": t["snippet"]["videoId"],
                           "author": t["snippet"]["topLevelComment"]["snippet"]["authorDisplayName"],
-                          "text": t["snippet"]["topLevelComment"]["snippet"]["textOriginal"][:300]} for t in r.get("items", [])])
+                          "text": t["snippet"]["topLevelComment"]["snippet"]["textOriginal"][:300],
+                          "replies": [f"{x['snippet']['authorDisplayName']}: {x['snippet']['textOriginal'][:120]}" for x in (t.get("replies") or {}).get("comments", [])]} for t in r.get("items", [])])
     elif op == "reply":
         c.api("POST", "comments", {"part": "snippet"}, {"snippet": {"parentId": o["comment_id"], "textOriginal": o["text"]}})
         say("replied", {"comment_id": o["comment_id"]})

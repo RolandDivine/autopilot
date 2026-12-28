@@ -104,11 +104,12 @@ def center(d,y,txt,f,fill,sp=0,stroke=0):
     for ch in txt:d.text((x,y),ch,font=f,fill=fill,stroke_width=stroke,stroke_fill=(0,0,0,200));x+=d.textlength(ch,font=f)+sp
 def titles(img,g):
     t=g/FPS;left=max(1.0,60-t*59/57)
+    dy=1230 if 53<=t<57 else 0  # clear of the EMERGENCY sign
     if t<58.15:
         sec=int(left);cs=int((left-sec)*100);col=(255,255,255,255) if left>20 else(255,190,60,255) if left>10 else(255,60,45,255)
         # clock lives top centre, inside the safe area
         def d(D):
-            f=font(104,1);D.rounded_rectangle((372,236,708,372),18,fill=(4,7,12,205),outline=(*col[:3],110),width=3);s=f'{sec:02d}';D.text((392,242),s,font=f,fill=col);D.text((532,276),f':{cs:02d}',font=font(66,1),fill=(*col[:3],215))
+            f=font(104,1);D.rounded_rectangle((372,236+dy,708,372+dy),18,fill=(4,7,12,205),outline=(*col[:3],110),width=3);s=f'{sec:02d}';D.text((392,242+dy),s,font=f,fill=col);D.text((532,276+dy),f':{cs:02d}',font=font(66,1),fill=(*col[:3],215))
         p=1+(.05*math.exp(-((left%1)-1)**2*60) if left<20 else 0);img=over(img,layer(d),1,.35 if left<20 else .12,tuple(c/255 for c in col[:3]))
     for a,b,tx in LINES:
         if a-.05<=t<b+.25:

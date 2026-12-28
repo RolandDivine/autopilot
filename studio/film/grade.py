@@ -12,7 +12,7 @@ def aces(x):return np.clip((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0,1)
 def hdr(p,shot):
     c,z=load(p);h,w=z.shape
     if shot in FOG:
-        d,col=FOG[shot];a=(1-np.exp(-np.minimum(z,900)*d))*np.where(z>1500,.30,1);a=a.astype(np.float32)[...,None];lum=cv2.GaussianBlur(np.minimum(c,6),(0,0),w*.05)
+        d,col=FOG[shot];a=(1-np.exp(-np.minimum(z,900)*d))*np.where(z>1500,.30,1);a=cv2.GaussianBlur(cv2.medianBlur(a.astype(np.float32),5),(0,0),1.3)[...,None];lum=cv2.GaussianBlur(np.minimum(c,6),(0,0),w*.05)
         c=c*(1-a*.8)+a*(np.array(col,np.float32)*.55+lum*.35)
     b=np.minimum(np.maximum(c-.9,0),14);sm=cv2.resize(b,(w//2,h//2),interpolation=cv2.INTER_AREA)
     bl=cv2.GaussianBlur(sm,(0,0),w*.006)*.22+cv2.GaussianBlur(sm,(0,0),w*.022)*.13+cv2.GaussianBlur(sm,(0,0),w*.07)*.09

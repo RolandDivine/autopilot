@@ -1,0 +1,598 @@
+{
+ "date": "2027-01-23",
+ "slug": "the-shop-with-no-back-door",
+ "pillar": "CRYPTO",
+ "search": "what is a honeypot crypto scam",
+ "title": "Honeypot Crypto Scam: The Coin You Can Buy but Never Sell",
+ "voice": "Got a hot coin tip? The door just locked behind you. The shop looked amazing, and its price only went up, so he ran in with $200. Soon the wall said $2,000, but then there was no way out. It's a honeypot: you can buy, but the code blocks selling. The price only rose because nobody could sell. One wallet funded 979 others that each built one. So look for real sales by strangers, and run a free token checker, though a clean result isn't a promise. No exit, no entry. Save this before you buy a tiny coin. Follow me for the next story. And send this to the friend with a hot tip.",
+ "caption": "Did a friend send you a coin that only goes up? Check that anyone can sell it.\n\nWhat is a honeypot crypto scam? A token you can buy but can't sell. The code blocks you, or sets a minimum sale you can never reach.\n\nWhy does the price look so good? If hardly anyone can sell, the chart turns all green. Security firm CertiK found one wallet that funded 979 others in about two months of 2023, and each made a honeypot.\n\nHow do I check before buying? Look for many real sales from different wallets. Run a free token-risk tool. Be extra careful with coins pushed in chat groups.\n\nNo check catches everything, and fake sales exist. The $200 and $2,000 here are an example. Education, not financial advice.\n\nHot tip from a friend: check it or trust it?\n\nFollow for the next story, and send this to the friend with a hot tip.\n\nAI-made animation and voice.\n\n#CryptoScam #Honeypot #CryptoSafety #ScamAlert #Crypto",
+ "sources": [
+  {
+   "claim": "Honeypot tokens can be bought but not sold (blacklist, balance change, minimum sell); one wallet funded 979 wallets 24 Aug-31 Oct 2023, each creating a honeypot; all-green chart with few sells is a warning",
+   "url": "https://www.certik.com/blog/honeypot-scams"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "YOU CAN BUY IT",
+   "*NEVER SELL IT*",
+   "WHY?"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#35E07A",
+   "hair": 2
+  },
+  "bot": {
+   "kind": "robot",
+   "color": "#5A2A4F"
+  }
+ },
+ "shots": [
+  {
+   "at": "Got a hot",
+   "sky": "pink",
+   "lines": [
+    "HOT COIN TIP?",
+    "YOU'RE LOCKED IN"
+   ],
+   "accent": "yellow",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      1.4,
+      0,
+      0.4
+     ],
+     "to": [
+      -0.4,
+      0,
+      0.4
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "at": [
+      -1.4,
+      0,
+      -0.4
+     ],
+     "size": 1.8,
+     "anim": "drop",
+     "color": "#FF4040",
+     "text": "LOCKED"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 200,
+    "to": 2000,
+    "post": ""
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "The shop looked",
+   "sky": "cyan",
+   "lines": [
+    "PRICE ONLY",
+    "GOES UP"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "from": [
+      -2,
+      0,
+      0.4
+     ],
+     "to": [
+      -0.9,
+      0,
+      0.4
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "shop",
+     "at": [
+      0.9,
+      0,
+      -0.8
+     ],
+     "size": 1.4,
+     "anim": "pulse",
+     "color": "#FF4FA3",
+     "text": "NEW COIN"
+    },
+    {
+     "type": "chart",
+     "at": [
+      1,
+      2.4,
+      -0.8
+     ],
+     "size": 0.8,
+     "anim": "grow",
+     "values": [
+      1,
+      3,
+      5,
+      8
+     ]
+    }
+   ],
+   "fx": "confetti"
+  },
+  {
+   "at": "so he ran",
+   "sky": "orange",
+   "lines": [
+    "HE RUNS IN",
+    "WITH $200"
+   ],
+   "accent": "white",
+   "cam": "follow",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -3,
+      0,
+      0
+     ],
+     "to": [
+      1.5,
+      0,
+      0
+     ],
+     "face": "right"
+    },
+    {
+     "who": "crowd",
+     "do": "run",
+     "from": [
+      -4,
+      0,
+      -1.2
+     ],
+     "to": [
+      1,
+      0,
+      -1.2
+     ],
+     "face": "right",
+     "n": 4
+    }
+   ],
+   "props": [
+    {
+     "type": "shop",
+     "at": [
+      3.2,
+      0,
+      -0.8
+     ],
+     "size": 1.6,
+     "anim": "none",
+     "color": "#FF4FA3",
+     "text": "NEW COIN"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 0,
+    "to": 200,
+    "post": ""
+   },
+   "fx": "money"
+  },
+  {
+   "at": "Soon the wall",
+   "sky": "green",
+   "lines": [
+    "THE WALL SAYS",
+    "$2,000"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "at": [
+      0.9,
+      0,
+      -0.6
+     ],
+     "size": 1.5,
+     "anim": "grow",
+     "color": "#35E07A",
+     "text": "$2,000"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 200,
+    "to": 2000,
+    "post": ""
+   }
+  },
+  {
+   "at": "but then there",
+   "sky": "night",
+   "lines": [
+    "NO",
+    "WAY OUT"
+   ],
+   "accent": "pink",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -1.5,
+      0,
+      0.4
+     ],
+     "to": [
+      0.5,
+      0,
+      0.4
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "wall",
+     "at": [
+      1.7,
+      0,
+      -0.3
+     ],
+     "size": 1.4,
+     "anim": "drop",
+     "n": 15
+    },
+    {
+     "type": "wall",
+     "at": [
+      -1.8,
+      0,
+      -0.9
+     ],
+     "size": 1.4,
+     "anim": "drop",
+     "n": 15
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "at": "It's a honeypot",
+   "sky": "purple",
+   "lines": [
+    "HONEYPOT: BUY",
+    "BUT CAN'T SELL"
+   ],
+   "accent": "yellow",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "bot",
+     "do": "walk",
+     "from": [
+      2.2,
+      0,
+      0
+     ],
+     "to": [
+      1.2,
+      0,
+      0
+     ],
+     "face": "left"
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "from": [
+      -1.2,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "lock",
+     "at": [
+      0,
+      1.4,
+      0
+     ],
+     "size": 1.3,
+     "anim": "drop"
+    }
+   ],
+   "src": "CertiK"
+  },
+  {
+   "at": "The price only",
+   "sky": "red",
+   "lines": [
+    "NOBODY",
+    "COULD SELL"
+   ],
+   "accent": "white",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "push",
+     "from": [
+      -1.5,
+      0,
+      0
+     ],
+     "to": [
+      0.4,
+      0,
+      0
+     ],
+     "face": "right",
+     "n": 5
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "at": [
+      1.7,
+      0,
+      -0.4
+     ],
+     "size": 1.8,
+     "anim": "shake",
+     "color": "#FF4040",
+     "text": "LOCKED"
+    }
+   ]
+  },
+  {
+   "at": "One wallet funded",
+   "sky": "gold",
+   "card": {
+    "big": "979",
+    "small": "WALLETS BUILDING TRAPS",
+    "note": "CertiK: Aug to Oct 2023"
+   }
+  },
+  {
+   "at": "So look for",
+   "sky": "blue",
+   "lines": [
+    "LOOK FOR REAL",
+    "SALES"
+   ],
+   "accent": "lime",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "magnifier",
+     "at": [
+      0.7,
+      1.4,
+      0.2
+     ],
+     "size": 1.2,
+     "anim": "swing"
+    }
+   ]
+  },
+  {
+   "at": "and run a",
+   "sky": "teal",
+   "lines": [
+    "RUN A FREE",
+    "TOKEN CHECKER"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      -1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      -0.5,
+      0.5,
+      0
+     ],
+     "size": 0.9,
+     "anim": "slide",
+     "color": "#FF9F1C",
+     "text": "NEW",
+     "to": [
+      0.3,
+      0.5,
+      0
+     ]
+    },
+    {
+     "type": "spotlight",
+     "at": [
+      0.5,
+      3,
+      0
+     ],
+     "size": 1.2,
+     "anim": "swing"
+    }
+   ]
+  },
+  {
+   "at": "though a clean",
+   "sky": "grey",
+   "lines": [
+    "CLEAN IS NOT",
+    "A PROMISE"
+   ],
+   "accent": "orange",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "from": [
+      -1.8,
+      0,
+      0
+     ],
+     "to": [
+      -0.7,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "paper",
+     "at": [
+      0.8,
+      1,
+      0
+     ],
+     "size": 1.2,
+     "anim": "break",
+     "text": "PASSED"
+    }
+   ],
+   "fx": "sparks"
+  },
+  {
+   "at": "No exit, no",
+   "sky": "sunset",
+   "lines": [
+    "NO EXIT",
+    "NO ENTRY"
+   ],
+   "accent": "lime",
+   "cam": "follow",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      1,
+      0,
+      0.4
+     ],
+     "to": [
+      -3,
+      0,
+      0.4
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "shop",
+     "at": [
+      2,
+      0,
+      -0.8
+     ],
+     "size": 1.5,
+     "anim": "tip",
+     "color": "#FF4FA3",
+     "text": "NEW COIN"
+    }
+   ]
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "FIND THE EXIT FIRST",
+  "items": [
+   "Many wallets selling?",
+   "Chart all green? Warning",
+   "Run a free token checker",
+   "No exit, no entry"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO ALWAYS HAS A HOT TIP"
+ ],
+ "question": "Hot tip from a friend: check it or trust it?"
+}

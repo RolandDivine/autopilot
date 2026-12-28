@@ -1,0 +1,659 @@
+{
+ "date": "2027-01-19",
+ "slug": "who-holds-the-key",
+ "pillar": "CRYPTO",
+ "search": "crypto exchange vs wallet",
+ "title": "Crypto Exchange vs Wallet: Who Really Holds Your Coins?",
+ "voice": "If you own crypto, someone may be running off with your safe. You can keep coins in two places, and both can hurt you. On an exchange, somebody else holds the key. It's easy to use, but if they're hacked or go bankrupt, you may be locked out. In your own wallet, you hold the key, so nobody else can lose it, but lose the key and its backup, and it's gone, as the US regulator warns. So which mistake are you more likely to make? Test with a small amount first. Save this before you move any coins. Follow me for the next story. And send this to someone new to crypto.",
+ "caption": "Own crypto on an app? Find out who really holds the key.\n\nIs it safe to leave crypto on an exchange? It's simple, but the company controls the keys. If it's hacked, shuts down or goes bankrupt, you may lose access.\n\nIs my own wallet safer? Nobody else can lose your coins, but you can. Lose the private key and the backup phrase, and they're gone for good.\n\nWhat should I ask first? Exchange: is there insurance, and are my coins lent out? Wallet: where is my backup, and who could find it?\n\nNeither choice is right for everyone, and some people split between the two. Never share your backup phrase with anyone, including \"support\". Education, not financial advice.\n\nWho do you trust more: an exchange or yourself?\n\nFollow for the next story, and send this to someone new to crypto.\n\nAI-made animation and voice.\n\n#CryptoWallet #CryptoSafety #Bitcoin #CryptoForBeginners #SelfCustody",
+ "sources": [
+  {
+   "claim": "Self-custody: lost keys can mean permanent loss. Third-party custody: hack, shutdown or bankruptcy can cut access. Questions to ask (SEC, 12 Dec 2025)",
+   "url": "https://investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "YOUR COINS?",
+   "*WHO HAS*",
+   "THE KEY?"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#FFD21F",
+   "hair": 4
+  },
+  "boss": {
+   "kind": "suit",
+   "color": "#5A2A4F",
+   "hair": 0
+  }
+ },
+ "shots": [
+  {
+   "at": "If you own",
+   "sky": "orange",
+   "lines": [
+    "OWN CRYPTO?",
+    "THERE IT GOES"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "road",
+   "act": [
+    {
+     "who": "boss",
+     "do": "run",
+     "from": [
+      0,
+      0,
+      0.5
+     ],
+     "to": [
+      3,
+      0,
+      0.5
+     ],
+     "face": "right"
+    },
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -3,
+      0,
+      0.5
+     ],
+     "to": [
+      -0.2,
+      0,
+      0.5
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "safe",
+     "at": [
+      1.2,
+      0,
+      -0.5
+     ],
+     "size": 1.3,
+     "anim": "slide",
+     "color": "#35B8FF",
+     "text": "YOURS?",
+     "to": [
+      4.2,
+      0,
+      -0.5
+     ]
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 10,
+    "to": 0,
+    "post": " COINS"
+   },
+   "fx": "dust"
+  },
+  {
+   "at": "You can keep",
+   "sky": "cyan",
+   "lines": [
+    "2 PLACES",
+    "FOR YOUR COINS"
+   ],
+   "accent": "white",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -1,
+      0,
+      0.6
+     ],
+     "to": [
+      1,
+      0,
+      0.6
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "building",
+     "at": [
+      -2.8,
+      0,
+      -1
+     ],
+     "size": 1.6,
+     "anim": "drop",
+     "color": "#35B8FF",
+     "text": "EXCHANGE"
+    },
+    {
+     "type": "safe",
+     "at": [
+      2.8,
+      0,
+      -0.6
+     ],
+     "size": 1.4,
+     "anim": "drop",
+     "color": "#35E07A",
+     "text": "WALLET",
+     "delay": 0.3
+    }
+   ]
+  },
+  {
+   "at": "and both can",
+   "sky": "red",
+   "lines": [
+    "BOTH CAN",
+    "HURT YOU"
+   ],
+   "accent": "yellow",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      0,
+      0,
+      0.3
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "bomb",
+     "at": [
+      -1.2,
+      0,
+      0
+     ],
+     "size": 0.9,
+     "anim": "shake"
+    },
+    {
+     "type": "bomb",
+     "at": [
+      1.2,
+      0,
+      0
+     ],
+     "size": 0.9,
+     "anim": "shake"
+    }
+   ],
+   "fx": "sparks"
+  },
+  {
+   "at": "On an exchange",
+   "sky": "blue",
+   "lines": [
+    "EXCHANGE: THEY",
+    "HOLD THE KEY"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      -1.1,
+      0,
+      0
+     ],
+     "face": "right"
+    },
+    {
+     "who": "boss",
+     "do": "cheer",
+     "from": [
+      1.4,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      -0.7,
+      0.5,
+      0
+     ],
+     "size": 0.8,
+     "anim": "slide",
+     "color": "#FF9F1C",
+     "text": "B",
+     "to": [
+      0.4,
+      0.5,
+      0
+     ]
+    },
+    {
+     "type": "key",
+     "at": [
+      1.4,
+      2.4,
+      0
+     ],
+     "size": 0.9,
+     "anim": "spin"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 10,
+    "to": 10,
+    "post": " COINS"
+   }
+  },
+  {
+   "at": "It's easy to",
+   "sky": "pink",
+   "lines": [
+    "EASY",
+    "TO USE"
+   ],
+   "accent": "lime",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "dance",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": [
+      0.7,
+      1.2,
+      0.2
+     ],
+     "size": 0.9,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "at": "but if they're",
+   "sky": "night",
+   "lines": [
+    "HACKED? BROKE?",
+    "LOCKED OUT"
+   ],
+   "accent": "pink",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "at": [
+      0.9,
+      0,
+      -0.4
+     ],
+     "size": 1.7,
+     "anim": "shake",
+     "color": "#FF4040",
+     "text": "CLOSED"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 10,
+    "to": 0,
+    "post": " COINS"
+   },
+   "fx": "lightning"
+  },
+  {
+   "at": "In your own",
+   "sky": "green",
+   "lines": [
+    "OWN WALLET:",
+    "YOU HOLD THE KEY"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      -0.8,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "key",
+     "at": [
+      -0.8,
+      2.4,
+      0
+     ],
+     "size": 1,
+     "anim": "spin"
+    },
+    {
+     "type": "safe",
+     "at": [
+      0.9,
+      0,
+      -0.2
+     ],
+     "size": 1.3,
+     "anim": "drop",
+     "color": "#35E07A",
+     "text": "MINE"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 0,
+    "to": 10,
+    "post": " COINS"
+   }
+  },
+  {
+   "at": "so nobody else",
+   "sky": "teal",
+   "lines": [
+    "NOBODY ELSE",
+    "CAN LOSE IT"
+   ],
+   "accent": "white",
+   "cam": "orbit",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      -0.8,
+      0,
+      0
+     ],
+     "face": "camera"
+    },
+    {
+     "who": "boss",
+     "do": "walk",
+     "from": [
+      0.6,
+      0,
+      -1.4
+     ],
+     "to": [
+      2.6,
+      0,
+      -1.4
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "safe",
+     "at": [
+      0.7,
+      0,
+      0.2
+     ],
+     "size": 1.1,
+     "anim": "pulse",
+     "color": "#35E07A",
+     "text": "MINE"
+    }
+   ]
+  },
+  {
+   "at": "but lose the",
+   "sky": "gold",
+   "card": {
+    "big": "GONE",
+    "small": "KEY AND BACKUP BOTH LOST",
+    "note": "SEC investor bulletin, Dec 2025"
+   }
+  },
+  {
+   "at": "as the US",
+   "sky": "purple",
+   "lines": [
+    "THE REGULATOR",
+    "WARNS OF BOTH"
+   ],
+   "accent": "orange",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "crawl",
+     "from": [
+      -1.8,
+      0,
+      0.5
+     ],
+     "to": [
+      0,
+      0,
+      0.5
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "hole",
+     "at": [
+      1.2,
+      0,
+      0
+     ],
+     "size": 1.2,
+     "anim": "grow"
+    },
+    {
+     "type": "key",
+     "at": [
+      1.2,
+      2,
+      0
+     ],
+     "size": 0.9,
+     "anim": "drop"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 10,
+    "to": 0,
+    "post": " COINS"
+   }
+  },
+  {
+   "at": "So which mistake",
+   "sky": "sunset",
+   "lines": [
+    "WHICH MISTAKE",
+    "WOULD YOU MAKE?"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -1,
+      0,
+      0.4
+     ],
+     "to": [
+      0.9,
+      0,
+      0.4
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "scales",
+     "at": [
+      0,
+      0,
+      -1.2
+     ],
+     "size": 1.6,
+     "anim": "swing",
+     "tilt": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Test with a",
+   "sky": "cyan",
+   "lines": [
+    "TEST WITH A",
+    "SMALL AMOUNT"
+   ],
+   "accent": "lime",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      -1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      -0.6,
+      0.4,
+      0
+     ],
+     "size": 0.6,
+     "anim": "slide",
+     "color": "#FF9F1C",
+     "text": "1",
+     "to": [
+      0.2,
+      0.4,
+      0
+     ]
+    },
+    {
+     "type": "safe",
+     "at": [
+      1.2,
+      0,
+      -0.2
+     ],
+     "size": 1.2,
+     "anim": "pulse",
+     "color": "#35E07A",
+     "text": "WALLET"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 0,
+    "to": 1,
+    "post": " COIN"
+   }
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "BEFORE YOU MOVE COINS",
+  "items": [
+   "Exchange: insured? lent out?",
+   "Wallet: key backed up?",
+   "Never share a seed phrase",
+   "Send a tiny test first"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO IS NEW TO CRYPTO"
+ ],
+ "question": "Who do you trust more: an exchange or yourself?"
+}

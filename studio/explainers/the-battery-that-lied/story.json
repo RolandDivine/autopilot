@@ -1,0 +1,587 @@
+{
+ "date": "2027-01-22",
+ "slug": "the-battery-that-lied",
+ "pillar": "DISCIPLINE",
+ "search": "how lack of sleep affects performance",
+ "title": "Sleep Is Not Laziness: What 6 Hours Does to Your Brain",
+ "voice": "If you brag about 4 hours of sleep, you're running on this battery. He works late, because sleep feels lazy, and on day 1, he's only a little slow. By day 7, he's dropping things, but he says he feels fine. Researchers tested 48 healthy adults for 14 days. With 6 hours in bed or less, they performed as badly as after up to 2 nights awake. And most of them didn't notice. A low battery can't read its own gauge. Some weeks you can't choose, but if you can, plug in tonight. Save this for 11 pm tonight. Follow me for the next story. And send this to someone who brags about 4 hours.",
+ "caption": "Proud of running on 4 hours of sleep? Your brain may be the last to tell you.\n\nIs 6 hours of sleep enough? In a 2003 lab study, 48 healthy adults spent 14 days with set hours in bed. The groups given 6 hours or less got worse on attention and memory tests.\n\nHow bad did it get? Up to the level of someone kept awake for 2 nights. And they were largely unaware of it.\n\nSo what do I do tonight? Set an alarm for bed, not just for waking. Charge your phone in another room.\n\nIt was a small lab study, and sleep needs vary. If you have a baby, night shifts or a sleep problem, this isn't about blame. A doctor can help if it goes on.\n\nNight owl or early bird: when do you work best?\n\nFollow for the next story, and send this to someone who brags about 4 hours.\n\nAI-made animation and voice.\n\n#Sleep #Productivity #Discipline #BrainHealth #Habits",
+ "sources": [
+  {
+   "claim": "48 healthy adults, 14 days; 6 h or less in bed per night gave deficits equivalent to up to 2 nights of total sleep deprivation; largely unaware",
+   "url": "https://ntrs.nasa.gov/citations/20040087752"
+  },
+  {
+   "claim": "Performance fell while people reported feeling only slightly sleepy",
+   "url": "https://www.sciencedaily.com/releases/2003/03/030314071202.htm"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "4 HOURS",
+   "*OF SLEEP?*",
+   "IT LIES TO YOU"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#FF9F1C",
+   "hair": 0
+  }
+ },
+ "shots": [
+  {
+   "at": "If you brag",
+   "sky": "night",
+   "lines": [
+    "4 HOURS SLEEP?",
+    "THIS IS YOU"
+   ],
+   "accent": "yellow",
+   "cam": "follow",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -3,
+      0,
+      0
+     ],
+     "to": [
+      1.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "battery",
+     "at": [
+      -0.3,
+      2.5,
+      -0.5
+     ],
+     "size": 1.4,
+     "anim": "shake",
+     "level": 0.05
+    },
+    {
+     "type": "boulder",
+     "at": [
+      -4.5,
+      0,
+      -0.3
+     ],
+     "size": 1.4,
+     "anim": "slide",
+     "to": [
+      -0.6,
+      0,
+      -0.9
+     ]
+    }
+   ],
+   "count": {
+    "pre": "DAY ",
+    "from": 0,
+    "to": 1,
+    "post": ""
+   },
+   "fx": "lightning"
+  },
+  {
+   "at": "He works late",
+   "sky": "purple",
+   "lines": [
+    "SLEEP FEELS",
+    "LAZY"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -0.4,
+      0,
+      0.2
+     ],
+     "to": [
+      0.6,
+      0,
+      0.2
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "at": [
+      1.2,
+      0,
+      -0.8
+     ],
+     "size": 1.1,
+     "anim": "slide",
+     "color": "#35B8FF",
+     "to": [
+      2.6,
+      0,
+      -0.8
+     ]
+    },
+    {
+     "type": "clock",
+     "at": [
+      -1.1,
+      2.3,
+      -0.6
+     ],
+     "size": 0.9,
+     "anim": "spin"
+    }
+   ]
+  },
+  {
+   "at": "and on day",
+   "sky": "cyan",
+   "lines": [
+    "DAY 1",
+    "A LITTLE SLOW"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "from": [
+      -1.6,
+      0,
+      0
+     ],
+     "to": [
+      0.4,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "battery",
+     "at": [
+      1.5,
+      1,
+      -0.4
+     ],
+     "size": 1,
+     "anim": "pulse",
+     "level": 0.7
+    }
+   ],
+   "count": {
+    "pre": "DAY ",
+    "from": 0,
+    "to": 1,
+    "post": ""
+   }
+  },
+  {
+   "at": "By day 7",
+   "sky": "orange",
+   "lines": [
+    "DAY 7",
+    "DROPPING THINGS"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "at": [
+      0.3,
+      2.4,
+      0
+     ],
+     "size": 0.8,
+     "anim": "drop",
+     "color": "#FF4FA3",
+     "text": "WORK"
+    },
+    {
+     "type": "cup",
+     "at": [
+      1.2,
+      2.2,
+      0
+     ],
+     "size": 0.9,
+     "anim": "drop"
+    }
+   ],
+   "count": {
+    "pre": "DAY ",
+    "from": 1,
+    "to": 7,
+    "post": ""
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "but he says",
+   "sky": "green",
+   "lines": [
+    "BUT HE FEELS",
+    "FINE"
+   ],
+   "accent": "lime",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "dance",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "mirror",
+     "at": [
+      0.8,
+      0,
+      -0.3
+     ],
+     "size": 1,
+     "anim": "swing"
+    }
+   ]
+  },
+  {
+   "at": "Researchers tested 48",
+   "sky": "blue",
+   "lines": [
+    "48 ADULTS",
+    "14 DAYS"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "walk",
+     "from": [
+      -2,
+      0,
+      0.3
+     ],
+     "to": [
+      2,
+      0,
+      0.3
+     ],
+     "face": "right",
+     "n": 6
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "at": [
+      -1,
+      0,
+      -1.2
+     ],
+     "size": 0.9,
+     "anim": "pop",
+     "color": "#FF4FA3"
+    },
+    {
+     "type": "bed",
+     "at": [
+      1,
+      0,
+      -1.2
+     ],
+     "size": 0.9,
+     "anim": "pop",
+     "color": "#35E07A"
+    }
+   ],
+   "count": {
+    "pre": "DAY ",
+    "from": 7,
+    "to": 14,
+    "post": ""
+   },
+   "src": "Van Dongen, 2003"
+  },
+  {
+   "at": "With 6 hours",
+   "sky": "gold",
+   "card": {
+    "big": "6 HOURS",
+    "small": "IN BED, OR LESS, PER NIGHT",
+    "note": "Van Dongen et al., Sleep, 2003"
+   }
+  },
+  {
+   "at": "they performed as",
+   "sky": "red",
+   "lines": [
+    "LIKE UP TO",
+    "2 NIGHTS AWAKE"
+   ],
+   "accent": "yellow",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "fall",
+     "from": [
+      0,
+      1.8,
+      0.3
+     ],
+     "to": [
+      -0.6,
+      0,
+      0.3
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "brain",
+     "at": [
+      0.9,
+      1.4,
+      0
+     ],
+     "size": 1.2,
+     "anim": "melt"
+    }
+   ]
+  },
+  {
+   "at": "And most of",
+   "sky": "grey",
+   "lines": [
+    "MOST DIDN'T",
+    "NOTICE"
+   ],
+   "accent": "pink",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "walk",
+     "from": [
+      -3.5,
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0,
+      0
+     ],
+     "face": "right",
+     "n": 9
+    }
+   ],
+   "props": [
+    {
+     "type": "hole",
+     "at": [
+      3.6,
+      0,
+      0
+     ],
+     "size": 1.6,
+     "anim": "grow"
+    }
+   ]
+  },
+  {
+   "at": "A low battery",
+   "sky": "teal",
+   "lines": [
+    "LOW BATTERY,",
+    "BROKEN GAUGE"
+   ],
+   "accent": "orange",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "stand_tired",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "battery",
+     "at": [
+      0.7,
+      1.2,
+      0.2
+     ],
+     "size": 1.1,
+     "anim": "shrink",
+     "level": 0.1
+    }
+   ],
+   "fx": "sparks"
+  },
+  {
+   "at": "Some weeks you",
+   "sky": "pink",
+   "lines": [
+    "SOME WEEKS YOU",
+    "CAN'T CHOOSE"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "carry",
+     "from": [
+      -1.6,
+      0,
+      0
+     ],
+     "to": [
+      0.2,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "at": [
+      1.5,
+      0,
+      -0.4
+     ],
+     "size": 0.9,
+     "anim": "shake",
+     "color": "#FF9F1C",
+     "text": "2 AM"
+    }
+   ]
+  },
+  {
+   "at": "but if you",
+   "sky": "night",
+   "lines": [
+    "IF YOU CAN",
+    "PLUG IN TONIGHT"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "from": [
+      -2,
+      0,
+      0.4
+     ],
+     "to": [
+      -0.7,
+      0,
+      0.4
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "at": [
+      0.9,
+      0,
+      -0.5
+     ],
+     "size": 1.2,
+     "anim": "pop",
+     "color": "#35B8FF"
+    },
+    {
+     "type": "battery",
+     "at": [
+      0.9,
+      2.3,
+      -0.5
+     ],
+     "size": 0.9,
+     "anim": "rise",
+     "level": 1
+    }
+   ],
+   "fx": "hearts"
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "CHARGE UP TONIGHT",
+  "items": [
+   "Set a bedtime alarm",
+   "Same wake-up time daily",
+   "Phone charges elsewhere",
+   "Protect tomorrow's hours"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO BRAGS ABOUT 4 HOURS"
+ ],
+ "question": "Night owl or early bird: when do you work best?"
+}

@@ -1,0 +1,629 @@
+{
+ "date": "2027-01-21",
+ "slug": "three-minutes-on-the-clock",
+ "pillar": "BUSINESS",
+ "search": "how to make a pitch deck",
+ "title": "How to Make a Pitch Deck: You Get About 3 Minutes",
+ "voice": "If you're pitching soon, a clock is about to crush your deck. You spent weeks on 40 slides, and the investor opens it while walking to lunch. On average, you get less than 3 minutes. So they flip past your life story, and they hunt for 4 answers. What hurts, and who has that pain? Why does your fix win, and why now? What proves that people want it? And what are you asking for? A clear deck won't save a weak business, but a muddy one can hide a good one. Save this and time your deck tonight. Follow me for the next story. And send this to a founder about to pitch.",
+ "caption": "Building a pitch deck? An investor may give it less than 3 minutes.\n\nHow long do investors look at a pitch deck? Less than 3 minutes on average, according to DocSend, which tracks how decks are read.\n\nWhat must a pitch deck answer? What hurts and who has that pain. Why your fix wins and why now. What proves people want it. What you need, and what it will pay for.\n\nHow do I test mine tonight? Give it to a friend for 3 minutes, take it away, and ask for those 4 answers. Fix whatever they couldn't say.\n\nThe 4 questions are our short version, not an official checklist. A clear deck helps people see a good business. It can't create one. Education, not financial advice.\n\nFirst slide: the problem or the team?\n\nFollow for the next story, and send this to a founder about to pitch.\n\nAI-made animation and voice.\n\n#PitchDeck #Fundraising #Startups #Founders #VentureCapital",
+ "sources": [
+  {
+   "claim": "Investors spend less than 3 minutes reviewing pitch decks (DocSend); product and why now early; the ask as a theme",
+   "url": "https://www.dropbox.com/en_GB/resources/docsend-pitch-deck-research"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "YOUR PITCH DECK",
+   "*3 MINUTES*",
+   "4 ANSWERS"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#35E07A",
+   "hair": 5
+  },
+  "boss": {
+   "kind": "suit",
+   "color": "#2A2F5A",
+   "hair": 2
+  },
+  "friend": {
+   "color": "#FF9F1C",
+   "hair": 1
+  }
+ },
+ "shots": [
+  {
+   "at": "If you're pitching",
+   "sky": "cyan",
+   "lines": [
+    "PITCHING SOON?",
+    "LOOK OUT"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      -1.2,
+      0,
+      0.3
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "paper",
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "size": 1.4,
+     "anim": "shake",
+     "text": "MY DECK"
+    },
+    {
+     "type": "clock",
+     "at": [
+      0.8,
+      4.5,
+      0
+     ],
+     "size": 2,
+     "anim": "drop",
+     "color": "#FF4040"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 180,
+    "to": 170,
+    "post": " SECONDS"
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "You spent weeks",
+   "sky": "orange",
+   "lines": [
+    "WEEKS OF WORK",
+    "40 SLIDES"
+   ],
+   "accent": "white",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "carry",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      -0.6,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "paper",
+     "at": [
+      0.7,
+      0,
+      0
+     ],
+     "size": 1,
+     "anim": "drop",
+     "text": "SLIDE 1"
+    },
+    {
+     "type": "paper",
+     "at": [
+      0.9,
+      0.8,
+      0
+     ],
+     "size": 1,
+     "anim": "drop",
+     "text": "SLIDE 39",
+     "delay": 0.3
+    },
+    {
+     "type": "paper",
+     "at": [
+      0.7,
+      1.6,
+      0
+     ],
+     "size": 1,
+     "anim": "drop",
+     "text": "SLIDE 40",
+     "delay": 0.6
+    }
+   ]
+  },
+  {
+   "at": "and the investor",
+   "sky": "green",
+   "lines": [
+    "OPENED ON THE",
+    "WAY TO LUNCH"
+   ],
+   "accent": "yellow",
+   "cam": "follow",
+   "ground": "road",
+   "act": [
+    {
+     "who": "boss",
+     "do": "walk",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      1.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": [
+      2.4,
+      1.4,
+      -0.3
+     ],
+     "size": 0.9,
+     "anim": "pop",
+     "color": "#35B8FF",
+     "text": "DECK"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 170,
+    "to": 150,
+    "post": " SECONDS"
+   }
+  },
+  {
+   "at": "On average, you",
+   "sky": "gold",
+   "card": {
+    "big": "UNDER 3 MIN",
+    "small": "AVERAGE TIME ON A DECK",
+    "note": "DocSend (Dropbox) data"
+   }
+  },
+  {
+   "at": "So they flip",
+   "sky": "purple",
+   "lines": [
+    "FLIP. FLIP.",
+    "SKIP LIFE STORY"
+   ],
+   "accent": "pink",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "walk",
+     "from": [
+      -1.8,
+      0,
+      0
+     ],
+     "to": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "paper",
+     "at": [
+      0,
+      1.4,
+      0.2
+     ],
+     "size": 1,
+     "anim": "fly",
+     "text": "MY STORY",
+     "to": [
+      2.6,
+      3,
+      -1
+     ]
+    },
+    {
+     "type": "paper",
+     "at": [
+      1,
+      0.6,
+      0
+     ],
+     "size": 1,
+     "anim": "spin",
+     "text": "ABOUT ME"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 150,
+    "to": 120,
+    "post": " SECONDS"
+   }
+  },
+  {
+   "at": "and they hunt",
+   "sky": "teal",
+   "lines": [
+    "THEY HUNT FOR",
+    "4 ANSWERS"
+   ],
+   "accent": "lime",
+   "cam": "follow",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "run",
+     "from": [
+      -3,
+      0,
+      0
+     ],
+     "to": [
+      1.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "magnifier",
+     "at": [
+      2.4,
+      1.2,
+      0
+     ],
+     "size": 1.2,
+     "anim": "swing"
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "at": "What hurts, and",
+   "sky": "red",
+   "lines": [
+    "1. WHAT HURTS?",
+    "WHO HAS IT?"
+   ],
+   "accent": "white",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "friend",
+     "do": "crawl",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "to": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "heart",
+     "at": [
+      0.7,
+      1.2,
+      0
+     ],
+     "size": 1,
+     "anim": "break"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 120,
+    "to": 90,
+    "post": " SECONDS"
+   }
+  },
+  {
+   "at": "Why does your",
+   "sky": "blue",
+   "lines": [
+    "2. WHY YOU WIN",
+    "WHY NOW?"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      0.3,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "key",
+     "at": [
+      1.4,
+      1.2,
+      0
+     ],
+     "size": 1.2,
+     "anim": "spin"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 90,
+    "to": 60,
+    "post": " SECONDS"
+   }
+  },
+  {
+   "at": "What proves that",
+   "sky": "pink",
+   "lines": [
+    "3. PROOF THAT",
+    "PEOPLE WANT IT"
+   ],
+   "accent": "lime",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "run",
+     "from": [
+      -4,
+      0,
+      0
+     ],
+     "to": [
+      1,
+      0,
+      0
+     ],
+     "face": "right",
+     "n": 9
+    }
+   ],
+   "props": [
+    {
+     "type": "shop",
+     "at": [
+      2.8,
+      0,
+      -0.8
+     ],
+     "size": 1.6,
+     "anim": "pulse",
+     "color": "#35E07A",
+     "text": "YOURS"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 60,
+    "to": 30,
+    "post": " SECONDS"
+   }
+  },
+  {
+   "at": "And what are",
+   "sky": "orange",
+   "lines": [
+    "4. WHAT ARE YOU",
+    "ASKING FOR?"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      -1,
+      0,
+      0
+     ],
+     "face": "right"
+    },
+    {
+     "who": "boss",
+     "do": "think",
+     "from": [
+      1.4,
+      0,
+      0
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "paper",
+     "at": [
+      0.2,
+      1.3,
+      0.1
+     ],
+     "size": 0.9,
+     "anim": "drop",
+     "text": "THE ASK"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 30,
+    "to": 0,
+    "post": " SECONDS"
+   }
+  },
+  {
+   "at": "A clear deck",
+   "sky": "grey",
+   "lines": [
+    "WON'T SAVE A",
+    "WEAK BUSINESS"
+   ],
+   "accent": "orange",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "shrug",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "shop",
+     "at": [
+      0.9,
+      0,
+      -0.6
+     ],
+     "size": 1.1,
+     "anim": "tip",
+     "color": "#FF4040",
+     "text": "WEAK"
+    }
+   ],
+   "fx": "rain"
+  },
+  {
+   "at": "but a muddy",
+   "sky": "sunset",
+   "lines": [
+    "MUDDY DECKS",
+    "HIDE GOOD ONES"
+   ],
+   "accent": "lime",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      -1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "at": [
+      -0.4,
+      0,
+      0.2
+     ],
+     "size": 0.8,
+     "anim": "slide",
+     "color": "#7A5230",
+     "text": "MUD",
+     "to": [
+      0,
+      0,
+      0.9
+     ]
+    },
+    {
+     "type": "trophy",
+     "at": [
+      1.1,
+      0,
+      -0.3
+     ],
+     "size": 1.3,
+     "anim": "rise"
+    }
+   ],
+   "fx": "confetti"
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "4 ANSWERS IN 3 MINUTES",
+  "items": [
+   "The pain, and who has it",
+   "Why you win, and why now",
+   "Proof people want it",
+   "The ask: how much, for what"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO IS ABOUT TO PITCH"
+ ],
+ "question": "First slide: the problem or the team?"
+}

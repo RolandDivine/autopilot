@@ -1,8 +1,8 @@
 status: scheduled 2026-12-29 17:00 Lagos (Roland's standing approval, 27 Dec 2026)
 
-What Is the S&P 500 Really? 10 Giants Hold Up the Roof
+S&P 500 in 2027: 10 Giants Hold $38 of Every $100
 
-Own an S&P 500 fund? Ten giants are holding up your roof.
+S&P 500 going into 2027? Ten giants hold $38 of every $100 you put in.
 
 How? An S&P 500 fund gives more of your money to the bigger companies. Out of every $100, about $38 sits in just ten.
 
@@ -16,7 +16,7 @@ The ten giants or the small ones: who do you trust?
 
 Follow for the next story, and send this to one friend who thinks 500 means safe.
 
-#StockMarket #SP500 #Investing #IndexFunds #MoneyLessons
+#SP500 #IndexFunds #EqualWeight #Investing #StockMarket
 
 Sources:
 - top ten 38.1%, equal weight +13.6% vs +7.9% to 18 Dec 2026: GazeWire 18 Dec 2026

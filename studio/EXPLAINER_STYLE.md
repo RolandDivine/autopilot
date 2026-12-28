@@ -1,3 +1,5 @@
+# READ FIRST (28 Dec 2026): the standard format is now `studio/cutaway/CUTAWAY.md`. It replaces every look below for new lessons and for remakes of queued ones.
+
 # Explainer style (Roland, 27 Dec 2026): every personal-brand explainer
 References (FORMAT only, never their script, topic or wording): finance_90seconds DhbRg0YNW2i, buildingatscale DhaPlloBnXC.
 

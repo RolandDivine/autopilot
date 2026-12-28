@@ -85,7 +85,7 @@ def run_day(day, now):
             print(f"{key}: could not push claim, will retry next tick")
             continue
         args = [sys.executable, os.path.join(ROOT, "studio", "post_video.py"), f"queue/vo/posts-{day}.json", key]
-        if key.startswith("liclip"):
+        if d.get("story") is False:  # Roland, 28 Dec 2026: every video also goes to the Instagram story
             args.append("nostory")
         p = subprocess.run(args, cwd=ROOT, capture_output=True, text=True)
         out = (p.stdout + p.stderr)[-3000:]

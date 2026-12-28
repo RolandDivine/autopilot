@@ -18,6 +18,8 @@ Token rules: keep the nightly run short. Build, check, commit, push, then stop. 
 
 ## STATUS (28 Dec 2026, late): the 27 cutaway videos for 4-10 January are rendered, checked and queued. Finished videos run to 10 January at four a day. Next needed: scripts and videos from 11 January.
 
+## STORIES ON (Roland, 28 Dec 2026): every video also goes to the Instagram story by itself, split if over 60 s. Set "story": false to skip one.
+
 ## FOUR A DAY (Roland, 28 Dec 2026, 19:42): post 4 videos a day at 10:00, 13:00, 16:00 and 20:00 UTC, all formats mixed, at least one AI. LinkedIn only gets the 16:00 one. This replaces "one a day" everywhere.
 
 ## NEW STANDARD (Roland, 28 Dec 2026, evening): every lesson uses the cutaway format, `studio/cutaway/CUTAWAY.md`

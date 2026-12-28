@@ -1,0 +1,561 @@
+{
+ "date": "2027-01-14",
+ "slug": "the-leaky-bucket",
+ "pillar": "DISCIPLINE",
+ "search": "how to study effectively",
+ "title": "How to Study Effectively: Rereading Is a Leaky Bucket",
+ "voice": "If you've got an exam, your brain just sprang a leak. She reads page 40 again and again, and because the bucket looks full, she feels ready. So researchers split students into groups. Some only reread, while others shut the page and tested themselves. After 5 minutes, the rereaders were winning, 81% to 75%, but then a week went by. The rereaders kept just 40%, while the self-testers kept 61%. That's because every hard pull patches a hole, so it's supposed to feel worse. Tonight, read it once, shut it, and write what you remember. Save this for study night. Follow me for the next story. And send this to someone with an exam coming.",
+ "caption": "Studying for an exam or a new skill? Stop reading page 40 again.\n\nDoes rereading work? For about 5 minutes. In a 2006 study, students who only reread recalled 81% of a passage right away. Those who tested themselves recalled 75%.\n\nWhat happened a week later? It flipped. Self-testers remembered 61%. Rereaders remembered 40%.\n\nHow do I test myself? Read once, close it, write down everything you can. Open it, fix the gaps, and try again in 2 days.\n\nThat study used short passages and college students. You still need one good read before you test.\n\nHighlighter or blank page: how do you study?\n\nFollow for the next story, and send this to someone with an exam coming.\n\nAI-made animation and voice.\n\n#StudyTips #ActiveRecall #HowToStudy #ExamTips #Discipline",
+ "sources": [
+  {
+   "claim": "5 minutes: 81% study-only vs 75% repeated-test; one week: 40% vs 61%; US undergraduates aged 18-24",
+   "url": "https://source.washu.edu/2006/03/repeated-testtaking-better-for-retention-than-repeated-studying/"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "STOP",
+   "*REREADING*",
+   "DO THIS"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#FF9F1C",
+   "hair": 4
+  },
+  "friend": {
+   "color": "#35B8FF",
+   "hair": 2
+  }
+ },
+ "shots": [
+  {
+   "at": "If you've got",
+   "sky": "blue",
+   "lines": [
+    "GOT AN EXAM?",
+    "YOU'RE LEAKING"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "water",
+   "act": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "from": [
+      -1,
+      0,
+      0.2
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bucket",
+     "at": [
+      0.7,
+      0.6,
+      0
+     ],
+     "size": 1.8,
+     "anim": "shake"
+    },
+    {
+     "type": "tap",
+     "at": [
+      0.7,
+      2.6,
+      -0.2
+     ],
+     "size": 1,
+     "anim": "pulse"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 81,
+    "to": 60,
+    "post": "% LEFT"
+   },
+   "fx": "rain"
+  },
+  {
+   "at": "She reads page",
+   "sky": "orange",
+   "lines": [
+    "PAGE 40",
+    "AGAIN AND AGAIN"
+   ],
+   "accent": "white",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "at": [
+      0.6,
+      1.2,
+      0.2
+     ],
+     "size": 1.1,
+     "anim": "spin"
+    }
+   ]
+  },
+  {
+   "at": "and because the",
+   "sky": "green",
+   "lines": [
+    "LOOKS FULL",
+    "FEELS READY"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "bucket",
+     "at": [
+      0.8,
+      0.2,
+      0
+     ],
+     "size": 1.7,
+     "anim": "pulse"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 60,
+    "to": 81,
+    "post": "% LEFT"
+   },
+   "fx": "confetti"
+  },
+  {
+   "at": "So researchers split",
+   "sky": "purple",
+   "lines": [
+    "2 GROUPS",
+    "1 PASSAGE"
+   ],
+   "accent": "white",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "run",
+     "from": [
+      -3.5,
+      0,
+      0
+     ],
+     "to": [
+      -1,
+      0,
+      0
+     ],
+     "face": "right",
+     "n": 6
+    },
+    {
+     "who": "friend",
+     "do": "wave",
+     "from": [
+      2,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "at": [
+      -2,
+      2.5,
+      -0.6
+     ],
+     "size": 1.1,
+     "anim": "pop"
+    },
+    {
+     "type": "paper",
+     "at": [
+      2,
+      2.5,
+      -0.6
+     ],
+     "size": 1.1,
+     "anim": "pop",
+     "text": "TEST"
+    }
+   ],
+   "src": "Washington Univ."
+  },
+  {
+   "at": "Some only reread",
+   "sky": "cyan",
+   "lines": [
+    "REREAD VS",
+    "SHUT AND TEST"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "face": "camera"
+    },
+    {
+     "who": "friend",
+     "do": "think",
+     "from": [
+      0.6,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "at": [
+      -1,
+      2,
+      0.2
+     ],
+     "size": 0.8,
+     "anim": "spin"
+    },
+    {
+     "type": "book",
+     "at": [
+      1.6,
+      0.3,
+      0.4
+     ],
+     "size": 0.8,
+     "anim": "drop"
+    }
+   ]
+  },
+  {
+   "at": "After 5 minutes",
+   "sky": "pink",
+   "lines": [
+    "5 MINUTES LATER",
+    "REREADERS WIN"
+   ],
+   "accent": "white",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "dance",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "face": "camera"
+    },
+    {
+     "who": "friend",
+     "do": "shrug",
+     "from": [
+      1,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "medal",
+     "at": [
+      -1,
+      2.3,
+      0
+     ],
+     "size": 0.8,
+     "anim": "drop"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 75,
+    "to": 81,
+    "post": "% LEFT"
+   }
+  },
+  {
+   "at": "but then a",
+   "sky": "grey",
+   "lines": [
+    "THEN CAME",
+    "ONE WEEK"
+   ],
+   "accent": "orange",
+   "cam": "pull",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      0,
+      0,
+      0.2
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "calendar",
+     "at": [
+      0.9,
+      1.6,
+      -0.4
+     ],
+     "size": 1.2,
+     "anim": "spin",
+     "text": "7 DAYS"
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "at": "The rereaders kept",
+   "sky": "red",
+   "lines": [
+    "REREADERS",
+    "KEPT 40%"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sad",
+     "from": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "bucket",
+     "at": [
+      0.8,
+      0.4,
+      0
+     ],
+     "size": 1.7,
+     "anim": "tip"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 81,
+    "to": 40,
+    "post": "% LEFT"
+   },
+   "fx": "rain"
+  },
+  {
+   "at": "while the self-testers",
+   "sky": "gold",
+   "card": {
+    "big": "61% VS 40%",
+    "small": "REMEMBERED AFTER 1 WEEK",
+    "note": "Roediger & Karpicke, 2006"
+   }
+  },
+  {
+   "at": "That's because every",
+   "sky": "teal",
+   "lines": [
+    "EVERY HARD PULL",
+    "PATCHES A HOLE"
+   ],
+   "accent": "lime",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "friend",
+     "do": "push",
+     "from": [
+      -1.2,
+      0,
+      0
+     ],
+     "to": [
+      -0.2,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bucket",
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "size": 1.7,
+     "anim": "pulse"
+    },
+    {
+     "type": "brain",
+     "at": [
+      0.8,
+      2,
+      0
+     ],
+     "size": 0.9,
+     "anim": "grow"
+    }
+   ]
+  },
+  {
+   "at": "so it's supposed",
+   "sky": "sunset",
+   "lines": [
+    "IT FEELS WORSE",
+    "IT WORKS BETTER"
+   ],
+   "accent": "white",
+   "cam": "low",
+   "ground": "stairs",
+   "act": [
+    {
+     "who": "hero",
+     "do": "climb",
+     "from": [
+      -1.5,
+      0,
+      0
+     ],
+     "to": [
+      1.2,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "brain",
+     "at": [
+      1.4,
+      2.9,
+      -0.5
+     ],
+     "size": 0.9,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "at": "Tonight, read it",
+   "sky": "night",
+   "lines": [
+    "READ ONCE. SHUT.",
+    "WRITE IT DOWN."
+   ],
+   "accent": "lime",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "type",
+     "from": [
+      -0.3,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "at": [
+      0.8,
+      0.9,
+      0.2
+     ],
+     "size": 0.9,
+     "anim": "tip"
+    }
+   ]
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "READ ONCE, TEST TWICE",
+  "items": [
+   "Read it once",
+   "Shut it, write from memory",
+   "Open it, fix the gaps",
+   "Test again in 2 days"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO HAS AN EXAM COMING"
+ ],
+ "question": "Highlighter or blank page: how do you study?"
+}

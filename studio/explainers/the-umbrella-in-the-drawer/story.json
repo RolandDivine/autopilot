@@ -1,0 +1,556 @@
+{
+ "date": "2027-01-15",
+ "slug": "the-umbrella-in-the-drawer",
+ "pillar": "MONEY",
+ "search": "is cash dying",
+ "title": "Is Cash Dying? What the Payment Data Really Shows",
+ "voice": "If you only pay by phone, the power just went out. Her phone is dead, and so is the card machine, but then a stranger pulls out paper. So is cash dying? Americans make about 47 payments a month, and only 6 of them are cash. But look in their pockets. 76% still carry cash, about $69 on average, and nearly half keep a stash somewhere else. So cash isn't dead. It's the umbrella you forget until it rains. That's US data, but could you buy food tomorrow with no power? Save this for the next power cut. Follow me for the next story. And send this to the friend who never carries cash.",
+ "caption": "Never carry cash? One power cut can change your mind.\n\nIs cash dying? For daily payments, it's small. In the US Federal Reserve's 2026 payments diary, about 6 of 47 monthly payments were cash.\n\nSo why keep it? 76% of people still carried some in 2025, $69 on average. 45% kept more at home or elsewhere, about $364.\n\nWhat should I do? Ask if you could buy food and get home for a day with no phone, card or power. If not, a small reserve in a safe place helps.\n\nThis is US data, and it's very different from country to country. Cash can also be stolen, and it loses value to inflation. Education, not financial advice.\n\nCashless world: progress or a trap?\n\nFollow for the next story, and send this to the friend who never carries cash.\n\nAI-made animation and voice.\n\n#Cash #Cashless #MoneyTips #PersonalFinance #DigitalPayments",
+ "sources": [
+  {
+   "claim": "About 6 of 47 monthly payments in cash; 76% carried cash in 2025, averaging $69; 45% keep an average of $364 elsewhere",
+   "url": "https://frbservices.org/news/research/2026-findings-diary-consumer-payment-choice"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "IS CASH",
+   "*DYING?*",
+   "THE DATA"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#FF4FA3",
+   "hair": 5
+  },
+  "friend": {
+   "color": "#FFD21F",
+   "hair": 0
+  }
+ },
+ "shots": [
+  {
+   "at": "If you only",
+   "sky": "night",
+   "lines": [
+    "ONLY USE CARDS?",
+    "POWER'S OUT"
+   ],
+   "accent": "yellow",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "from": [
+      -1.4,
+      0,
+      0.4
+     ],
+     "face": "camera"
+    },
+    {
+     "who": "crowd",
+     "do": "run",
+     "from": [
+      3.5,
+      0,
+      -0.6
+     ],
+     "to": [
+      -3.5,
+      0,
+      -0.6
+     ],
+     "face": "left",
+     "n": 6
+    }
+   ],
+   "props": [
+    {
+     "type": "shop",
+     "at": [
+      1.4,
+      0,
+      -1
+     ],
+     "size": 1.6,
+     "anim": "shake",
+     "color": "#2A2F5A",
+     "text": "NO CARDS"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 0,
+    "to": 0,
+    "post": " CASH LEFT"
+   },
+   "fx": "lightning"
+  },
+  {
+   "at": "Her phone is",
+   "sky": "grey",
+   "lines": [
+    "PHONE DEAD",
+    "CARD DEAD"
+   ],
+   "accent": "white",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": [
+      0.6,
+      1.2,
+      0.2
+     ],
+     "size": 0.9,
+     "anim": "fade"
+    }
+   ]
+  },
+  {
+   "at": "but then a",
+   "sky": "orange",
+   "lines": [
+    "A STRANGER",
+    "PULLS OUT PAPER"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "friend",
+     "do": "walk",
+     "from": [
+      2.4,
+      0,
+      0
+     ],
+     "to": [
+      1.1,
+      0,
+      0
+     ],
+     "face": "left"
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -1.1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "note",
+     "at": [
+      0.1,
+      1.5,
+      0.3
+     ],
+     "size": 1,
+     "anim": "pop",
+     "color": "#35E07A",
+     "text": "$20"
+    }
+   ]
+  },
+  {
+   "at": "So is cash",
+   "sky": "purple",
+   "lines": [
+    "IS CASH DYING?",
+    "CASE FOR YES"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "think",
+     "from": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "note",
+     "at": [
+      0.8,
+      1.4,
+      0
+     ],
+     "size": 1.4,
+     "anim": "melt",
+     "color": "#35E07A",
+     "text": "$"
+    }
+   ]
+  },
+  {
+   "at": "Americans make about",
+   "sky": "cyan",
+   "lines": [
+    "47 PAYMENTS",
+    "A MONTH"
+   ],
+   "accent": "white",
+   "cam": "wide",
+   "ground": "road",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "walk",
+     "from": [
+      -4,
+      0,
+      0
+     ],
+     "to": [
+      4,
+      0,
+      0
+     ],
+     "face": "right",
+     "n": 10
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      0,
+      2.8,
+      -0.5
+     ],
+     "size": 1.2,
+     "anim": "spin",
+     "text": "47"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 0,
+    "to": 47,
+    "post": " PAYMENTS"
+   },
+   "src": "US Fed, 2026"
+  },
+  {
+   "at": "and only 6",
+   "sky": "red",
+   "card": {
+    "big": "6 OF 47",
+    "small": "PAYMENTS MADE IN CASH",
+    "note": "US Federal Reserve diary, 2026"
+   }
+  },
+  {
+   "at": "But look in",
+   "sky": "blue",
+   "lines": [
+    "NOW LOOK IN",
+    "THEIR POCKETS"
+   ],
+   "accent": "lime",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "friend",
+     "do": "cheer",
+     "from": [
+      -0.6,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "magnifier",
+     "at": [
+      0.5,
+      1.1,
+      0.5
+     ],
+     "size": 1.3,
+     "anim": "swing"
+    }
+   ]
+  },
+  {
+   "at": "76% still carry",
+   "sky": "green",
+   "lines": [
+    "76% CARRY CASH",
+    "ABOUT $69"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "cheer",
+     "from": [
+      -1.65,
+      0,
+      0
+     ],
+     "to": [
+      1.65,
+      0,
+      0
+     ],
+     "face": "camera",
+     "n": 6
+    }
+   ],
+   "props": [
+    {
+     "type": "note",
+     "at": [
+      0.0,
+      3,
+      -0.6
+     ],
+     "size": 1.05,
+     "anim": "spin",
+     "color": "#35E07A",
+     "text": "$69"
+    }
+   ],
+   "fx": "money",
+   "src": "US Fed, 2026"
+  },
+  {
+   "at": "and nearly half",
+   "sky": "gold",
+   "lines": [
+    "NEARLY HALF",
+    "KEEP A STASH"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "friend",
+     "do": "push",
+     "from": [
+      -1.4,
+      0,
+      0
+     ],
+     "to": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "safe",
+     "at": [
+      0.9,
+      0,
+      0
+     ],
+     "size": 1.2,
+     "anim": "pulse"
+    },
+    {
+     "type": "note",
+     "at": [
+      0,
+      0.7,
+      0.4
+     ],
+     "size": 0.7,
+     "anim": "slide",
+     "color": "#35E07A",
+     "text": "$",
+     "to": [
+      0.9,
+      0.7,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "at": "So cash isn't",
+   "sky": "teal",
+   "lines": [
+    "NOT DEAD. IT'S",
+    "AN UMBRELLA"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "carry",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "to": [
+      0.6,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "umbrella",
+     "at": [
+      0,
+      2.1,
+      0
+     ],
+     "size": 1.5,
+     "anim": "pop"
+    }
+   ],
+   "fx": "rain"
+  },
+  {
+   "at": "That's US data",
+   "sky": "orange",
+   "lines": [
+    "THAT'S THE US",
+    "YOURS MAY DIFFER"
+   ],
+   "accent": "white",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "point",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "flag",
+     "at": [
+      0.7,
+      0,
+      0
+     ],
+     "size": 1,
+     "anim": "swing"
+    }
+   ]
+  },
+  {
+   "at": "but could you",
+   "sky": "sunset",
+   "lines": [
+    "NO POWER. CAN",
+    "YOU BUY FOOD?"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "from": [
+      -0.8,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "bulb",
+     "at": [
+      0.8,
+      2,
+      0
+     ],
+     "size": 1,
+     "anim": "fade"
+    },
+    {
+     "type": "cup",
+     "at": [
+      0.8,
+      0.6,
+      0
+     ],
+     "size": 0.8,
+     "anim": "shake"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 0,
+    "to": 0,
+    "post": " CASH LEFT"
+   }
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "THE RAINY-DAY TEST",
+  "items": [
+   "Phone dead: can you pay?",
+   "Know your 3-day basics",
+   "Small notes, safe place",
+   "The rest can earn elsewhere"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO NEVER CARRIES CASH"
+ ],
+ "question": "Cashless world: progress or a trap?"
+}

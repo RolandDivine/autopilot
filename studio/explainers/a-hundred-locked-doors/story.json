@@ -1,0 +1,601 @@
+{
+ "date": "2027-01-10",
+ "slug": "a-hundred-locked-doors",
+ "pillar": "BUSINESS",
+ "search": "what do investors look for in a startup",
+ "title": "What Do Investors Look For First? Why They Say No",
+ "voice": "Raising money? 99 doors are about to slam on you. She knocks, and it slams. She brings a bigger chart, and slam. The median investment firm looks at 100 deals to close 1, so what actually opens a door? The product key isn't enough. The market key gets closer. Then someone looks through the peephole at her. Over half of 885 investors said the team matters most, so show them why you fit this problem. It won't open every door, but lead with what you did in 30 days. Save this before your next pitch. Follow me for the next story. And send this to a founder who just got a no.",
+ "caption": "Founder, still hearing no from investors? Check what they look at before your product.\n\nWhat do investors look for first? In an NBER survey of 885 venture capitalists, over 55% called the management team the most important factor.\n\nWhy so many no's? The median firm considered 100 deals for each one it closed. A no is the normal result, not a verdict on you.\n\nWhat can I fix this week? Write one sentence on why your team fits this problem. Then list what you shipped, sold or learned in the last 30 days.\n\nThe survey ran in 2015 and 2016, and every investor is different. A strong team line helps, but it can't replace real demand. Education, not financial advice.\n\nBet on: the great idea or the great team?\n\nFollow for the next story, and send this to a founder who just got a no.\n\nAI-made animation and voice.\n\n#Fundraising #Startups #VentureCapital #Founders #PitchDeck",
+ "sources": [
+  {
+   "claim": "885 institutional VCs surveyed Nov 2015-Mar 2016; over 55% named management team the most important factor; median firm considers 100 deals per closed deal",
+   "url": "https://www.nber.org/digest/dec16/how-do-venture-capitalists-make-decisions"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "INVESTORS SAY NO",
+   "*BEFORE*",
+   "YOUR PRODUCT"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#C04DFF",
+   "hair": 1
+  },
+  "boss": {
+   "kind": "suit",
+   "color": "#2A2F5A",
+   "hair": 2
+  }
+ },
+ "shots": [
+  {
+   "at": "Raising money? 99",
+   "sky": "red",
+   "lines": [
+    "RAISING MONEY?",
+    "SLAM!"
+   ],
+   "accent": "yellow",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "fall",
+     "from": [
+      0.5,
+      1.5,
+      0
+     ],
+     "to": [
+      -2.5,
+      0,
+      0
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "at": [
+      1.2,
+      0,
+      -0.4
+     ],
+     "size": 2,
+     "anim": "swing",
+     "color": "#8A2BE2",
+     "text": "NO"
+    }
+   ],
+   "count": {
+    "pre": "DOOR ",
+    "from": 1,
+    "to": 99,
+    "post": ""
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "She knocks, and",
+   "sky": "orange",
+   "lines": [
+    "SHE KNOCKS",
+    "SLAM"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -1.8,
+      0,
+      0
+     ],
+     "to": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "at": [
+      0.9,
+      0,
+      -0.3
+     ],
+     "size": 1.6,
+     "anim": "shake",
+     "color": "#FF4040",
+     "text": "NO"
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "at": "She brings a",
+   "sky": "purple",
+   "lines": [
+    "BIGGER CHART",
+    "SLAM"
+   ],
+   "accent": "pink",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "carry",
+     "from": [
+      -1.6,
+      0,
+      0
+     ],
+     "to": [
+      -0.6,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "chart",
+     "at": [
+      -0.6,
+      2,
+      0
+     ],
+     "size": 0.8,
+     "anim": "grow",
+     "values": [
+      1,
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "type": "door",
+     "at": [
+      1,
+      0,
+      -0.3
+     ],
+     "size": 1.6,
+     "anim": "shake",
+     "color": "#FF4040",
+     "text": "NO"
+    }
+   ]
+  },
+  {
+   "at": "The median investment",
+   "sky": "gold",
+   "card": {
+    "big": "100 TO 1",
+    "small": "DEALS SEEN PER DEAL DONE",
+    "note": "NBER survey of 885 VCs"
+   }
+  },
+  {
+   "at": "so what actually",
+   "sky": "blue",
+   "lines": [
+    "SO WHAT",
+    "OPENS A DOOR?"
+   ],
+   "accent": "lime",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "think",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "lock",
+     "at": [
+      0.7,
+      1.3,
+      0.2
+     ],
+     "size": 1.2,
+     "anim": "swing"
+    }
+   ]
+  },
+  {
+   "at": "The product key",
+   "sky": "teal",
+   "lines": [
+    "THE PRODUCT KEY",
+    "NOT ENOUGH"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "point",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "key",
+     "at": [
+      0.1,
+      1.2,
+      0.4
+     ],
+     "size": 1,
+     "anim": "spin",
+     "color": "#35B8FF",
+     "text": "PRODUCT"
+    },
+    {
+     "type": "door",
+     "at": [
+      1,
+      0,
+      -0.3
+     ],
+     "size": 1.6,
+     "anim": "shake"
+    }
+   ],
+   "count": {
+    "pre": "DOOR ",
+    "from": 99,
+    "to": 100,
+    "post": ""
+   }
+  },
+  {
+   "at": "The market key",
+   "sky": "cyan",
+   "lines": [
+    "THE MARKET KEY",
+    "CLOSER"
+   ],
+   "accent": "yellow",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "point",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "key",
+     "at": [
+      0.1,
+      1.2,
+      0.4
+     ],
+     "size": 1.1,
+     "anim": "spin",
+     "color": "#FF9F1C",
+     "text": "MARKET"
+    },
+    {
+     "type": "door",
+     "at": [
+      1,
+      0,
+      -0.3
+     ],
+     "size": 1.6,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "at": "Then someone looks",
+   "sky": "night",
+   "lines": [
+    "THEN THEY LOOK",
+    "AT HER"
+   ],
+   "accent": "pink",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      0,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "spotlight",
+     "at": [
+      0,
+      2.8,
+      0
+     ],
+     "size": 1.2,
+     "anim": "swing"
+    }
+   ]
+  },
+  {
+   "at": "Over half of",
+   "sky": "green",
+   "lines": [
+    "OVER HALF SAID:",
+    "THE TEAM"
+   ],
+   "accent": "lime",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "point",
+     "from": [
+      1.6,
+      0,
+      0
+     ],
+     "face": "left"
+    },
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      -1.2,
+      0,
+      0
+     ],
+     "face": "camera"
+    },
+    {
+     "who": "crowd",
+     "do": "cheer",
+     "from": [
+      -2.6,
+      0,
+      -0.8
+     ],
+     "to": [
+      -0.4,
+      0,
+      -0.8
+     ],
+     "face": "camera",
+     "n": 3
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "at": [
+      2.6,
+      0,
+      -0.6
+     ],
+     "size": 1.8,
+     "anim": "swing"
+    }
+   ],
+   "src": "NBER, 2016"
+  },
+  {
+   "at": "so show them",
+   "sky": "sunset",
+   "lines": [
+    "WHY YOU, FOR",
+    "THIS PROBLEM?"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "from": [
+      -0.8,
+      0,
+      0
+     ],
+     "face": "right"
+    },
+    {
+     "who": "boss",
+     "do": "think",
+     "from": [
+      1,
+      0,
+      0
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "paper",
+     "at": [
+      0.1,
+      0.2,
+      0.4
+     ],
+     "size": 0.8,
+     "anim": "fade",
+     "text": "SLIDES"
+    }
+   ]
+  },
+  {
+   "at": "It won't open",
+   "sky": "grey",
+   "lines": [
+    "IT WON'T OPEN",
+    "EVERY DOOR"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "shrug",
+     "from": [
+      0.0,
+      0,
+      0.5
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "at": [
+      -1.1,
+      0,
+      -0.6
+     ],
+     "size": 1.12,
+     "anim": "shake",
+     "color": "#FF4040",
+     "text": "NO"
+    },
+    {
+     "type": "door",
+     "at": [
+      0.0,
+      0,
+      -0.8
+     ],
+     "size": 1.12,
+     "anim": "swing",
+     "color": "#35E07A",
+     "text": "MAYBE"
+    },
+    {
+     "type": "door",
+     "at": [
+      1.1,
+      0,
+      -0.6
+     ],
+     "size": 1.12,
+     "anim": "shake",
+     "color": "#FF4040",
+     "text": "NO"
+    }
+   ]
+  },
+  {
+   "at": "but lead with",
+   "sky": "pink",
+   "lines": [
+    "LEAD WITH PROOF",
+    "LAST 30 DAYS"
+   ],
+   "accent": "lime",
+   "cam": "follow",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -3,
+      0,
+      0
+     ],
+     "to": [
+      1.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "at": [
+      3.1,
+      0,
+      -0.5
+     ],
+     "size": 1.6,
+     "anim": "swing"
+    },
+    {
+     "type": "calendar",
+     "at": [
+      -0.5,
+      2.4,
+      -0.8
+     ],
+     "size": 0.9,
+     "anim": "pop",
+     "text": "30 DAYS"
+    }
+   ],
+   "fx": "confetti"
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "OPEN WITH THIS",
+  "items": [
+   "Why us: 1 sentence",
+   "What we did in 30 days",
+   "Who already wants it",
+   "What we learned from a no"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO JUST GOT A NO"
+ ],
+ "question": "Bet on: the great idea or the great team?"
+}

@@ -1,0 +1,589 @@
+{
+ "date": "2027-01-11",
+ "slug": "the-hungry-building",
+ "pillar": "AI",
+ "search": "is ai a bubble",
+ "title": "Is AI a Bubble? The Building That Eats $400 Billion",
+ "voice": "If you use AI, this building is eating for you. First it eats money, more than $400 billion from big tech in 2025, and in 2026 it wanted about 75% more. Then it starts eating power, and data centres could need double by 2030. So, is it a bubble? Yes, if the bills grow faster than the income. No, if people keep using it and paying, and AI sites used 50% more power in 2025. But useful things can lose money, so the tool can stay while the price pops. Save this for the next AI headline. Follow me for the next story. And send this to the friend who says it's all hype.",
+ "caption": "Use AI every day? Somebody is paying a very big bill for it.\n\nIs AI a bubble? The case for yes: big tech's yearly spending passed $400 billion in 2025 and was expected to rise about 75% in 2026. If income doesn't catch up, someone loses.\n\nWhat's the case for no? The machines aren't sitting idle. Electricity use at AI-focused data centres rose 50% in 2025, and total data centre use is projected to go from 485 to 950 terawatt-hours by 2030.\n\nSo which is it? Possibly both. A technology can last while the prices paid for it fall.\n\nThe 2026 and 2030 figures are estimates. Nobody can tell you the day a bubble pops, or if this is one. Education, not financial advice.\n\nAI in 2027: bubble or just the beginning?\n\nFollow for the next story, and send this to the friend who says it's all hype.\n\nAI-made animation and voice.\n\n#AIBubble #AI #Technology #DataCenters #TechNews",
+ "sources": [
+  {
+   "claim": "Hyperscaler capex exceeded $400bn in 2025, expected to rise another 75% in 2026; data centres 485 TWh in 2025, 950 TWh by 2030; AI-focused data centre use +50% in 2025",
+   "url": "https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "IS AI A",
+   "*BUBBLE?*",
+   "BOTH SIDES"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#FFD21F",
+   "hair": 5
+  },
+  "boss": {
+   "kind": "suit",
+   "color": "#5A2A4F",
+   "hair": 0
+  },
+  "bot": {
+   "kind": "robot",
+   "color": "#35E07A"
+  }
+ },
+ "shots": [
+  {
+   "at": "If you use",
+   "sky": "night",
+   "lines": [
+    "IS AI A BUBBLE?",
+    "IT'S HUNGRY"
+   ],
+   "accent": "lime",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      1.5,
+      0,
+      0.8
+     ],
+     "to": [
+      -1.8,
+      0,
+      0.8
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "building",
+     "at": [
+      0.6,
+      0,
+      -1.5
+     ],
+     "size": 2.2,
+     "anim": "shake",
+     "color": "#35B8FF",
+     "text": "AI"
+    },
+    {
+     "type": "coin",
+     "at": [
+      0.6,
+      4,
+      0
+     ],
+     "size": 1,
+     "anim": "drop",
+     "color": "#FFD21F",
+     "text": "$"
+    },
+    {
+     "type": "coin",
+     "at": [
+      -0.6,
+      4.5,
+      0
+     ],
+     "size": 1,
+     "anim": "drop",
+     "color": "#FFD21F",
+     "text": "$",
+     "delay": 0.3
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 0,
+    "to": 100,
+    "post": " BILLION"
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "First it eats",
+   "sky": "gold",
+   "lines": [
+    "FIRST IT",
+    "EATS MONEY"
+   ],
+   "accent": "white",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "push",
+     "from": [
+      -3.5,
+      0,
+      0
+     ],
+     "to": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "coinstack",
+     "at": [
+      0.2,
+      0,
+      0
+     ],
+     "size": 1.4,
+     "anim": "slide",
+     "n": 10,
+     "to": [
+      1.8,
+      0,
+      -0.6
+     ]
+    },
+    {
+     "type": "building",
+     "at": [
+      2.4,
+      0,
+      -1.2
+     ],
+     "size": 2,
+     "anim": "pulse",
+     "color": "#35B8FF",
+     "text": "AI"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 100,
+    "to": 250,
+    "post": " BILLION"
+   },
+   "fx": "money"
+  },
+  {
+   "at": "more than $400",
+   "sky": "orange",
+   "card": {
+    "big": "$400 BILLION+",
+    "small": "BIG TECH SPENDING, 2025",
+    "note": "IEA, 2026"
+   }
+  },
+  {
+   "at": "and in 2026",
+   "sky": "red",
+   "lines": [
+    "THEN SECONDS:",
+    "+75% IN 2026"
+   ],
+   "accent": "yellow",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "scared",
+     "from": [
+      -1.2,
+      0,
+      0.4
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "building",
+     "at": [
+      0.7,
+      0,
+      -1
+     ],
+     "size": 1.8,
+     "anim": "grow",
+     "color": "#FF4FA3",
+     "text": "MORE"
+    }
+   ],
+   "fx": "money",
+   "src": "IEA estimate"
+  },
+  {
+   "at": "Then it starts",
+   "sky": "purple",
+   "lines": [
+    "NOW IT",
+    "EATS POWER"
+   ],
+   "accent": "cyan",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -1.2,
+      0,
+      0.3
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "battery",
+     "at": [
+      0.2,
+      1,
+      0.3
+     ],
+     "size": 1.2,
+     "anim": "shrink",
+     "level": 0.3
+    },
+    {
+     "type": "building",
+     "at": [
+      1,
+      0,
+      -1.4
+     ],
+     "size": 1.6,
+     "anim": "pulse",
+     "color": "#35B8FF",
+     "text": "AI"
+    }
+   ],
+   "fx": "lightning"
+  },
+  {
+   "at": "and data centres",
+   "sky": "teal",
+   "lines": [
+    "DOUBLE THE",
+    "POWER BY 2030"
+   ],
+   "accent": "white",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      -2.4,
+      0,
+      0.4
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bars",
+     "at": [
+      1,
+      0,
+      -0.8
+     ],
+     "size": 2,
+     "anim": "grow",
+     "values": [
+      4.85,
+      9.5
+     ],
+     "colors": [
+      "#35B8FF",
+      "#FF4040"
+     ]
+    }
+   ],
+   "src": "IEA: 485 to 950 TWh"
+  },
+  {
+   "at": "So, is it",
+   "sky": "pink",
+   "lines": [
+    "SO, IS IT",
+    "A BUBBLE?"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -1.9,
+      0,
+      0
+     ],
+     "to": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "balloon",
+     "at": [
+      -0.1,
+      1.2,
+      0
+     ],
+     "size": 1.5,
+     "anim": "slide",
+     "color": "#FF4FA3",
+     "to": [
+      0.9,
+      1.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Yes, if the",
+   "sky": "red",
+   "lines": [
+    "YES, IF BILLS",
+    "OUTGROW INCOME"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "fall",
+     "from": [
+      -0.6,
+      1.6,
+      0
+     ],
+     "to": [
+      -1.2,
+      0,
+      0
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "balloon",
+     "at": [
+      0.8,
+      1.4,
+      0
+     ],
+     "size": 1.8,
+     "anim": "break",
+     "color": "#FF4FA3"
+    }
+   ],
+   "fx": "sparks"
+  },
+  {
+   "at": "No, if people",
+   "sky": "green",
+   "lines": [
+    "NO, IF PEOPLE",
+    "KEEP USING IT"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "run",
+     "from": [
+      -2.2,
+      0,
+      0
+     ],
+     "to": [
+      0.83,
+      0,
+      0
+     ],
+     "face": "right",
+     "n": 6
+    }
+   ],
+   "props": [
+    {
+     "type": "building",
+     "at": [
+      1.43,
+      0,
+      -1.2
+     ],
+     "size": 1.42,
+     "anim": "none",
+     "color": "#35E07A",
+     "text": "AI"
+    }
+   ]
+  },
+  {
+   "at": "and AI sites",
+   "sky": "blue",
+   "lines": [
+    "AI POWER USE",
+    "+50% IN 2025"
+   ],
+   "accent": "yellow",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "bot",
+     "do": "cheer",
+     "from": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "tower",
+     "at": [
+      0.9,
+      0,
+      -0.8
+     ],
+     "size": 1.5,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparks",
+   "src": "IEA, 2026"
+  },
+  {
+   "at": "But useful things",
+   "sky": "grey",
+   "lines": [
+    "USEFUL THINGS",
+    "CAN LOSE MONEY"
+   ],
+   "accent": "orange",
+   "cam": "mid",
+   "ground": "road",
+   "act": [
+    {
+     "who": "boss",
+     "do": "sad",
+     "from": [
+      1.21,
+      0,
+      0.8
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "train",
+     "at": [
+      -1.65,
+      0,
+      -0.6
+     ],
+     "size": 1.35,
+     "anim": "slide",
+     "to": [
+      1.2,
+      0,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "so the tool",
+   "sky": "sunset",
+   "lines": [
+    "TOOL CAN STAY",
+    "PRICE CAN POP"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "shrug",
+     "from": [
+      0,
+      0,
+      0.2
+     ],
+     "face": "camera"
+    },
+    {
+     "who": "bot",
+     "do": "wave",
+     "from": [
+      -1.3,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "balloon",
+     "at": [
+      1.2,
+      1.6,
+      0
+     ],
+     "size": 1.3,
+     "anim": "break",
+     "color": "#FF4FA3"
+    }
+   ]
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "BUBBLE CHECK",
+  "items": [
+   "Who pays for it today?",
+   "Is that income growing?",
+   "Who loses if it slows?",
+   "Useful can still be pricey"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO SAYS IT'S ALL HYPE"
+ ],
+ "question": "AI in 2027: bubble or just the beginning?"
+}

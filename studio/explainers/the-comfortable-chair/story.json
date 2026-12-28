@@ -1,0 +1,539 @@
+{
+ "date": "2027-01-18",
+ "slug": "the-comfortable-chair",
+ "pillar": "DISCIPLINE",
+ "search": "how to get out of your comfort zone",
+ "title": "How to Get Out of Your Comfort Zone: The Sinking Chair",
+ "voice": "If life feels comfortable, check your chair. It's sinking. It was lovely at first, so he sat down, and every year it got softer and lower. Now the stairs look like a mountain, but the stairs never moved. He just stopped climbing. In a study of over 550 improv students, some were told to feel awkward on purpose. Those students took more risks and stuck with it longer, because feeling awkward meant it was working. That doesn't mean pain. It means one small hard thing. So get up and climb badly. Save this for your next free evening. Follow me for the next story. And send this to a friend who keeps saying one day.",
+ "caption": "Life feels comfortable and somehow smaller? Check the chair you're sitting in.\n\nWhy do hard things on purpose? Because skills you stop using start to feel impossible, even when nothing else has changed.\n\nIs there research? In a 2022 paper, more than 550 improv students were split into groups. Those told to feel awkward and uncomfortable took more risks and kept going longer.\n\nHow do I start? Pick one small, safe, hard thing: the call, the class, the first run. Treat the awkward feeling as a sign you've begun.\n\nDiscomfort is not pain or danger. Rest matters too, and so does stopping when something is truly wrong.\n\nComfort or growth: which won your week?\n\nFollow for the next story, and send this to a friend who keeps saying one day.\n\nAI-made animation and voice.\n\n#ComfortZone #Discipline #DoHardThings #SelfImprovement #Mindset",
+ "sources": [
+  {
+   "claim": "550+ students, 55 improv classes; told to seek discomfort, they persisted longer and took more risks (Woolley & Fishbach, 2022)",
+   "url": "https://www.news.cornell.edu/stories/2022/03/leaving-your-comfort-zone-inspires-motivation-growth"
+  },
+  {
+   "claim": "Chicago Booth Review on the same research",
+   "url": "https://www.chicagobooth.edu/review/why-making-yourself-uncomfortable-can-be-motivating"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "YOUR CHAIR",
+   "*IS SINKING*",
+   "GET UP"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#9B5CFF",
+   "hair": 5
+  }
+ },
+ "shots": [
+  {
+   "at": "If life feels",
+   "sky": "purple",
+   "lines": [
+    "TOO COMFORTABLE?",
+    "YOU'RE SINKING"
+   ],
+   "accent": "yellow",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "fall",
+     "from": [
+      0,
+      2.2,
+      0
+     ],
+     "to": [
+      0,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "hole",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "size": 1.8,
+     "anim": "grow"
+    }
+   ],
+   "count": {
+    "pre": "YEAR ",
+    "from": 1,
+    "to": 5,
+    "post": ""
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "It was lovely",
+   "sky": "pink",
+   "lines": [
+    "LOVELY",
+    "AT FIRST"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "from": [
+      -2,
+      0,
+      0.2
+     ],
+     "to": [
+      -0.6,
+      0,
+      0.2
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "at": [
+      0.9,
+      0,
+      -0.6
+     ],
+     "size": 1.2,
+     "anim": "drop",
+     "color": "#FF4FA3"
+    }
+   ],
+   "count": {
+    "pre": "YEAR ",
+    "from": 0,
+    "to": 1,
+    "post": ""
+   },
+   "fx": "hearts"
+  },
+  {
+   "at": "and every year",
+   "sky": "orange",
+   "lines": [
+    "SOFTER.",
+    "LOWER."
+   ],
+   "accent": "yellow",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "from": [
+      -0.7,
+      0,
+      0.4
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "at": [
+      0.9,
+      0,
+      -0.6
+     ],
+     "size": 1.2,
+     "anim": "melt",
+     "color": "#FF4FA3"
+    },
+    {
+     "type": "clock",
+     "at": [
+      -1.3,
+      2.3,
+      -0.8
+     ],
+     "size": 0.9,
+     "anim": "spin"
+    }
+   ],
+   "count": {
+    "pre": "YEAR ",
+    "from": 1,
+    "to": 5,
+    "post": ""
+   }
+  },
+  {
+   "at": "Now the stairs",
+   "sky": "blue",
+   "lines": [
+    "STAIRS LOOK LIKE",
+    "A MOUNTAIN"
+   ],
+   "accent": "white",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "crawl",
+     "from": [
+      -3.5,
+      0,
+      0.6
+     ],
+     "to": [
+      -1.8,
+      0,
+      0.6
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "mountain",
+     "at": [
+      1.6,
+      0,
+      -2
+     ],
+     "size": 2.4,
+     "anim": "grow"
+    }
+   ]
+  },
+  {
+   "at": "but the stairs",
+   "sky": "teal",
+   "lines": [
+    "THE STAIRS",
+    "NEVER MOVED"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "stairs",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "climb",
+     "from": [
+      -2,
+      0,
+      -0.6
+     ],
+     "to": [
+      1.6,
+      0,
+      -0.6
+     ],
+     "face": "right",
+     "n": 4
+    }
+   ],
+   "props": [
+    {
+     "type": "flag",
+     "at": [
+      2,
+      3,
+      -0.8
+     ],
+     "size": 0.9,
+     "anim": "swing"
+    }
+   ]
+  },
+  {
+   "at": "He just stopped",
+   "sky": "grey",
+   "lines": [
+    "HE JUST",
+    "STOPPED CLIMBING"
+   ],
+   "accent": "orange",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "stand_tired",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "battery",
+     "at": [
+      0.7,
+      1.1,
+      0.2
+     ],
+     "size": 0.9,
+     "anim": "shake",
+     "level": 0.1
+    }
+   ]
+  },
+  {
+   "at": "In a study",
+   "sky": "gold",
+   "card": {
+    "big": "550+",
+    "small": "IMPROV STUDENTS TESTED",
+    "note": "Cornell and Chicago Booth, 2022"
+   }
+  },
+  {
+   "at": "some were told",
+   "sky": "cyan",
+   "lines": [
+    "FEEL AWKWARD",
+    "ON PURPOSE"
+   ],
+   "accent": "pink",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "dance",
+     "from": [
+      -1.5,
+      0,
+      -0.8
+     ],
+     "to": [
+      1.5,
+      0,
+      -0.8
+     ],
+     "face": "camera",
+     "n": 4
+    },
+    {
+     "who": "hero",
+     "do": "dance",
+     "from": [
+      0,
+      0,
+      0.6
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "spotlight",
+     "at": [
+      0,
+      3,
+      0
+     ],
+     "size": 1.3,
+     "anim": "swing"
+    }
+   ]
+  },
+  {
+   "at": "Those students took",
+   "sky": "green",
+   "lines": [
+    "MORE RISKS",
+    "STAYED LONGER"
+   ],
+   "accent": "white",
+   "cam": "follow",
+   "ground": "stairs",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -2.5,
+      0,
+      0
+     ],
+     "to": [
+      2,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "medal",
+     "at": [
+      2.4,
+      3.4,
+      -0.5
+     ],
+     "size": 1,
+     "anim": "spin"
+    }
+   ],
+   "src": "Woolley & Fishbach"
+  },
+  {
+   "at": "because feeling awkward",
+   "sky": "red",
+   "lines": [
+    "AWKWARD MEANS",
+    "IT'S WORKING"
+   ],
+   "accent": "yellow",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "bulb",
+     "at": [
+      0.7,
+      1.9,
+      0
+     ],
+     "size": 1,
+     "anim": "pop"
+    }
+   ],
+   "fx": "sparks"
+  },
+  {
+   "at": "That doesn't mean",
+   "sky": "night",
+   "lines": [
+    "NOT PAIN. ONE",
+    "SMALL HARD THING"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "boulder",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "size": 0.7,
+     "anim": "slide",
+     "to": [
+      0.6,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "at": "So get up",
+   "sky": "sunset",
+   "lines": [
+    "GET UP.",
+    "CLIMB BADLY."
+   ],
+   "accent": "yellow",
+   "cam": "follow",
+   "ground": "stairs",
+   "act": [
+    {
+     "who": "hero",
+     "do": "climb",
+     "from": [
+      -3,
+      0,
+      0
+     ],
+     "to": [
+      2,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "flag",
+     "at": [
+      3,
+      4,
+      -0.8
+     ],
+     "size": 1.1,
+     "anim": "swing",
+     "color": "#35E07A",
+     "text": "TODAY"
+    }
+   ],
+   "fx": "confetti"
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "ONE HARD THING TODAY",
+  "items": [
+   "Pick a small, safe one",
+   "Expect to feel awkward",
+   "Do it for 10 minutes",
+   "Tomorrow, 1 step more"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO KEEPS SAYING ONE DAY"
+ ],
+ "question": "Comfort or growth: which won your week?"
+}

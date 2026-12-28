@@ -1,0 +1,559 @@
+{
+ "date": "2027-01-13",
+ "slug": "the-borrowed-ladder",
+ "pillar": "CRYPTO",
+ "search": "what is 10x leverage crypto",
+ "title": "What Is 10x Leverage in Crypto? The Borrowed Ladder",
+ "voice": "If you trade with leverage, this ladder was never yours. He has $100 and wants to climb faster, so he borrows $900 and stands 10 times taller. Now he's holding $1,000 of a coin. When it rises 5%, he makes $50, and suddenly he feels like a genius. But then the price wobbles, and it falls just 10%. That's $100 of the $1,000, which was all his money. The lender snatches the ladder, often before the full 10%, so when the price bounces back, he's gone. Without the ladder, he'd still have $90. Save this before you borrow to trade. Follow me for the next story. And send this to a friend who loves 10x.",
+ "caption": "Trading crypto with leverage? See how a small dip takes everything.\n\nWhat is 10x leverage? You put in $100 and control $1,000. Every 1% price move becomes about 10% of your money.\n\nHow does a 10% drop wipe me out? 10% of $1,000 is $100, and that was all you had. Without the loan, a 10% drop on $100 leaves you $90.\n\nCan I just wait for the bounce? Usually not. The platform can close your position by force, often before the full 10%, once your margin runs too low.\n\nThe sums here leave out fees and platform rules, and some account types can lose more than the first deposit. Gains are multiplied too, which is why it's tempting. Education, not financial advice.\n\n10x leverage: a tool or a trap?\n\nFollow for the next story, and send this to a friend who loves 10x.\n\nAI-made animation and voice.\n\n#CryptoLeverage #CryptoTrading #Bitcoin #RiskManagement #CryptoTips",
+ "sources": [
+  {
+   "claim": "$100 at 10x opens a $1,000 position; profits and losses multiplied by 10; forced liquidation when margin falls below maintenance level. Loss figures are our arithmetic, before fees",
+   "url": "https://kraken.com/learn/leverage-trading-crypto"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "10X LEVERAGE",
+   "*ONE SMALL DROP*",
+   "YOU LOSE IT ALL"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#35B8FF",
+   "hair": 0
+  },
+  "boss": {
+   "kind": "suit",
+   "color": "#2A2F5A",
+   "hair": 2
+  }
+ },
+ "shots": [
+  {
+   "at": "If you trade",
+   "sky": "red",
+   "lines": [
+    "TRADE 10X?",
+    "NOT YOUR LADDER"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "fall",
+     "from": [
+      0.2,
+      4,
+      0
+     ],
+     "to": [
+      -0.8,
+      0,
+      0
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "ladder",
+     "at": [
+      1.4,
+      0,
+      -0.8
+     ],
+     "size": 2,
+     "anim": "break"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 100,
+    "to": 0,
+    "post": ""
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "He has $100",
+   "sky": "cyan",
+   "lines": [
+    "HE HAS $100",
+    "WANTS IT FASTER"
+   ],
+   "accent": "white",
+   "cam": "follow",
+   "ground": "stairs",
+   "act": [
+    {
+     "who": "hero",
+     "do": "climb",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      2,
+      3,
+      -0.5
+     ],
+     "size": 1,
+     "anim": "spin",
+     "color": "#FFD21F",
+     "text": "$"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 0,
+    "to": 100,
+    "post": ""
+   }
+  },
+  {
+   "at": "so he borrows",
+   "sky": "purple",
+   "lines": [
+    "BORROWS $900",
+    "10 TIMES TALLER"
+   ],
+   "accent": "lime",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "push",
+     "from": [
+      -2,
+      0,
+      0.3
+     ],
+     "to": [
+      -0.2,
+      0,
+      0.3
+     ],
+     "face": "right"
+    },
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      -1.4,
+      0,
+      -0.6
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "ladder",
+     "at": [
+      1.3,
+      0,
+      -0.8
+     ],
+     "size": 2,
+     "anim": "grow"
+    }
+   ]
+  },
+  {
+   "at": "Now he's holding",
+   "sky": "gold",
+   "card": {
+    "big": "$1,000",
+    "small": "HELD WITH ONLY $100",
+    "note": "10x leverage"
+   }
+  },
+  {
+   "at": "When it rises",
+   "sky": "green",
+   "lines": [
+    "UP 5%",
+    "HE MAKES $50"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "chart",
+     "at": [
+      0.9,
+      0,
+      -0.6
+     ],
+     "size": 1.3,
+     "anim": "grow",
+     "values": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 100,
+    "to": 150,
+    "post": ""
+   },
+   "fx": "money"
+  },
+  {
+   "at": "and suddenly he",
+   "sky": "pink",
+   "lines": [
+    "HE FEELS LIKE",
+    "A GENIUS"
+   ],
+   "accent": "white",
+   "cam": "orbit",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "dance",
+     "from": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "trophy",
+     "at": [
+      0.9,
+      0,
+      -0.3
+     ],
+     "size": 1,
+     "anim": "drop"
+    }
+   ],
+   "fx": "confetti"
+  },
+  {
+   "at": "But then the",
+   "sky": "orange",
+   "lines": [
+    "THEN THE PRICE",
+    "WOBBLES"
+   ],
+   "accent": "yellow",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "from": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "ladder",
+     "at": [
+      1.3,
+      0,
+      -0.8
+     ],
+     "size": 2,
+     "anim": "shake"
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "at": "and it falls",
+   "sky": "night",
+   "lines": [
+    "IT FALLS",
+    "JUST 10%"
+   ],
+   "accent": "pink",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      0.6,
+      0,
+      0.5
+     ],
+     "to": [
+      -1.4,
+      0,
+      0.5
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "chart",
+     "at": [
+      0.8,
+      0,
+      -0.8
+     ],
+     "size": 1.5,
+     "anim": "grow",
+     "values": [
+      7,
+      6.6,
+      6.3
+     ]
+    }
+   ],
+   "fx": "lightning"
+  },
+  {
+   "at": "That's $100 of",
+   "sky": "grey",
+   "lines": [
+    "$100 LOST",
+    "ALL HIS MONEY"
+   ],
+   "accent": "orange",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sad",
+     "from": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "coinstack",
+     "at": [
+      0.7,
+      0,
+      0.2
+     ],
+     "size": 0.9,
+     "anim": "melt",
+     "n": 6
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 100,
+    "to": 0,
+    "post": ""
+   }
+  },
+  {
+   "at": "The lender snatches",
+   "sky": "blue",
+   "lines": [
+    "THE LENDER TAKES",
+    "THE LADDER"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "run",
+     "from": [
+      -0.2,
+      0,
+      0.3
+     ],
+     "to": [
+      2.2,
+      0,
+      0.3
+     ],
+     "face": "right"
+    },
+    {
+     "who": "hero",
+     "do": "fall",
+     "from": [
+      -0.9,
+      2.5,
+      0
+     ],
+     "to": [
+      -1.2,
+      0,
+      0
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "ladder",
+     "at": [
+      1.2,
+      0,
+      -0.8
+     ],
+     "size": 1.6,
+     "anim": "slide",
+     "to": [
+      3.4,
+      0,
+      -0.8
+     ]
+    }
+   ],
+   "fx": "dust",
+   "src": "Kraken Learn"
+  },
+  {
+   "at": "so when the",
+   "sky": "teal",
+   "lines": [
+    "PRICE BOUNCES",
+    "HE IS GONE"
+   ],
+   "accent": "yellow",
+   "cam": "pull",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "stand_tired",
+     "from": [
+      -1.1,
+      0,
+      0.4
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      0.8,
+      0.3,
+      0
+     ],
+     "size": 1.2,
+     "anim": "rise",
+     "color": "#FF9F1C",
+     "text": "B"
+    }
+   ]
+  },
+  {
+   "at": "Without the ladder",
+   "sky": "sunset",
+   "lines": [
+    "NO LADDER?",
+    "STILL HAS $90"
+   ],
+   "accent": "lime",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "from": [
+      -1.8,
+      0,
+      0
+     ],
+     "to": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "coinstack",
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "size": 1,
+     "anim": "drop",
+     "n": 9
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 0,
+    "to": 90,
+    "post": ""
+   }
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "10X IN 4 LINES",
+  "items": [
+   "Your $100 controls $1,000",
+   "Up 5% = +$50",
+   "Down 10% = $100 gone",
+   "No loan, down 10% = $90"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO LOVES 10X"
+ ],
+ "question": "10x leverage: a tool or a trap?"
+}

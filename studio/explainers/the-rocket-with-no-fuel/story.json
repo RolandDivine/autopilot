@@ -1,0 +1,578 @@
+{
+ "date": "2027-01-17",
+ "slug": "the-rocket-with-no-fuel",
+ "pillar": "BUSINESS",
+ "search": "profit vs cash flow",
+ "title": "Profit vs Cash Flow: The Profitable Company That Died",
+ "voice": "Your business can be profitable and still fall from the sky. This one had its best month ever, with $50,000 in sales. But the customer pays in 60 days, while rent, wages and stock are due on Friday. So the rocket is climbing and the tank is empty, and down it comes. Profit is the score, but cash is the fuel. The median small US business had 27 days of fuel, and a quarter had less than 13, so count your own. How many days could you last if sales stopped? Save this and check your cash today. Follow me for the next story. And send this to a founder who only talks about sales.",
+ "caption": "Running a business that's profitable on paper? Check the fuel before you celebrate.\n\nWhat's the difference between profit and cash flow? Profit counts a sale when you make it. Cash counts it when the money lands. A $50,000 sale paid in 60 days can't pay Friday's wages.\n\nHow much cash do small businesses hold? JPMorgan Chase Institute studied 597,000 US small businesses. The median could cover 27 days if money stopped coming in. A quarter had fewer than 13.\n\nWhat can I do this week? Divide your cash by your average daily costs. Ask for a deposit on the next job, and chase your oldest invoice.\n\nThat data is from 2015 and covers US firms, so use it as a yardstick, not a target. The $50,000 is an example. Education, not financial advice.\n\nWhat scares you more: low sales or late payers?\n\nFollow for the next story, and send this to a founder who only talks about sales.\n\nAI-made animation and voice.\n\n#CashFlow #SmallBusiness #BusinessTips #Entrepreneur #Startups",
+ "sources": [
+  {
+   "claim": "597,000 US small businesses, Feb-Oct 2015; median 27 cash buffer days; 25% hold fewer than 13",
+   "url": "https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/report-cash-flows-balances-and-buffer-days"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "PROFITABLE",
+   "*AND BROKE*",
+   "HOW?"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#FF9F1C",
+   "hair": 1
+  },
+  "boss": {
+   "kind": "suit",
+   "color": "#2A2F5A",
+   "hair": 2
+  }
+ },
+ "shots": [
+  {
+   "at": "Your business can",
+   "sky": "night",
+   "lines": [
+    "PROFITABLE?",
+    "STILL FALLING"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "clouds",
+   "act": [
+    {
+     "who": "hero",
+     "do": "fall",
+     "from": [
+      -1.1,
+      4,
+      0.3
+     ],
+     "to": [
+      -1.3,
+      0,
+      0.3
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "rocket",
+     "at": [
+      0.7,
+      4.5,
+      -0.3
+     ],
+     "size": 1.6,
+     "anim": "drop"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 27,
+    "to": 0,
+    "post": " DAYS OF CASH"
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "This one had",
+   "sky": "cyan",
+   "lines": [
+    "BEST MONTH",
+    "EVER"
+   ],
+   "accent": "lime",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "rocket",
+     "at": [
+      0.9,
+      0,
+      -0.6
+     ],
+     "size": 1.6,
+     "anim": "rise"
+    }
+   ],
+   "fx": "confetti"
+  },
+  {
+   "at": "with $50,000 in",
+   "sky": "green",
+   "lines": [
+    "$50,000",
+    "IN SALES"
+   ],
+   "accent": "white",
+   "cam": "orbit",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "dance",
+     "from": [
+      -0.8,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "trophy",
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "size": 1.3,
+     "anim": "drop"
+    }
+   ],
+   "fx": "money"
+  },
+  {
+   "at": "But the customer",
+   "sky": "purple",
+   "lines": [
+    "CUSTOMER PAYS",
+    "IN 60 DAYS"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "walk",
+     "from": [
+      0.2,
+      0,
+      0
+     ],
+     "to": [
+      2.2,
+      0,
+      0
+     ],
+     "face": "right"
+    },
+    {
+     "who": "hero",
+     "do": "wave",
+     "from": [
+      -1.3,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "calendar",
+     "at": [
+      0.2,
+      1.9,
+      -0.7
+     ],
+     "size": 1.1,
+     "anim": "spin",
+     "text": "60 DAYS"
+    }
+   ]
+  },
+  {
+   "at": "while rent, wages",
+   "sky": "red",
+   "lines": [
+    "BILLS ARE DUE",
+    "ON FRIDAY"
+   ],
+   "accent": "white",
+   "cam": "follow",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -1,
+      0,
+      0.4
+     ],
+     "to": [
+      2,
+      0,
+      0.4
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "envelope",
+     "at": [
+      -3,
+      1.4,
+      0
+     ],
+     "size": 1.1,
+     "anim": "slide",
+     "color": "#FF4040",
+     "text": "RENT",
+     "to": [
+      0.2,
+      1.4,
+      0
+     ]
+    },
+    {
+     "type": "envelope",
+     "at": [
+      -3.6,
+      2.2,
+      -0.3
+     ],
+     "size": 1.1,
+     "anim": "slide",
+     "color": "#FF9F1C",
+     "text": "WAGES",
+     "to": [
+      -0.4,
+      2.2,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "at": "So the rocket",
+   "sky": "blue",
+   "lines": [
+    "CLIMBING ON",
+    "AN EMPTY TANK"
+   ],
+   "accent": "orange",
+   "cam": "push",
+   "ground": "clouds",
+   "act": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "from": [
+      -1.1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "rocket",
+     "at": [
+      0.7,
+      0.5,
+      -0.4
+     ],
+     "size": 1.4,
+     "anim": "rise"
+    },
+    {
+     "type": "battery",
+     "at": [
+      -0.1,
+      2.4,
+      0
+     ],
+     "size": 0.7,
+     "anim": "shake",
+     "level": 0
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 27,
+    "to": 0,
+    "post": " DAYS OF CASH"
+   }
+  },
+  {
+   "at": "and down it",
+   "sky": "grey",
+   "lines": [
+    "AND DOWN",
+    "IT COMES"
+   ],
+   "accent": "yellow",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      0,
+      0,
+      0.6
+     ],
+     "to": [
+      -3,
+      0,
+      0.6
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "rocket",
+     "at": [
+      1.2,
+      6,
+      -0.4
+     ],
+     "size": 1.8,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparks"
+  },
+  {
+   "at": "Profit is the",
+   "sky": "teal",
+   "lines": [
+    "PROFIT = SCORE",
+    "CASH = FUEL"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -1.9,
+      0,
+      0
+     ],
+     "to": [
+      -1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bucket",
+     "at": [
+      -0.2,
+      0,
+      0
+     ],
+     "size": 1,
+     "anim": "slide",
+     "to": [
+      0.4,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "coin",
+     "at": [
+      0.4,
+      1.8,
+      0
+     ],
+     "size": 0.8,
+     "anim": "drop",
+     "color": "#FFD21F",
+     "text": "$"
+    }
+   ]
+  },
+  {
+   "at": "The median small",
+   "sky": "gold",
+   "card": {
+    "big": "27 DAYS",
+    "small": "MEDIAN CASH BUFFER",
+    "note": "JPMorgan Chase Institute, 2015 data"
+   }
+  },
+  {
+   "at": "and a quarter",
+   "sky": "orange",
+   "lines": [
+    "1 IN 4 HAD",
+    "UNDER 13 DAYS"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "fall",
+     "from": [
+      -1.5,
+      2,
+      0
+     ],
+     "to": [
+      1.5,
+      0,
+      0
+     ],
+     "face": "camera",
+     "n": 5
+    }
+   ],
+   "props": [
+    {
+     "type": "hourglass",
+     "at": [
+      0,
+      0,
+      -1.2
+     ],
+     "size": 1.5,
+     "anim": "spin"
+    }
+   ],
+   "src": "JPMorgan Chase Inst."
+  },
+  {
+   "at": "so count your",
+   "sky": "pink",
+   "lines": [
+    "COUNT",
+    "YOUR OWN"
+   ],
+   "accent": "lime",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "type",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "magnifier",
+     "at": [
+      0.7,
+      1.6,
+      0.2
+     ],
+     "size": 1,
+     "anim": "swing"
+    }
+   ]
+  },
+  {
+   "at": "How many days",
+   "sky": "sunset",
+   "lines": [
+    "IF SALES STOP",
+    "HOW MANY DAYS?"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -2,
+      0,
+      0.2
+     ],
+     "to": [
+      -0.7,
+      0,
+      0.2
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "rocket",
+     "at": [
+      1,
+      0,
+      -0.5
+     ],
+     "size": 1.5,
+     "anim": "shake"
+    },
+    {
+     "type": "coinstack",
+     "at": [
+      0.2,
+      0,
+      0.6
+     ],
+     "size": 0.7,
+     "anim": "drop",
+     "n": 6
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 0,
+    "to": 27,
+    "post": " DAYS OF CASH"
+   }
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "CASH CHECK TODAY",
+  "items": [
+   "Bank cash / daily costs",
+   "= days you can survive",
+   "Ask for deposits upfront",
+   "Chase the oldest invoice"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO ONLY TALKS ABOUT SALES"
+ ],
+ "question": "What scares you more: low sales or late payers?"
+}

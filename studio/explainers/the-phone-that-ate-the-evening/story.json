@@ -1,0 +1,563 @@
+{
+ "date": "2027-01-12",
+ "slug": "the-phone-that-ate-the-evening",
+ "pillar": "DISCIPLINE",
+ "search": "how to stop phone addiction",
+ "title": "How to Stop Phone Addiction: The Phone That Ate His Evening",
+ "voice": "You were only checking one message, and now it's chasing you. At 7 pm, he sits down with a plan, and then it buzzes. He takes one look, and the phone eats 8 o'clock. One more look, and it eats 9, and now it's bigger than he is. In a US survey, people checked their phones 186 times a day, or about once every 5 waking minutes. You're not weak, you're just too close to it. So change the room. Shut it outside for one hour, and when it scratches, let it. Save this for 7 pm tonight. Follow me for the next story. And send this to someone who replies in 3 seconds.",
+ "caption": "Sat down at 7, looked up at 11? Your phone ate the evening.\n\nHow often do people check their phones? In a Reviews.org survey of about 1,000 US adults, 186 times a day. Over 16 waking hours, that's about once every 5 minutes.\n\nHow do I stop? Don't fight it in the same room. Put it in another one, shut the door, and set one hour.\n\nWhat about emergencies? Leave calls on loud. A real emergency rings. A scroll doesn't.\n\nThe survey is self-reported and US only, so your number may differ. Your phone's screen-time page will tell you.\n\nPhone in another room: easy or impossible?\n\nFollow for the next story, and send this to someone who replies in 3 seconds.\n\nAI-made animation and voice.\n\n#PhoneAddiction #ScreenTime #Focus #Discipline #DigitalDetox",
+ "sources": [
+  {
+   "claim": "186 phone checks a day; about 1,000 US adults, Pollfish, Q4 2025; every 5 minutes is our arithmetic (960 waking minutes / 186)",
+   "url": "https://www.reviews.org/mobile/cell-phone-addiction/?i=ADN01"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "YOUR PHONE",
+   "*ATE*",
+   "THE EVENING"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#35E07A",
+   "hair": 3
+  }
+ },
+ "shots": [
+  {
+   "at": "You were only",
+   "sky": "purple",
+   "lines": [
+    "JUST 1 MESSAGE?",
+    "RUN!"
+   ],
+   "accent": "yellow",
+   "cam": "follow",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -1,
+      0,
+      0.5
+     ],
+     "to": [
+      3,
+      0,
+      0.5
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": [
+      -3,
+      0.2,
+      0
+     ],
+     "size": 2.4,
+     "anim": "slide",
+     "color": "#FF4FA3",
+     "to": [
+      1.4,
+      0.2,
+      0
+     ]
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 7,
+    "to": 8,
+    "post": " PM"
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "At 7 pm",
+   "sky": "sunset",
+   "lines": [
+    "7 PM. HE HAS",
+    "A PLAN"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "type",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "at": [
+      -1.4,
+      1,
+      0
+     ],
+     "size": 0.8,
+     "anim": "pop"
+    },
+    {
+     "type": "clock",
+     "at": [
+      1.1,
+      2.2,
+      -0.8
+     ],
+     "size": 1,
+     "anim": "spin"
+    }
+   ]
+  },
+  {
+   "at": "and then it",
+   "sky": "red",
+   "lines": [
+    "BUZZ.",
+    "BUZZ."
+   ],
+   "accent": "yellow",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": [
+      0.6,
+      1,
+      0.3
+     ],
+     "size": 0.9,
+     "anim": "shake",
+     "color": "#FF4FA3"
+    }
+   ]
+  },
+  {
+   "at": "He takes one",
+   "sky": "orange",
+   "lines": [
+    "ONE LOOK",
+    "BYE, 8 PM"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "stand_tired",
+     "from": [
+      -1.1,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "size": 1.6,
+     "anim": "grow",
+     "color": "#FF4FA3"
+    },
+    {
+     "type": "clock",
+     "at": [
+      -0.3,
+      1.8,
+      0.3
+     ],
+     "size": 0.8,
+     "anim": "fly",
+     "to": [
+      0.8,
+      1,
+      0
+     ]
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 8,
+    "to": 9,
+    "post": " PM"
+   }
+  },
+  {
+   "at": "One more look",
+   "sky": "teal",
+   "lines": [
+    "ONE MORE",
+    "BYE, 9 PM"
+   ],
+   "accent": "pink",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "from": [
+      -1.2,
+      0,
+      0.2
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": [
+      0.7,
+      0,
+      -0.3
+     ],
+     "size": 2,
+     "anim": "grow",
+     "color": "#FF4FA3"
+    },
+    {
+     "type": "clock",
+     "at": [
+      -0.4,
+      1.8,
+      0.3
+     ],
+     "size": 0.8,
+     "anim": "fly",
+     "to": [
+      0.7,
+      1.3,
+      0
+     ]
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 9,
+    "to": 10,
+    "post": " PM"
+   }
+  },
+  {
+   "at": "and now it's",
+   "sky": "night",
+   "lines": [
+    "NOW IT'S BIGGER",
+    "THAN HE IS"
+   ],
+   "accent": "lime",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "from": [
+      -1.8,
+      0,
+      0.5
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": [
+      1.4,
+      0,
+      -0.6
+     ],
+     "size": 3,
+     "anim": "pulse",
+     "color": "#FF4FA3"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 10,
+    "to": 11,
+    "post": " PM"
+   },
+   "fx": "lightning"
+  },
+  {
+   "at": "In a US",
+   "sky": "gold",
+   "card": {
+    "big": "186",
+    "small": "PHONE CHECKS A DAY",
+    "note": "Reviews.org, about 1,000 US adults"
+   }
+  },
+  {
+   "at": "or about once",
+   "sky": "blue",
+   "lines": [
+    "ABOUT ONCE EVERY",
+    "5 MINUTES"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sad",
+     "from": [
+      -0.8,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "hourglass",
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "size": 1.4,
+     "anim": "spin"
+    }
+   ]
+  },
+  {
+   "at": "You're not weak",
+   "sky": "pink",
+   "lines": [
+    "NOT WEAK. JUST",
+    "TOO CLOSE"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -0.2,
+      0,
+      0
+     ],
+     "to": [
+      -1.4,
+      0,
+      0
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "magnet",
+     "at": [
+      1.1,
+      0.6,
+      0
+     ],
+     "size": 1.3,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "at": "So change the",
+   "sky": "cyan",
+   "lines": [
+    "CHANGE",
+    "THE ROOM"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -1.4,
+      0,
+      0
+     ],
+     "to": [
+      0,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": [
+      0.6,
+      0,
+      0
+     ],
+     "size": 1.2,
+     "anim": "slide",
+     "color": "#FF4FA3",
+     "to": [
+      1.7,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "door",
+     "at": [
+      1.8,
+      0,
+      -0.6
+     ],
+     "size": 1.6,
+     "anim": "swing"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 11,
+    "to": 7,
+    "post": " PM"
+   }
+  },
+  {
+   "at": "Shut it outside",
+   "sky": "green",
+   "lines": [
+    "PHONE OUT",
+    "FOR 1 HOUR"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "at": [
+      0.9,
+      0,
+      -0.3
+     ],
+     "size": 1.7,
+     "anim": "shake"
+    },
+    {
+     "type": "lock",
+     "at": [
+      0.9,
+      1.3,
+      0.2
+     ],
+     "size": 0.7,
+     "anim": "drop"
+    }
+   ]
+  },
+  {
+   "at": "and when it",
+   "sky": "orange",
+   "lines": [
+    "IT'LL SCRATCH",
+    "LET IT"
+   ],
+   "accent": "yellow",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "type",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "at": [
+      0.9,
+      0,
+      -0.8
+     ],
+     "size": 1.5,
+     "anim": "shake"
+    }
+   ]
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "GET YOUR EVENING BACK",
+  "items": [
+   "Pick 1 hour tonight",
+   "Phone in another room",
+   "Door shut, calls on loud",
+   "Do the one thing"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO REPLIES IN 3 SECONDS"
+ ],
+ "question": "Phone in another room: easy or impossible?"
+}

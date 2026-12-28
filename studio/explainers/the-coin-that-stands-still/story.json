@@ -1,0 +1,715 @@
+{
+ "date": "2026-12-31",
+ "slug": "the-coin-that-stands-still",
+ "pillar": "CRYPTO",
+ "search": "are stablecoins safe",
+ "title": "Are Stablecoins Safe? The Weekend $1 Became 87 Cents",
+ "voice": "Your money is in a storm. Every coin is falling. One isn't moving. It's called a stablecoin. One coin, one dollar. So is it safe? In March 2023, one of the biggest fell to about 87 cents. In one weekend. Here's why. A stablecoin is a cloakroom ticket. The ticket is only as good as the coat behind it. That weekend, part of the coat was locked inside a bank that had just collapsed. $3.3 billion. When the money came back, so did the dollar. So before you hold one, ask three things. What's behind it? Who checks it? Can I swap it back today? Save those three. You'll need them in the next storm. Follow me for the next story. And send this to one friend who holds stablecoins.",
+ "caption": "Hold stablecoins like USDC or USDT? Every coin is falling and yours isn't moving. Is it safe?\n\nWhat is it? A stablecoin. One coin should always be worth one dollar.\n\nHas one ever slipped? Yes. In March 2023, USDC fell to about 87 cents in one weekend. $3.3 billion of the money behind it was stuck in a bank that had just failed. It recovered once that money was available again.\n\nWhat should you ask? What's behind it? Who checks it? Can I swap it back today?\n\nA past recovery doesn't promise the next one. Education, not financial advice. Save the three questions.\n\nCash or stablecoins: which would you trust in a storm?\n\nFollow for the next story, and send this to one friend who holds stablecoins.\n\nAI-made animation and voice.\n\n#Stablecoins #Crypto #USDC #MoneyLessons #Investing",
+ "sources": [
+  {
+   "claim": "USDC 87 cents, $3.3B at SVB",
+   "url": "Federal Reserve FEDS Notes 17 Dec 2025"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "IS YOUR $1 COIN",
+   "*REALLY SAFE?*",
+   "IT HIT 87 CENTS"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#8E2BFF",
+   "hair": 4
+  },
+  "clerk": {
+   "kind": "suit",
+   "color": "#C2185B",
+   "hair": 2
+  }
+ },
+ "shots": [
+  {
+   "at": "Your money is",
+   "sky": "night",
+   "lines": [
+    "YOUR MONEY IS",
+    "IN A STORM"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "water",
+   "act": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "from": [
+      0,
+      0.45,
+      0.1
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "boat",
+     "at": [
+      0,
+      0.05,
+      0
+     ],
+     "anim": "swing",
+     "size": 1.2,
+     "color": "#FF7A1A"
+    },
+    {
+     "type": "cloud",
+     "at": [
+      -1.3,
+      2.6,
+      -1
+     ],
+     "anim": "shake",
+     "color": "#7f8bc0"
+    },
+    {
+     "type": "cloud",
+     "at": [
+      1.3,
+      2.8,
+      -1
+     ],
+     "anim": "shake",
+     "color": "#7f8bc0"
+    }
+   ],
+   "fx": "lightning"
+  },
+  {
+   "at": "Every coin is",
+   "sky": "red",
+   "lines": [
+    "EVERY COIN",
+    "IS FALLING"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -1.6,
+      0,
+      0.8
+     ],
+     "to": [
+      1.6,
+      0,
+      0.8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      -1.4,
+      0,
+      -0.3
+     ],
+     "anim": "drop",
+     "color": "#FF9F1C",
+     "text": "B"
+    },
+    {
+     "type": "coin",
+     "at": [
+      -0.5,
+      0,
+      -0.6
+     ],
+     "anim": "drop",
+     "color": "#7A4DFF",
+     "text": "E",
+     "delay": 0.2
+    },
+    {
+     "type": "coin",
+     "at": [
+      0.5,
+      0,
+      -0.3
+     ],
+     "anim": "drop",
+     "color": "#FF3D7F",
+     "text": "S",
+     "delay": 0.4
+    },
+    {
+     "type": "coin",
+     "at": [
+      1.4,
+      0,
+      -0.6
+     ],
+     "anim": "drop",
+     "color": "#35B8FF",
+     "text": "X",
+     "delay": 0.6
+    }
+   ],
+   "fx": "rain"
+  },
+  {
+   "at": "One isn't moving",
+   "sky": "teal",
+   "lines": [
+    "ONE ISN'T",
+    "MOVING"
+   ],
+   "accent": "yellow",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -0.65,
+      0,
+      -0.2
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      0.6,
+      0,
+      0.2
+     ],
+     "anim": "pulse",
+     "size": 1.4,
+     "color": "#4CD787",
+     "text": "$1"
+    }
+   ],
+   "fx": "rain"
+  },
+  {
+   "at": "It's called a",
+   "sky": "blue",
+   "lines": [
+    "A STABLECOIN",
+    "1 COIN = $1"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      0,
+      0,
+      -0.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      -1.1,
+      0,
+      0.2
+     ],
+     "anim": "pop",
+     "size": 1.4,
+     "color": "#4CD787",
+     "text": "$1"
+    },
+    {
+     "type": "note",
+     "at": [
+      1.0,
+      0.1,
+      0.2
+     ],
+     "anim": "pop",
+     "size": 1,
+     "delay": 0.4,
+     "text": "$1"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 0,
+    "to": 1,
+    "post": ".00"
+   }
+  },
+  {
+   "at": "So is it",
+   "sky": "orange",
+   "lines": [
+    "SO IS IT",
+    "SAFE?"
+   ],
+   "accent": "white",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "think",
+     "from": [
+      -0.7,
+      0,
+      0.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "safe",
+     "at": [
+      0.85,
+      0,
+      -0.2
+     ],
+     "anim": "drop",
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "at": "In March 2023",
+   "sky": "purple",
+   "lines": [
+    "MARCH 2023",
+    "IT SLIPPED"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "cliff",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -2,
+      0,
+      0.2
+     ],
+     "to": [
+      0.1,
+      0,
+      0.2
+     ],
+     "dur": 1.2
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      0.2,
+      0,
+      0.3
+     ],
+     "anim": "fly",
+     "size": 1.3,
+     "color": "#4CD787",
+     "text": "$1",
+     "to": [
+      1.9,
+      -3,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "at": "to about 87",
+   "sky": "red",
+   "card": {
+    "big": "$0.87",
+    "small": "ONE COIN, ONE WEEKEND",
+    "note": "USDC, 11 March 2023 (Federal Reserve FEDS Notes)"
+   }
+  },
+  {
+   "at": "Here's why. A",
+   "sky": "pink",
+   "lines": [
+    "IT'S A TICKET",
+    "NOT A COAT"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "clerk",
+     "do": "talk",
+     "from": [
+      1.2,
+      0,
+      -0.5
+     ],
+     "face": "left"
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "from": [
+      -1.1,
+      0,
+      0.2
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "paper",
+     "at": [
+      0.05,
+      0.7,
+      0.3
+     ],
+     "anim": "pop",
+     "text": "TICKET",
+     "size": 0.75
+    },
+    {
+     "type": "desk",
+     "at": [
+      1.2,
+      0,
+      0.2
+     ],
+     "anim": "none",
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "at": "The ticket is",
+   "sky": "cyan",
+   "lines": [
+    "ONLY AS GOOD AS",
+    "THE COAT BEHIND"
+   ],
+   "accent": "yellow",
+   "cam": "orbit",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -1,
+      0,
+      0.4
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "scales",
+     "at": [
+      0.55,
+      0,
+      -0.2
+     ],
+     "anim": "none",
+     "size": 1.15,
+     "tilt": 0.8
+    }
+   ]
+  },
+  {
+   "at": "That weekend, part",
+   "sky": "grey",
+   "lines": [
+    "LOCKED INSIDE",
+    "A FAILED BANK"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -1.35,
+      0,
+      0.5
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "building",
+     "at": [
+      0.6,
+      0,
+      -0.8
+     ],
+     "anim": "tip",
+     "n": 5,
+     "color": "#6F7DB8",
+     "text": "BANK",
+     "delay": 1.4
+    },
+    {
+     "type": "lock",
+     "at": [
+      0.1,
+      0,
+      0.5
+     ],
+     "anim": "drop",
+     "size": 1.1
+    }
+   ],
+   "fx": "shake"
+  },
+  {
+   "at": "$3.3 billion. When",
+   "sky": "gold",
+   "lines": [
+    "$3.3 BILLION",
+    "STUCK"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sad",
+     "from": [
+      -1.2,
+      0,
+      0.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "safe",
+     "at": [
+      0.7,
+      0,
+      -0.3
+     ],
+     "anim": "shake",
+     "size": 1.3
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 0,
+    "to": 3.3,
+    "post": " billion"
+   },
+   "src": "Reserves held at Silicon Valley Bank, March 2023"
+  },
+  {
+   "at": "the money came back",
+   "sky": "green",
+   "lines": [
+    "MONEY BACK",
+    "DOLLAR BACK"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      -0.9,
+      0,
+      0.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      0.8,
+      0,
+      0.2
+     ],
+     "anim": "rise",
+     "size": 1.6,
+     "color": "#4CD787",
+     "text": "$1"
+    }
+   ],
+   "fx": "confetti"
+  },
+  {
+   "at": "So before you",
+   "sky": "sunset",
+   "lines": [
+    "BEFORE YOU HOLD",
+    "ASK 3 THINGS"
+   ],
+   "accent": "yellow",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "point",
+     "from": [
+      -0.6,
+      0,
+      0.2
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "at": [
+      1,
+      0,
+      -0.4
+     ],
+     "anim": "drop",
+     "text": "?",
+     "color": "#5B1BD6"
+    }
+   ]
+  },
+  {
+   "at": "What's behind it",
+   "sky": "blue",
+   "lines": [
+    "WHAT'S BEHIND?",
+    "WHO CHECKS IT?"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -1.2,
+      0,
+      0.3
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "magnifier",
+     "at": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "pop",
+     "size": 1.1
+    },
+    {
+     "type": "safe",
+     "at": [
+      1.1,
+      0,
+      -0.4
+     ],
+     "anim": "none",
+     "size": 1
+    }
+   ]
+  },
+  {
+   "at": "Can I swap",
+   "sky": "teal",
+   "lines": [
+    "CAN I SWAP IT",
+    "BACK TODAY?"
+   ],
+   "accent": "yellow",
+   "cam": "follow",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -1.4,
+      0,
+      0.4
+     ],
+     "to": [
+      0.4,
+      0,
+      0.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      -0.4,
+      0,
+      -0.7
+     ],
+     "anim": "spin",
+     "size": 1.1,
+     "color": "#4CD787",
+     "text": "$1"
+    },
+    {
+     "type": "note",
+     "at": [
+      1.6,
+      0.2,
+      -0.4
+     ],
+     "anim": "pulse"
+    }
+   ]
+  }
+ ],
+ "list": {
+  "at": "Save those three",
+  "title": "BEFORE YOU HOLD IT",
+  "items": [
+   "What's behind it?",
+   "Who checks it?",
+   "Can I swap it back today?"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO HOLDS STABLECOINS"
+ ],
+ "question": "Cash or stablecoins: which would you trust in a storm?"
+}

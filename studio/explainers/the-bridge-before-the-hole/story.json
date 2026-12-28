@@ -1,0 +1,596 @@
+{
+ "date": "2027-01-01",
+ "slug": "the-bridge-before-the-hole",
+ "pillar": "DISCIPLINE",
+ "search": "how to keep new year's resolutions",
+ "title": "New Year's Resolutions: The One-Line Plan That Survives",
+ "voice": "If you made a New Year goal, you're running straight at a hole. Everyone starts fast, but then comes one bad day, and down they go. The goal wasn't too big. It had no bridge. Researchers call that bridge an if-then plan, and it's one line: if I get home late, then I'll walk for 10 minutes. When they reviewed 94 studies, plans like that gave goals a medium to large boost. It won't do the walking for you, but on the bad day, you've already decided. So write your line tonight. Save this for your first bad day. Follow me for the next story. And send this to the friend who quit last January.",
+ "caption": "Made a New Year's resolution? The goal isn't the weak part. The missing plan is.\n\nWhy do New Year goals die? Most people plan for good days. The first late night or cold morning has no answer ready.\n\nWhat is an if-then plan? One line you decide early: \"If I get home late, then I'll walk for 10 minutes.\" Psychologists call it an implementation intention.\n\nDoes it work? A 2006 review of 94 studies found a medium-to-large effect on reaching goals.\n\nIt's a nudge, not magic. You still have to do the walk, and results vary from person to person.\n\nBig goal or tiny plan: which do you trust more?\n\nFollow for the next story, and send this to the friend who quit last January.\n\nAI-made animation and voice.\n\n#NewYearsResolutions #NewYear2027 #Discipline #GoalSetting #Habits",
+ "sources": [
+  {
+   "claim": "94 studies, medium-to-large effect on goal attainment (d = .65), Gollwitzer & Sheeran 2006",
+   "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "YOUR GOAL",
+   "*HAS A HOLE*",
+   "IN IT"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#FFD21F",
+   "hair": 0
+  }
+ },
+ "shots": [
+  {
+   "at": "If you made",
+   "sky": "sunset",
+   "lines": [
+    "NEW YEAR GOAL?",
+    "WATCH THE HOLE"
+   ],
+   "accent": "lime",
+   "cam": "wide",
+   "ground": "cliff",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "run",
+     "from": [
+      -4,
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0,
+      0
+     ],
+     "face": "right",
+     "n": 8
+    },
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -3,
+      0,
+      1
+     ],
+     "to": [
+      1.5,
+      0,
+      1
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "hole",
+     "at": [
+      3,
+      0,
+      0
+     ],
+     "size": 2,
+     "anim": "grow"
+    }
+   ],
+   "count": {
+    "pre": "DAY ",
+    "from": 1,
+    "to": 2,
+    "post": ""
+   },
+   "fx": "dust"
+  },
+  {
+   "at": "Everyone starts fast",
+   "sky": "cyan",
+   "lines": [
+    "EVERYONE",
+    "STARTS FAST"
+   ],
+   "accent": "yellow",
+   "cam": "follow",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -3,
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0,
+      0
+     ],
+     "face": "right"
+    },
+    {
+     "who": "crowd",
+     "do": "run",
+     "from": [
+      -4,
+      0,
+      -1.5
+     ],
+     "to": [
+      3,
+      0,
+      -1.5
+     ],
+     "face": "right",
+     "n": 6
+    }
+   ],
+   "props": [
+    {
+     "type": "flag",
+     "at": [
+      3,
+      0,
+      -2
+     ],
+     "size": 1.4,
+     "anim": "swing",
+     "color": "#FF4FA3",
+     "text": "2027"
+    }
+   ],
+   "count": {
+    "pre": "DAY ",
+    "from": 2,
+    "to": 6,
+    "post": ""
+   },
+   "fx": "confetti"
+  },
+  {
+   "at": "but then comes",
+   "sky": "grey",
+   "lines": [
+    "THEN COMES",
+    "ONE BAD DAY"
+   ],
+   "accent": "orange",
+   "cam": "mid",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "stand_tired",
+     "from": [
+      0,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "cloud",
+     "at": [
+      0,
+      2.6,
+      -0.5
+     ],
+     "size": 1.4,
+     "anim": "drop"
+    }
+   ],
+   "count": {
+    "pre": "DAY ",
+    "from": 6,
+    "to": 8,
+    "post": ""
+   },
+   "fx": "rain"
+  },
+  {
+   "at": "and down they",
+   "sky": "red",
+   "lines": [
+    "AND DOWN",
+    "THEY GO"
+   ],
+   "accent": "yellow",
+   "cam": "low",
+   "ground": "cliff",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "fall",
+     "from": [
+      -1.5,
+      2.5,
+      0
+     ],
+     "to": [
+      1,
+      0,
+      0
+     ],
+     "face": "right",
+     "n": 7
+    }
+   ],
+   "props": [
+    {
+     "type": "hole",
+     "at": [
+      1,
+      0,
+      0
+     ],
+     "size": 2,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "shake"
+  },
+  {
+   "at": "The goal wasn't",
+   "sky": "purple",
+   "lines": [
+    "NOT TOO BIG.",
+    "NO BRIDGE."
+   ],
+   "accent": "cyan",
+   "cam": "wide",
+   "ground": "cliff",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -2.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "trophy",
+     "at": [
+      3,
+      0,
+      0
+     ],
+     "size": 1.6,
+     "anim": "spin"
+    },
+    {
+     "type": "hole",
+     "at": [
+      0.3,
+      0,
+      0
+     ],
+     "size": 2,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "at": "Researchers call that",
+   "sky": "teal",
+   "lines": [
+    "THE BRIDGE IS AN",
+    "IF-THEN PLAN"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "carry",
+     "from": [
+      -1.8,
+      0,
+      0.4
+     ],
+     "to": [
+      0.1,
+      0,
+      0.4
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "at": [
+      -1.3,
+      0,
+      -1.2
+     ],
+     "size": 1,
+     "anim": "pop",
+     "color": "#FFD21F",
+     "text": "IF"
+    },
+    {
+     "type": "sign",
+     "at": [
+      1.4,
+      0,
+      -1
+     ],
+     "size": 1,
+     "anim": "pop",
+     "color": "#35E07A",
+     "text": "THEN",
+     "delay": 0.5
+    }
+   ]
+  },
+  {
+   "at": "and it's one",
+   "sky": "blue",
+   "lines": [
+    "IF I GET HOME",
+    "LATE, THEN..."
+   ],
+   "accent": "yellow",
+   "cam": "push",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "from": [
+      -1.8,
+      0,
+      0
+     ],
+     "to": [
+      1.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "clock",
+     "at": [
+      -1.2,
+      1.8,
+      -1
+     ],
+     "size": 0.9,
+     "anim": "spin"
+    },
+    {
+     "type": "bridge",
+     "at": [
+      0.8,
+      0,
+      -1
+     ],
+     "size": 1.2,
+     "anim": "grow"
+    }
+   ]
+  },
+  {
+   "at": "When they reviewed",
+   "sky": "gold",
+   "card": {
+    "big": "94",
+    "small": "STUDIES",
+    "note": "Gollwitzer & Sheeran, 2006"
+   }
+  },
+  {
+   "at": "plans like that",
+   "sky": "green",
+   "lines": [
+    "A REAL BOOST",
+    "FOR YOUR GOALS"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      -1.1,
+      0,
+      0.5
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bars",
+     "at": [
+      0.55,
+      0,
+      -1
+     ],
+     "size": 1.12,
+     "anim": "grow",
+     "values": [
+      2,
+      3,
+      5
+     ],
+     "colors": [
+      "#FF4FA3",
+      "#FFD21F",
+      "#35E07A"
+     ]
+    }
+   ],
+   "src": "94-study review, 2006"
+  },
+  {
+   "at": "It won't do",
+   "sky": "orange",
+   "lines": [
+    "IT WON'T WALK",
+    "FOR YOU"
+   ],
+   "accent": "white",
+   "cam": "close",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "shrug",
+     "from": [
+      0,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "bridge",
+     "at": [
+      0,
+      0,
+      -2
+     ],
+     "size": 1.2,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "at": "but on the",
+   "sky": "night",
+   "lines": [
+    "BAD DAY? YOU'VE",
+    "ALREADY DECIDED"
+   ],
+   "accent": "lime",
+   "cam": "follow",
+   "ground": "cliff",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -3,
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bridge",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "size": 2,
+     "anim": "none"
+    },
+    {
+     "type": "trophy",
+     "at": [
+      4.3,
+      0,
+      0
+     ],
+     "size": 1.3,
+     "anim": "spin"
+    }
+   ],
+   "fx": "rain"
+  },
+  {
+   "at": "So write your",
+   "sky": "pink",
+   "lines": [
+    "NAME YOUR HOLE",
+    "WRITE YOUR LINE"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "paper",
+     "at": [
+      0.8,
+      1,
+      0
+     ],
+     "size": 1.4,
+     "anim": "drop",
+     "text": "IF... THEN"
+    },
+    {
+     "type": "trophy",
+     "at": [
+      1.5,
+      0,
+      -1
+     ],
+     "size": 1,
+     "anim": "pop"
+    }
+   ],
+   "fx": "confetti"
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "YOUR ONE LINE",
+  "items": [
+   "1. Name the likely bad day",
+   "2. IF that happens...",
+   "3. THEN I do this small step",
+   "4. Write it where you see it"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO QUIT LAST JANUARY"
+ ],
+ "question": "Big goal or tiny plan: which do you trust more?"
+}

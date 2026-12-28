@@ -1,0 +1,747 @@
+{
+ "date": "2026-12-29",
+ "slug": "ten-giants-one-building",
+ "pillar": "INVEST",
+ "search": "what is the S&P 500",
+ "title": "What Is the S&P 500 Really? 10 Giants Hold Up the Roof",
+ "voice": "This man owns 500 companies. Now look who's holding up his roof. He bought one fund. The S&P 500. 500 American companies, in one click. He feels safe. You'd think every company holds an equal share. Take a guess. Out of every $100, how much sits on just ten of them? About $38. Here's why. The bigger the company, the bigger the pillar. So ten giants hold more than a third of the roof. Everyone else shares the rest. When a giant stands tall, the whole roof rises. When a giant bends, you feel it. But look at this year. In 2026, the small ones did the lifting. Count every company equally, and it's up about 14%. The normal fund? About 8%. Honest part: nobody knows who carries it next year. So before you say you own everything, ask who's holding up your roof. Follow me for the next story. And send this to one friend who thinks 500 means safe.",
+ "caption": "Own an S&P 500 fund? Ten giants are holding up your roof.\n\nHow? An S&P 500 fund gives more of your money to the bigger companies. Out of every $100, about $38 sits in just ten.\n\nIs that bad? Not always. When the giants rise, so does the fund. When one bends, you feel it.\n\nWhat happened in 2026? The smaller ones did the lifting. Counting every company equally, the return was about 13.6%. The normal fund made about 7.9% (with dividends, to 18 December).\n\nNobody knows who leads next year. Education, not financial advice. AI-made animation and voice.\n\nThe ten giants or the small ones: who do you trust?\n\nFollow for the next story, and send this to one friend who thinks 500 means safe.\n\n#StockMarket #SP500 #Investing #IndexFunds #MoneyLessons",
+ "sources": [
+  {
+   "claim": "top ten 38.1%, equal weight +13.6% vs +7.9% to 18 Dec 2026",
+   "url": "GazeWire 18 Dec 2026"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "YOU OWN 500?",
+   "*10 GIANTS*",
+   "HOLD THE ROOF"
+  ],
+  "shot": 1
+ },
+ "actors": {
+  "hero": {
+   "color": "#35B8FF",
+   "hair": 0
+  },
+  "g0": {
+   "color": "#7A4DFF",
+   "hair": 1,
+   "kind": "person"
+  },
+  "g1": {
+   "color": "#FF3D7F",
+   "hair": 2,
+   "kind": "suit"
+  },
+  "g2": {
+   "color": "#FF7A1A",
+   "hair": 3,
+   "kind": "person"
+  },
+  "g3": {
+   "color": "#8E2BFF",
+   "hair": 4,
+   "kind": "suit"
+  },
+  "g4": {
+   "color": "#12A67A",
+   "hair": 5,
+   "kind": "person"
+  }
+ },
+ "shots": [
+  {
+   "at": "This man owns",
+   "sky": "sunset",
+   "lines": [
+    "HE OWNS",
+    "500 COMPANIES"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "dance",
+     "from": [
+      0,
+      1.6,
+      0
+     ],
+     "size": 0.95
+    }
+   ],
+   "props": [
+    {
+     "type": "building",
+     "at": [
+      -1.35,
+      0,
+      -1
+     ],
+     "anim": "rise",
+     "n": 4,
+     "color": "#FF7A1A"
+    },
+    {
+     "type": "building",
+     "at": [
+      0,
+      0,
+      -0.1
+     ],
+     "anim": "rise",
+     "n": 3,
+     "color": "#7A4DFF",
+     "delay": 0.1
+    },
+    {
+     "type": "building",
+     "at": [
+      1.45,
+      0,
+      -1
+     ],
+     "anim": "rise",
+     "n": 5,
+     "color": "#FF3D7F",
+     "delay": 0.2
+    }
+   ],
+   "fx": "shake"
+  },
+  {
+   "at": "Now look who's",
+   "sky": "red",
+   "lines": [
+    "LOOK WHO HOLDS",
+    "UP HIS ROOF"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "dance",
+     "from": [
+      0,
+      1.75,
+      -0.9
+     ],
+     "size": 0.85
+    },
+    {
+     "who": "g0",
+     "do": "carry",
+     "from": [
+      -1.2,
+      0,
+      -0.9
+     ],
+     "size": 0.85
+    },
+    {
+     "who": "g1",
+     "do": "carry",
+     "from": [
+      0,
+      0,
+      -0.9
+     ],
+     "size": 0.85
+    },
+    {
+     "who": "g2",
+     "do": "carry",
+     "from": [
+      1.2,
+      0,
+      -0.9
+     ],
+     "size": 0.85
+    }
+   ],
+   "props": [
+    {
+     "type": "bridge",
+     "at": [
+      0,
+      1.68,
+      -0.9
+     ],
+     "anim": "shake",
+     "size": 0.85,
+     "color": "#FFD21F"
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "at": "He bought one",
+   "sky": "blue",
+   "lines": [
+    "ONE FUND",
+    "THE S&P 500"
+   ],
+   "accent": "yellow",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      -0.7,
+      0,
+      0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": [
+      0.9,
+      0,
+      0
+     ],
+     "anim": "drop",
+     "size": 1.2,
+     "text": "BUY"
+    }
+   ],
+   "fx": "money"
+  },
+  {
+   "at": "500 American companies",
+   "sky": "purple",
+   "lines": [
+    "500 COMPANIES",
+    "IN ONE CLICK"
+   ],
+   "accent": "cyan",
+   "cam": "orbit",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      0,
+      0,
+      0.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "building",
+     "at": [
+      -1.9,
+      0,
+      -1.5
+     ],
+     "anim": "rise",
+     "n": 5,
+     "color": "#35B8FF"
+    },
+    {
+     "type": "building",
+     "at": [
+      -0.65,
+      0,
+      -2
+     ],
+     "anim": "rise",
+     "n": 7,
+     "color": "#FF7A1A",
+     "delay": 0.15
+    },
+    {
+     "type": "building",
+     "at": [
+      0.75,
+      0,
+      -1.9
+     ],
+     "anim": "rise",
+     "n": 6,
+     "color": "#3BD16F",
+     "delay": 0.3
+    },
+    {
+     "type": "building",
+     "at": [
+      2,
+      0,
+      -1.5
+     ],
+     "anim": "rise",
+     "n": 4,
+     "color": "#FF3D7F",
+     "delay": 0.45
+    }
+   ],
+   "count": {
+    "from": 1,
+    "to": 500
+   }
+  },
+  {
+   "at": "You'd think every",
+   "sky": "teal",
+   "lines": [
+    "AN EQUAL SHARE",
+    "FOR EACH?"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "think",
+     "from": [
+      -1.2,
+      0,
+      0.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "bars",
+     "at": [
+      0.65,
+      0,
+      -0.4
+     ],
+     "anim": "none",
+     "values": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "at": "Take a guess",
+   "sky": "orange",
+   "lines": [
+    "OUT OF $100",
+    "HOW MUCH ON 10?"
+   ],
+   "accent": "white",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "shrug",
+     "from": [
+      -0.75,
+      0,
+      0.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "coinstack",
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "anim": "grow",
+     "n": 16
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 0,
+    "to": 100
+   }
+  },
+  {
+   "at": "About $38",
+   "sky": "night",
+   "card": {
+    "big": "$38",
+    "small": "OUT OF EVERY $100",
+    "note": "Top ten companies: 38.1% (GazeWire, 18 Dec 2026)"
+   }
+  },
+  {
+   "at": "Here's why. The",
+   "sky": "pink",
+   "lines": [
+    "BIGGER COMPANY",
+    "BIGGER PILLAR"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -1.35,
+      0,
+      0.5
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "tower",
+     "at": [
+      -0.3,
+      0,
+      -0.4
+     ],
+     "anim": "grow",
+     "n": 2,
+     "size": 0.8
+    },
+    {
+     "type": "tower",
+     "at": [
+      1.05,
+      0,
+      -0.6
+     ],
+     "anim": "grow",
+     "n": 5,
+     "size": 1.05,
+     "delay": 0.3
+    }
+   ]
+  },
+  {
+   "at": "So ten giants",
+   "sky": "gold",
+   "lines": [
+    "10 GIANTS HOLD",
+    "OVER A THIRD"
+   ],
+   "accent": "white",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "carry",
+     "from": [
+      0,
+      0,
+      -0.6
+     ],
+     "n": 10,
+     "size": 1.3
+    },
+    {
+     "who": "hero",
+     "do": "wave",
+     "from": [
+      0,
+      2.95,
+      -1.1
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "bridge",
+     "at": [
+      0,
+      2.85,
+      -1.1
+     ],
+     "anim": "shake",
+     "size": 1.15,
+     "color": "#FF3D7F"
+    }
+   ],
+   "src": "GazeWire, 18 December 2026"
+  },
+  {
+   "at": "Everyone else shares",
+   "sky": "cyan",
+   "lines": [
+    "490 OTHERS",
+    "SHARE THE REST"
+   ],
+   "accent": "yellow",
+   "cam": "top",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "run",
+     "from": [
+      -1.5,
+      0,
+      1
+     ],
+     "to": [
+      1.5,
+      0,
+      1
+     ],
+     "n": 10,
+     "size": 0.8
+    }
+   ],
+   "props": [],
+   "count": {
+    "from": 10,
+    "to": 490
+   }
+  },
+  {
+   "at": "When a giant",
+   "sky": "green",
+   "lines": [
+    "GIANT STANDS",
+    "ROOF RISES"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "g0",
+     "do": "carry",
+     "from": [
+      0,
+      0,
+      -0.3
+     ],
+     "size": 0.95
+    },
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      0,
+      1.95,
+      -0.3
+     ],
+     "size": 0.8
+    }
+   ],
+   "props": [
+    {
+     "type": "bridge",
+     "at": [
+      0,
+      1.88,
+      -0.3
+     ],
+     "anim": "rise",
+     "size": 0.8,
+     "color": "#FFD21F"
+    }
+   ],
+   "fx": "confetti"
+  },
+  {
+   "at": "When a giant bends",
+   "sky": "grey",
+   "lines": [
+    "GIANT BENDS",
+    "YOU FEEL IT"
+   ],
+   "accent": "pink",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "g0",
+     "do": "stand_tired",
+     "from": [
+      -1.1,
+      0,
+      -0.2
+     ],
+     "size": 1.3
+    },
+    {
+     "who": "hero",
+     "do": "fall",
+     "from": [
+      0.6,
+      3.2,
+      0.3
+     ],
+     "to": [
+      1.1,
+      0,
+      0.3
+     ],
+     "dur": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "bridge",
+     "at": [
+      0.2,
+      1.7,
+      -0.6
+     ],
+     "anim": "tip",
+     "size": 0.75,
+     "color": "#FFD21F"
+    }
+   ],
+   "fx": "shake"
+  },
+  {
+   "at": "But look at",
+   "sky": "orange",
+   "lines": [
+    "BUT IN 2026",
+    "THE SMALL LIFTED"
+   ],
+   "accent": "white",
+   "cam": "follow",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -1.5,
+      0,
+      0.6
+     ],
+     "to": [
+      1.6,
+      0,
+      0.6
+     ]
+    },
+    {
+     "who": "crowd",
+     "do": "carry",
+     "from": [
+      -1.2,
+      0,
+      -0.9
+     ],
+     "to": [
+      1.2,
+      0,
+      -0.9
+     ],
+     "n": 5,
+     "size": 0.7
+    }
+   ],
+   "props": [],
+   "fx": "dust"
+  },
+  {
+   "at": "Count every company",
+   "sky": "blue",
+   "lines": [
+    "COUNTED EQUALLY",
+    "UP ABOUT 14%"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      -1.3,
+      0,
+      0.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "bars",
+     "at": [
+      0.6,
+      0,
+      -0.4
+     ],
+     "anim": "none",
+     "values": [
+      14,
+      8
+     ],
+     "colors": [
+      "#8BE234",
+      "#FF7A1A"
+     ],
+     "size": 0.95
+    }
+   ],
+   "src": "+13.6% vs +7.9% with dividends, to 18 Dec 2026 (GazeWire)"
+  },
+  {
+   "at": "Honest part",
+   "sky": "purple",
+   "lines": [
+    "NEXT YEAR?",
+    "NOBODY KNOWS"
+   ],
+   "accent": "yellow",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "shrug",
+     "from": [
+      -0.6,
+      0,
+      0.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "dice",
+     "at": [
+      0.8,
+      0,
+      0.2
+     ],
+     "anim": "spin",
+     "size": 1.1
+    }
+   ]
+  }
+ ],
+ "list": {
+  "at": "So before you",
+  "title": "CHECK YOUR ROOF",
+  "items": [
+   "Who are the top ten?",
+   "How much do they hold?",
+   "Could you sit through a drop?"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO THINKS 500 MEANS SAFE"
+ ],
+ "question": "Ten giants or the small ones: who do you trust?"
+}

@@ -1,6 +1,8 @@
-status: ON HOLD, waiting for Roland's approval. Do not post.
+status: scheduled 2026-12-30 17:00 Lagos (Roland's standing approval, 27 Dec 2026)
 
-You asked him a question today. He smiled, and he may have made it all up.
+Can You Trust ChatGPT? He Smiled and Made It Up
+
+Do you trust ChatGPT at work? He smiles, and he may have made it all up.
 
 Has that happened? Yes. In 2023, two New York lawyers used six court cases that ChatGPT had invented. They and their firm were fined $5,000.
 
@@ -14,8 +16,9 @@ AI: helpful friend or confident liar?
 
 Follow for the next story, and send this to one person who believes everything AI says.
 
-AI-made visuals and voice.
+AI-made animation and voice.
 
 #AI #ChatGPT #AITips #TechExplained #WorkSmarter
 
-Sources: Mata v. Avianca, US District Court (SDNY), 22 June 2023; Reuters, Bloomberg Law.
+Sources:
+- Mata v. Avianca, $5,000, six cases: SDNY 22 June 2023

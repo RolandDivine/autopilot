@@ -1,6 +1,8 @@
-status: ON HOLD, waiting for Roland's approval. Do not post.
+status: scheduled 2026-12-31 17:00 Lagos (Roland's standing approval, 27 Dec 2026)
 
-Every coin is falling. One isn't moving. Is it safe?
+Are Stablecoins Safe? The Weekend $1 Became 87 Cents
+
+Hold stablecoins like USDC or USDT? Every coin is falling and yours isn't moving. Is it safe?
 
 What is it? A stablecoin. One coin should always be worth one dollar.
 
@@ -14,8 +16,9 @@ Cash or stablecoins: which would you trust in a storm?
 
 Follow for the next story, and send this to one friend who holds stablecoins.
 
-AI-made visuals and voice.
+AI-made animation and voice.
 
 #Stablecoins #Crypto #USDC #MoneyLessons #Investing
 
-Sources: Federal Reserve FEDS Notes, 17 Dec 2025; Decrypt; TechCrunch.
+Sources:
+- USDC 87 cents, $3.3B at SVB: Federal Reserve FEDS Notes 17 Dec 2025

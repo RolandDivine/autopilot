@@ -1,0 +1,551 @@
+{
+ "date": "2027-01-06",
+ "slug": "the-coin-on-the-scales",
+ "pillar": "CRYPTO",
+ "search": "can bitcoin go to zero",
+ "title": "Can Bitcoin Go to Zero? The Honest Case For and Against",
+ "voice": "If you own Bitcoin, picture it dropping toward zero. Could it really land there? Let's put it on trial. The case for zero is that it pays you nothing, so it's only worth what the next buyer will pay, and bad code or a quantum computer could break it. But here's the case against. For zero, every last buyer has to leave, and in late December it was still worth about $1 trillion, with funds holding about 6%. So zero looks unlikely, but it isn't impossible. If it happened, would you be okay? Save this for the next argument. Follow me for the next story. And send this to the friend who's too sure either way.",
+ "caption": "Own Bitcoin, or argue about it? Here's the hardest question, told straight.\n\nCan Bitcoin go to zero? In theory, yes. It pays no income, so its price rests on what the next buyer will pay. A serious code flaw or a future quantum computer could break that trust.\n\nWhat's the case against? Zero means every buyer leaves. On 27 December 2026 it was still valued at about $989 billion, and in June exchange-traded funds held roughly 6% of all coins.\n\nSo what do I do with that? Ask one thing: if it went to $0, could you still pay your bills? If not, the amount is the problem.\n\nNobody can put an exact chance on this. Big value today is not a floor. Education, not financial advice.\n\nBitcoin at zero one day: possible or impossible?\n\nFollow for the next story, and send this to the friend who's too sure either way.\n\nAI-made animation and voice.\n\n#Bitcoin #CanBitcoinGoToZero #Crypto #BitcoinDebate #Investing",
+ "sources": [
+  {
+   "claim": "Market cap $1.24tn as of 9 June 2026; ETFs hold roughly 6%; arguments for (developer error, quantum, better alternative) and against zero",
+   "url": "https://www.nasdaq.com/articles/bitcoin-going-0-heres-honest-answer"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "BITCOIN",
+   "*TO ZERO?*",
+   "BOTH SIDES"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#35E07A",
+   "hair": 5
+  },
+  "boss": {
+   "kind": "suit",
+   "color": "#2A2F5A",
+   "hair": 2
+  }
+ },
+ "shots": [
+  {
+   "at": "If you own",
+   "sky": "night",
+   "lines": [
+    "OWN BITCOIN?",
+    "CAN IT HIT ZERO?"
+   ],
+   "accent": "yellow",
+   "cam": "wide",
+   "ground": "none",
+   "act": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "from": [
+      -2.2,
+      0,
+      0.5
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      0.8,
+      6.5,
+      0
+     ],
+     "size": 2.4,
+     "anim": "drop",
+     "color": "#FF9F1C",
+     "text": "B"
+    },
+    {
+     "type": "hole",
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "size": 2.2,
+     "anim": "pulse"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 100,
+    "to": 0,
+    "post": ""
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "Could it really",
+   "sky": "cyan",
+   "lines": [
+    "FREEZE IT",
+    "COULD IT LAND?"
+   ],
+   "accent": "white",
+   "cam": "close",
+   "ground": "none",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -0.6,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      0.6,
+      1.9,
+      0
+     ],
+     "size": 1.3,
+     "anim": "pulse",
+     "color": "#FF9F1C",
+     "text": "B"
+    }
+   ]
+  },
+  {
+   "at": "Let's put it",
+   "sky": "purple",
+   "lines": [
+    "PUT IT",
+    "ON TRIAL"
+   ],
+   "accent": "yellow",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "walk",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "scales",
+     "at": [
+      0.6,
+      0,
+      -0.5
+     ],
+     "size": 1.6,
+     "anim": "swing",
+     "tilt": 0
+    }
+   ]
+  },
+  {
+   "at": "The case for",
+   "sky": "red",
+   "lines": [
+    "CASE FOR ZERO",
+    "IT PAYS NOTHING"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "point",
+     "from": [
+      -1.2,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "scales",
+     "at": [
+      0.7,
+      0,
+      -0.4
+     ],
+     "size": 1.5,
+     "anim": "tip",
+     "tilt": -0.5
+    },
+    {
+     "type": "bucket",
+     "at": [
+      -0.2,
+      0,
+      0.6
+     ],
+     "size": 0.7,
+     "anim": "tip"
+    }
+   ]
+  },
+  {
+   "at": "so it's only",
+   "sky": "grey",
+   "lines": [
+    "ONLY WHAT THE",
+    "NEXT BUYER PAYS"
+   ],
+   "accent": "orange",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "carry",
+     "from": [
+      -1.6,
+      0,
+      0
+     ],
+     "to": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "right"
+    },
+    {
+     "who": "crowd",
+     "do": "walk",
+     "from": [
+      1,
+      0,
+      -0.5
+     ],
+     "to": [
+      3.5,
+      0,
+      -0.5
+     ],
+     "face": "away",
+     "n": 5
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      -0.4,
+      2,
+      0
+     ],
+     "size": 0.9,
+     "anim": "pulse",
+     "color": "#FF9F1C",
+     "text": "B"
+    }
+   ]
+  },
+  {
+   "at": "and bad code",
+   "sky": "teal",
+   "lines": [
+    "A CODE FLAW OR",
+    "QUANTUM COMPUTER"
+   ],
+   "accent": "pink",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "talk",
+     "from": [
+      -1.1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "lock",
+     "at": [
+      0.6,
+      1.2,
+      0
+     ],
+     "size": 1.6,
+     "anim": "break"
+    }
+   ],
+   "fx": "sparks"
+  },
+  {
+   "at": "But here's the",
+   "sky": "orange",
+   "lines": [
+    "NOW THE CASE",
+    "AGAINST ZERO"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "walk",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "to": [
+      1.2,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "scales",
+     "at": [
+      0,
+      0,
+      -0.8
+     ],
+     "size": 1.5,
+     "anim": "tip",
+     "tilt": 0.5
+    }
+   ]
+  },
+  {
+   "at": "For zero, every",
+   "sky": "blue",
+   "lines": [
+    "EVERY BUYER",
+    "HAS TO LEAVE"
+   ],
+   "accent": "white",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "run",
+     "from": [
+      -3.5,
+      0,
+      0
+     ],
+     "to": [
+      3.5,
+      0,
+      0
+     ],
+     "face": "right",
+     "n": 12
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      0,
+      2.2,
+      -1
+     ],
+     "size": 1.8,
+     "anim": "spin",
+     "color": "#FF9F1C",
+     "text": "B"
+    }
+   ]
+  },
+  {
+   "at": "and in late December",
+   "sky": "gold",
+   "card": {
+    "big": "$1 TRILLION",
+    "small": "TOTAL VALUE, LATE DEC 2026",
+    "note": "$989 billion, CoinGecko, 27 Dec 2026"
+   }
+  },
+  {
+   "at": "with funds holding",
+   "sky": "green",
+   "lines": [
+    "FUNDS HELD",
+    "ABOUT 6%"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "boss",
+     "do": "push",
+     "from": [
+      -1.6,
+      0,
+      0
+     ],
+     "to": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "safe",
+     "at": [
+      0.9,
+      0,
+      -0.2
+     ],
+     "size": 1.4,
+     "anim": "pulse"
+    },
+    {
+     "type": "coin",
+     "at": [
+      0.3,
+      0.5,
+      0.4
+     ],
+     "size": 0.7,
+     "anim": "slide",
+     "color": "#FF9F1C",
+     "text": "B",
+     "to": [
+      0.9,
+      0.5,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "at": "So zero looks",
+   "sky": "pink",
+   "lines": [
+    "UNLIKELY.",
+    "NOT IMPOSSIBLE."
+   ],
+   "accent": "lime",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "shrug",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "scales",
+     "at": [
+      0.9,
+      0,
+      -0.8
+     ],
+     "size": 1,
+     "anim": "swing",
+     "tilt": 0.2
+    }
+   ]
+  },
+  {
+   "at": "If it happened",
+   "sky": "sunset",
+   "lines": [
+    "IF IT DID, WOULD",
+    "YOU BE OKAY?"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "think",
+     "from": [
+      -0.7,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "umbrella",
+     "at": [
+      0.8,
+      1,
+      0
+     ],
+     "size": 1.4,
+     "anim": "pop"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 100,
+    "to": 0,
+    "post": ""
+   },
+   "fx": "rain"
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "CAN BITCOIN HIT ZERO?",
+  "items": [
+   "For: pays no income",
+   "For: code or quantum break",
+   "Against: $1T, big holders",
+   "You: survive $0, or cut size"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO IS TOO SURE EITHER WAY"
+ ],
+ "question": "Bitcoin at zero one day: possible or impossible?"
+}

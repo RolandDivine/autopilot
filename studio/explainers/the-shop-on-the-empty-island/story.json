@@ -1,0 +1,609 @@
+{
+ "date": "2027-01-04",
+ "slug": "the-shop-on-the-empty-island",
+ "pillar": "BUSINESS",
+ "search": "why do startups fail",
+ "title": "Why Startups Fail: The App Nobody Asked For",
+ "voice": "If you're building an app, your shop may have just landed on an empty island. It took 9 months to build, and it's beautiful, but on opening day, nobody comes. So he adds a feature, and then 10 more, and still nobody comes. What did he forget? He never took the boat to ask. When 431 startups shut down, 43% had built something too few people wanted, and most had also run out of money. So row over and ask 5 people when it last hurt. Listen first, then build. Save this before you write more code. Follow me for the next story. And send this to the friend with a secret app idea.",
+ "caption": "Building an app right now? Talk to 5 people before you add another feature.\n\nWhy do startups fail? CB Insights studied 431 venture-backed companies that shut down since 2023. 43% had poor product-market fit, meaning too few people wanted it enough.\n\nIsn't money the real reason? 70% ran out of capital. Companies could list more than one reason, so the two overlap.\n\nWhat should I ask users? Not \"would you use this?\" Ask when the problem last hurt, what they did, and what it cost them.\n\n5 chats won't prove a market. They can show you a wrong turn while it's still cheap. Education, not financial advice.\n\nBuild first or ask first: which are you?\n\nFollow for the next story, and send this to the friend with a secret app idea.\n\nAI-made animation and voice.\n\n#Startups #StartupTips #Founders #ProductMarketFit #Entrepreneur",
+ "sources": [
+  {
+   "claim": "431 venture-backed startups closed since 2023: 43% poor product-market fit, 70% lack of capital (multiple reasons allowed)",
+   "url": "https://www.bloomberglinea.com/economia/de-justo-a-frubana-las-9-razones-por-las-que-mas-colapsan-las-startups-segun-cb-insights/"
+  },
+  {
+   "claim": "CB Insights startup failure research",
+   "url": "https://cbinsights.com/research/startup-failure-reasons-top"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "THE APP",
+   "*NOBODY*",
+   "ASKED FOR"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#35E07A",
+   "hair": 2
+  }
+ },
+ "shots": [
+  {
+   "at": "If you're building",
+   "sky": "cyan",
+   "lines": [
+    "BUILDING AN APP?",
+    "WRONG ISLAND"
+   ],
+   "accent": "yellow",
+   "cam": "wide",
+   "ground": "water",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      2.4,
+      0.5,
+      0.5
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "island",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "size": 2.4,
+     "anim": "none"
+    },
+    {
+     "type": "shop",
+     "at": [
+      0,
+      3.5,
+      0
+     ],
+     "size": 1.4,
+     "anim": "drop",
+     "color": "#FF4FA3",
+     "text": "MY APP"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 0,
+    "to": 0,
+    "post": " CUSTOMERS"
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "It took 9",
+   "sky": "gold",
+   "lines": [
+    "9 MONTHS",
+    "TO BUILD"
+   ],
+   "accent": "white",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      -1.2,
+      0,
+      0.4
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "shop",
+     "at": [
+      0.6,
+      0,
+      -0.6
+     ],
+     "size": 1.4,
+     "anim": "pulse",
+     "color": "#FF4FA3",
+     "text": "MY APP"
+    }
+   ],
+   "fx": "confetti"
+  },
+  {
+   "at": "but on opening",
+   "sky": "grey",
+   "lines": [
+    "OPENING DAY",
+    "NOBODY"
+   ],
+   "accent": "orange",
+   "cam": "pull",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "wave",
+     "from": [
+      0,
+      0,
+      0.5
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "shop",
+     "at": [
+      0,
+      0,
+      -1
+     ],
+     "size": 1.5,
+     "anim": "none",
+     "color": "#FF4FA3",
+     "text": "OPEN"
+    },
+    {
+     "type": "tree",
+     "at": [
+      1.7,
+      0,
+      -1
+     ],
+     "size": 1,
+     "anim": "swing"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 0,
+    "to": 0,
+    "post": " CUSTOMERS"
+   }
+  },
+  {
+   "at": "So he adds",
+   "sky": "purple",
+   "lines": [
+    "SO HE ADDS",
+    "10 MORE FEATURES"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "carry",
+     "from": [
+      -1.8,
+      0,
+      0
+     ],
+     "to": [
+      0,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "at": [
+      1.3,
+      0,
+      -0.3
+     ],
+     "size": 0.8,
+     "anim": "drop",
+     "color": "#35B8FF",
+     "text": "NEW"
+    },
+    {
+     "type": "box",
+     "at": [
+      1.3,
+      0.8,
+      -0.3
+     ],
+     "size": 0.8,
+     "anim": "drop",
+     "color": "#35E07A",
+     "text": "NEW",
+     "delay": 0.3
+    },
+    {
+     "type": "box",
+     "at": [
+      1.3,
+      1.6,
+      -0.3
+     ],
+     "size": 0.8,
+     "anim": "drop",
+     "color": "#FFD21F",
+     "text": "NEW",
+     "delay": 0.6
+    }
+   ]
+  },
+  {
+   "at": "and still nobody",
+   "sky": "night",
+   "lines": [
+    "STILL",
+    "NOBODY"
+   ],
+   "accent": "pink",
+   "cam": "mid",
+   "ground": "water",
+   "act": [
+    {
+     "who": "hero",
+     "do": "fall",
+     "from": [
+      -1,
+      1,
+      0.6
+     ],
+     "to": [
+      -0.9,
+      0,
+      0.6
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "shop",
+     "at": [
+      1,
+      0,
+      -0.6
+     ],
+     "size": 1.2,
+     "anim": "shake",
+     "color": "#FF4FA3",
+     "text": "OPEN"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 0,
+    "to": 0,
+    "post": " CUSTOMERS"
+   },
+   "fx": "rain"
+  },
+  {
+   "at": "What did he",
+   "sky": "teal",
+   "lines": [
+    "WHAT DID",
+    "HE FORGET?"
+   ],
+   "accent": "lime",
+   "cam": "follow",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -1.5,
+      0,
+      0
+     ],
+     "to": [
+      1.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bulb",
+     "at": [
+      2,
+      2,
+      0
+     ],
+     "size": 0.8,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "at": "He never took",
+   "sky": "blue",
+   "lines": [
+    "HE NEVER TOOK",
+    "THE BOAT TO ASK"
+   ],
+   "accent": "yellow",
+   "cam": "wide",
+   "ground": "water",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "wave",
+     "from": [
+      2.8,
+      0,
+      -0.5
+     ],
+     "to": [
+      4,
+      0,
+      -0.5
+     ],
+     "face": "left",
+     "n": 6
+    }
+   ],
+   "props": [
+    {
+     "type": "boat",
+     "at": [
+      -2.5,
+      0,
+      0
+     ],
+     "size": 1.5,
+     "anim": "swing"
+    },
+    {
+     "type": "island",
+     "at": [
+      3.2,
+      0,
+      -0.5
+     ],
+     "size": 1.6,
+     "anim": "none"
+    }
+   ]
+  },
+  {
+   "at": "When 431 startups",
+   "sky": "red",
+   "lines": [
+    "431 STARTUPS",
+    "SHUT DOWN"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "fall",
+     "from": [
+      -1.65,
+      2,
+      0
+     ],
+     "to": [
+      1.65,
+      0,
+      0
+     ],
+     "face": "camera",
+     "n": 6
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "at": [
+      0.0,
+      0,
+      0
+     ],
+     "size": 0.75,
+     "anim": "break",
+     "color": "#2A2F5A",
+     "text": "CLOSED"
+    }
+   ],
+   "fx": "dust",
+   "src": "CB Insights"
+  },
+  {
+   "at": "43% had built",
+   "sky": "orange",
+   "card": {
+    "big": "43%",
+    "small": "POOR MARKET FIT",
+    "note": "CB Insights, closures since 2023"
+   }
+  },
+  {
+   "at": "and most had",
+   "sky": "pink",
+   "lines": [
+    "MOST ALSO RAN",
+    "OUT OF MONEY"
+   ],
+   "accent": "white",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "shrug",
+     "from": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "coinstack",
+     "at": [
+      0.7,
+      0,
+      0.2
+     ],
+     "size": 1,
+     "anim": "shrink",
+     "n": 7
+    }
+   ]
+  },
+  {
+   "at": "So row over",
+   "sky": "green",
+   "lines": [
+    "ROW FIRST",
+    "ASK 5 PEOPLE"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "water",
+   "act": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "from": [
+      -0.77,
+      0,
+      0
+     ],
+     "face": "right"
+    },
+    {
+     "who": "crowd",
+     "do": "talk",
+     "from": [
+      0.55,
+      0,
+      -0.3
+     ],
+     "to": [
+      1.65,
+      0,
+      -0.3
+     ],
+     "face": "left",
+     "n": 5
+    }
+   ],
+   "props": [
+    {
+     "type": "boat",
+     "at": [
+      -0.88,
+      0,
+      0
+     ],
+     "size": 1.12,
+     "anim": "slide",
+     "to": [
+      -0.36,
+      0,
+      0
+     ]
+    }
+   ],
+   "count": {
+    "pre": "ASKED: ",
+    "from": 0,
+    "to": 5,
+    "post": ""
+   }
+  },
+  {
+   "at": "Listen first, then",
+   "sky": "sunset",
+   "lines": [
+    "DON'T PITCH.",
+    "LISTEN. BUILD."
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      -1,
+      0,
+      0.3
+     ],
+     "face": "camera"
+    },
+    {
+     "who": "crowd",
+     "do": "run",
+     "from": [
+      3,
+      0,
+      0
+     ],
+     "to": [
+      0.8,
+      0,
+      0
+     ],
+     "face": "left",
+     "n": 6
+    }
+   ],
+   "props": [
+    {
+     "type": "shop",
+     "at": [
+      0.4,
+      0,
+      -1.4
+     ],
+     "size": 1.3,
+     "anim": "grow",
+     "color": "#35E07A",
+     "text": "THEIR APP"
+    }
+   ],
+   "fx": "confetti"
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "ASK 5 PEOPLE THIS",
+  "items": [
+   "When did this last hurt?",
+   "What did you do about it?",
+   "What did that cost you?",
+   "Who else has this problem?"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO HAS A SECRET APP IDEA"
+ ],
+ "question": "Build first or ask first: which are you?"
+}

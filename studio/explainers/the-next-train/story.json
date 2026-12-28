@@ -1,0 +1,543 @@
+{
+ "date": "2027-01-08",
+ "slug": "the-next-train",
+ "pillar": "DISCIPLINE",
+ "search": "quitter's day",
+ "title": "Quitter's Day: Missed Your Goal? Do This in 10 Minutes",
+ "voice": "If you've already missed a day, your train is leaving without you, and now it's gone. Today is Quitter's Day, when a lot of people walk away from their goals, because they think one missed train ends the trip. But look at the board. When researchers in London followed people building new habits, it took 66 days on average, and missing 1 day barely mattered. So don't miss the next one. Run for it. Set a timer for 10 minutes and do the smallest version, like 1 page, and you're back on board. Save this for the next day you slip. Follow me for the next story. And send this to someone about to quit.",
+ "caption": "Already missed a day of your New Year goal? You have 10 minutes to fix it.\n\nWhat is Quitter's Day? The nickname for the second Friday of January, 8 January this year, when many resolutions fade. Newer Strava data points to the second Tuesday, 12 January.\n\nDoes one missed day ruin a habit? In a UCL study, new habits took 66 days on average, and missing a single day made little difference.\n\nWhat do I do right now? Set a timer for 10 minutes. Do the smallest version: 1 page, 1 push-up, 1 message. Then choose tomorrow's time.\n\n66 days is an average from a small study. Some habits take far longer, so don't use it as a deadline.\n\nMissed a day: restart now or wait for Monday?\n\nFollow for the next story, and send this to someone about to quit.\n\nAI-made animation and voice.\n\n#QuittersDay #NewYearsResolutions #Habits #Discipline #Motivation",
+ "sources": [
+  {
+   "claim": "Quitter's Day listed as 8 January 2027 (second Friday)",
+   "url": "https://nationaltoday.com/quitters-day/"
+  },
+  {
+   "claim": "Strava data points to second Tuesday, 12 January 2027",
+   "url": "https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/"
+  },
+  {
+   "claim": "UCL: 66 days on average; missing a single day didn't significantly set back the habit",
+   "url": "https://scienceblog.com/missing-a-single-day-didnt-significantly-set-back-the-forming-of-a-new-habit-in-a-ucl-study-which-found-new-daily-habits-took-an-average-of-66-days-to-become-automatic/"
+  },
+  {
+   "claim": "UCL news on the same study",
+   "url": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "MISSED A DAY?",
+   "*10 MINUTES*",
+   "TO FIX IT"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#9B5CFF",
+   "hair": 1
+  }
+ },
+ "shots": [
+  {
+   "at": "If you've already",
+   "sky": "orange",
+   "lines": [
+    "MISSED A DAY?",
+    "RUN!"
+   ],
+   "accent": "yellow",
+   "cam": "wide",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -4,
+      0,
+      0.8
+     ],
+     "to": [
+      1,
+      0,
+      0.8
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "train",
+     "at": [
+      0,
+      0,
+      -0.6
+     ],
+     "size": 2,
+     "anim": "slide",
+     "color": "#FF4FA3",
+     "to": [
+      6,
+      0,
+      -0.6
+     ]
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 10,
+    "to": 9,
+    "post": " MIN LEFT"
+   },
+   "fx": "dust"
+  },
+  {
+   "at": "and now it's",
+   "sky": "grey",
+   "lines": [
+    "GONE.",
+    "NOW WHAT?"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "fall",
+     "from": [
+      -0.8,
+      0.6,
+      0.4
+     ],
+     "to": [
+      0,
+      0,
+      0.4
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "cloud",
+     "at": [
+      0,
+      2.6,
+      -1
+     ],
+     "size": 1.2,
+     "anim": "drop"
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "at": "Today is Quitter's",
+   "sky": "purple",
+   "lines": [
+    "TODAY IS",
+    "QUITTER'S DAY"
+   ],
+   "accent": "pink",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "calendar",
+     "at": [
+      0.7,
+      1.2,
+      0
+     ],
+     "size": 1.2,
+     "anim": "drop",
+     "text": "JAN 8"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 9,
+    "to": 8,
+    "post": " MIN LEFT"
+   }
+  },
+  {
+   "at": "when a lot",
+   "sky": "red",
+   "lines": [
+    "LOTS OF PEOPLE",
+    "GIVE UP NOW"
+   ],
+   "accent": "white",
+   "cam": "wide",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "walk",
+     "from": [
+      3.5,
+      0,
+      0
+     ],
+     "to": [
+      -3.5,
+      0,
+      0
+     ],
+     "face": "left",
+     "n": 10
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "at": [
+      2.8,
+      0,
+      -1
+     ],
+     "size": 1.3,
+     "anim": "swing",
+     "color": "#FF4040",
+     "text": "EXIT"
+    }
+   ]
+  },
+  {
+   "at": "because they think",
+   "sky": "night",
+   "lines": [
+    "ONE MISSED TRAIN",
+    "ENDS THE TRIP?"
+   ],
+   "accent": "cyan",
+   "cam": "mid",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sad",
+     "from": [
+      0,
+      0,
+      0.3
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "clock",
+     "at": [
+      1.2,
+      2.2,
+      -0.8
+     ],
+     "size": 0.9,
+     "anim": "spin"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 8,
+    "to": 7,
+    "post": " MIN LEFT"
+   },
+   "fx": "rain"
+  },
+  {
+   "at": "But look at",
+   "sky": "teal",
+   "lines": [
+    "LOOK AT",
+    "THE BOARD"
+   ],
+   "accent": "lime",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "point",
+     "from": [
+      -0.8,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "at": [
+      0.7,
+      0,
+      -0.5
+     ],
+     "size": 1.5,
+     "anim": "pop",
+     "color": "#35E07A",
+     "text": "NEXT: 10 MIN"
+    }
+   ]
+  },
+  {
+   "at": "When researchers in",
+   "sky": "blue",
+   "lines": [
+    "UCL FOLLOWED",
+    "REAL HABITS"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "crowd",
+     "do": "walk",
+     "from": [
+      -1.8,
+      0,
+      0
+     ],
+     "to": [
+      1.8,
+      0,
+      0
+     ],
+     "face": "right",
+     "n": 6
+    }
+   ],
+   "props": [
+    {
+     "type": "magnifier",
+     "at": [
+      0,
+      2.2,
+      0.3
+     ],
+     "size": 1.2,
+     "anim": "swing"
+    }
+   ],
+   "src": "Lally et al., UCL"
+  },
+  {
+   "at": "it took 66",
+   "sky": "gold",
+   "card": {
+    "big": "66 DAYS",
+    "small": "AVERAGE TO BUILD A HABIT",
+    "note": "UCL study"
+   }
+  },
+  {
+   "at": "and missing 1",
+   "sky": "green",
+   "lines": [
+    "MISSING 1 DAY",
+    "BARELY MATTERED"
+   ],
+   "accent": "lime",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      -0.6,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "chain",
+     "at": [
+      1,
+      0.4,
+      -0.6
+     ],
+     "size": 1.3,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "confetti"
+  },
+  {
+   "at": "So don't miss",
+   "sky": "pink",
+   "lines": [
+    "DON'T MISS",
+    "THE NEXT ONE"
+   ],
+   "accent": "yellow",
+   "cam": "follow",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -3,
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "train",
+     "at": [
+      2,
+      0,
+      -1.6
+     ],
+     "size": 1.5,
+     "anim": "slide",
+     "color": "#35E07A",
+     "to": [
+      3.5,
+      0,
+      -1.6
+     ]
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 7,
+    "to": 5,
+    "post": " MIN LEFT"
+   }
+  },
+  {
+   "at": "Set a timer",
+   "sky": "cyan",
+   "lines": [
+    "SMALLEST VERSION",
+    "10 MINUTES"
+   ],
+   "accent": "white",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -0.9,
+      0,
+      0
+     ],
+     "to": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "hourglass",
+     "at": [
+      0.6,
+      0,
+      0
+     ],
+     "size": 1.3,
+     "anim": "spin"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 5,
+    "to": 1,
+    "post": " MIN LEFT"
+   }
+  },
+  {
+   "at": "like 1 page",
+   "sky": "sunset",
+   "lines": [
+    "1 PAGE. 1 REP.",
+    "YOU'RE BACK"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      0.0,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "train",
+     "at": [
+      -0.55,
+      0,
+      -0.6
+     ],
+     "size": 1.5,
+     "anim": "slide",
+     "color": "#35E07A",
+     "to": [
+      0.9,
+      0,
+      -0.6
+     ]
+    }
+   ],
+   "fx": "confetti"
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "YOUR 10-MINUTE RESCUE",
+  "items": [
+   "Set a 10-minute timer",
+   "Do the smallest version",
+   "Pick tomorrow's time",
+   "Never judge, just restart"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO IS ABOUT TO QUIT TODAY"
+ ],
+ "question": "Missed a day: restart now or wait for Monday?"
+}

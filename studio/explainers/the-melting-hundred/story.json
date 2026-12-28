@@ -1,0 +1,608 @@
+{
+ "date": "2027-01-09",
+ "slug": "the-melting-hundred",
+ "pillar": "MONEY",
+ "search": "what does inflation do to money",
+ "title": "What Inflation Did to $100: The Melting Banknote",
+ "voice": "If you keep cash under the mattress, it's melting. Back in 2000, this man locks away a $100 bill, and nobody ever touches it. Today he opens the door, and the bill still says $100, so he takes it shopping. But it runs out halfway down the list, because it now buys what about $52 did. There was no thief. Prices rose while the bill stood still, and in just one year, US prices rose 3.7%. You still need cash for emergencies, but if the rest earns less than inflation, it's melting. Save this and check your savings rate today. Follow me for the next story. And send this to someone who hides cash at home.",
+ "caption": "Keeping cash at home or in an account that pays nothing? Watch what happened to $100.\n\nWhat did inflation do to $100? Using US consumer prices, it takes about $193 in 2026 to buy what $100 bought in 2000. Flip that round and a $100 bill saved since 2000 buys about $52 worth.\n\nIs it still happening? US prices rose 3.7% in the year to November 2026.\n\nWhat should I check today? Your savings rate. If it's lower than inflation where you live, your money is losing buying power.\n\nThese are US averages, and your own shopping list will differ. You still need easy cash for emergencies. Education, not financial advice.\n\nCash at home or cash in the bank?\n\nFollow for the next story, and send this to someone who hides cash at home.\n\nAI-made animation and voice.\n\n#Inflation #MoneyTips #Savings #PersonalFinance #MoneyLessons",
+ "sources": [
+  {
+   "claim": "US CPI-U 336.040 in Nov 2026, up 3.7% over 12 months",
+   "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+  },
+  {
+   "claim": "$100 in 2000 is worth $193.42 in 2026 (CPI-based); $52 is our arithmetic, 100/193.42",
+   "url": "https://officialdata.org/us/inflation/2000?endYear=2026"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "YOUR $100",
+   "*IS MELTING*",
+   "RIGHT NOW"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#FF4FA3",
+   "hair": 4
+  }
+ },
+ "shots": [
+  {
+   "at": "If you keep",
+   "sky": "orange",
+   "lines": [
+    "CASH AT HOME?",
+    "IT'S MELTING"
+   ],
+   "accent": "yellow",
+   "cam": "low",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "jump",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "at": [
+      0.8,
+      0,
+      -0.6
+     ],
+     "size": 1.2,
+     "anim": "shake"
+    },
+    {
+     "type": "note",
+     "at": [
+      0.7,
+      1.6,
+      0
+     ],
+     "size": 1.6,
+     "anim": "melt",
+     "color": "#35E07A",
+     "text": "$100"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 100,
+    "to": 90,
+    "post": ""
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "Back in 2000",
+   "sky": "cyan",
+   "lines": [
+    "THE YEAR 2000",
+    "HE FREEZES $100"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -1.6,
+      0,
+      0
+     ],
+     "to": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "safe",
+     "at": [
+      0.9,
+      0,
+      0
+     ],
+     "size": 1.4,
+     "anim": "pulse",
+     "color": "#8FE3FF",
+     "text": "2000"
+    },
+    {
+     "type": "note",
+     "at": [
+      0,
+      0.8,
+      0.4
+     ],
+     "size": 0.9,
+     "anim": "slide",
+     "color": "#35E07A",
+     "text": "$100",
+     "to": [
+      0.9,
+      0.8,
+      0
+     ]
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 100,
+    "to": 100,
+    "post": ""
+   },
+   "fx": "snow"
+  },
+  {
+   "at": "and nobody ever",
+   "sky": "night",
+   "lines": [
+    "NOBODY",
+    "TOUCHES IT"
+   ],
+   "accent": "cyan",
+   "cam": "pull",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "from": [
+      -1.1,
+      0,
+      0.4
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "safe",
+     "at": [
+      0.7,
+      0,
+      -0.4
+     ],
+     "size": 1.4,
+     "anim": "none",
+     "color": "#8FE3FF",
+     "text": "LOCKED"
+    },
+    {
+     "type": "clock",
+     "at": [
+      -0.6,
+      2.6,
+      -1
+     ],
+     "size": 0.9,
+     "anim": "spin"
+    }
+   ],
+   "fx": "snow"
+  },
+  {
+   "at": "Today he opens",
+   "sky": "gold",
+   "lines": [
+    "TODAY HE",
+    "OPENS THE DOOR"
+   ],
+   "accent": "white",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "from": [
+      -2,
+      0,
+      0
+     ],
+     "to": [
+      -0.7,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "at": [
+      0.8,
+      0,
+      -0.4
+     ],
+     "size": 1.4,
+     "anim": "swing"
+    },
+    {
+     "type": "note",
+     "at": [
+      0.8,
+      1,
+      0
+     ],
+     "size": 1,
+     "anim": "pulse",
+     "color": "#35E07A",
+     "text": "$100"
+    }
+   ]
+  },
+  {
+   "at": "and the bill",
+   "sky": "green",
+   "lines": [
+    "IT STILL",
+    "SAYS $100"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "dance",
+     "from": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "note",
+     "at": [
+      0.7,
+      1.5,
+      0.2
+     ],
+     "size": 1.3,
+     "anim": "pop",
+     "color": "#35E07A",
+     "text": "$100"
+    }
+   ]
+  },
+  {
+   "at": "so he takes",
+   "sky": "pink",
+   "lines": [
+    "SO HE GOES",
+    "SHOPPING"
+   ],
+   "accent": "yellow",
+   "cam": "follow",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "from": [
+      -2.5,
+      0,
+      0
+     ],
+     "to": [
+      1.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "shop",
+     "at": [
+      2.8,
+      0,
+      -0.8
+     ],
+     "size": 1.5,
+     "anim": "pop",
+     "color": "#FF4FA3",
+     "text": "STORE"
+    }
+   ]
+  },
+  {
+   "at": "But it runs",
+   "sky": "red",
+   "lines": [
+    "IT RUNS OUT",
+    "HALFWAY"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "from": [
+      -0.9,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "note",
+     "at": [
+      0.6,
+      1.8,
+      0
+     ],
+     "size": 1.4,
+     "anim": "melt",
+     "color": "#35E07A",
+     "text": "$100"
+    },
+    {
+     "type": "box",
+     "at": [
+      1.3,
+      0,
+      0
+     ],
+     "size": 0.8,
+     "anim": "shake",
+     "color": "#FFD21F",
+     "text": "FOOD"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 100,
+    "to": 52,
+    "post": ""
+   }
+  },
+  {
+   "at": "because it now",
+   "sky": "purple",
+   "card": {
+    "big": "$52",
+    "small": "WHAT $100 FROM 2000 BUYS NOW",
+    "note": "Based on US CPI, 2026"
+   }
+  },
+  {
+   "at": "There was no",
+   "sky": "blue",
+   "lines": [
+    "NO THIEF.",
+    "PRICES ROSE."
+   ],
+   "accent": "cyan",
+   "cam": "wide",
+   "ground": "stairs",
+   "act": [
+    {
+     "who": "hero",
+     "do": "stand_tired",
+     "from": [
+      -2.4,
+      0,
+      0.4
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      -0.6,
+      0.8,
+      0
+     ],
+     "size": 0.9,
+     "anim": "rise",
+     "color": "#FF9F1C",
+     "text": "PRICES"
+    },
+    {
+     "type": "coin",
+     "at": [
+      1,
+      2.2,
+      0
+     ],
+     "size": 0.9,
+     "anim": "rise",
+     "color": "#FF9F1C",
+     "text": "PRICES",
+     "delay": 0.4
+    },
+    {
+     "type": "note",
+     "at": [
+      -2.4,
+      2.2,
+      0
+     ],
+     "size": 0.8,
+     "anim": "none",
+     "color": "#35E07A",
+     "text": "$100"
+    }
+   ]
+  },
+  {
+   "at": "and in just",
+   "sky": "orange",
+   "lines": [
+    "US PRICES",
+    "+3.7% IN 1 YEAR"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -1.1,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "bars",
+     "at": [
+      0.7,
+      0,
+      -0.3
+     ],
+     "size": 1.3,
+     "anim": "grow",
+     "values": [
+      4,
+      4.3
+     ],
+     "colors": [
+      "#35B8FF",
+      "#FF4040"
+     ]
+    }
+   ],
+   "src": "BLS, Nov 2026"
+  },
+  {
+   "at": "You still need",
+   "sky": "grey",
+   "lines": [
+    "KEEP CASH FOR",
+    "EMERGENCIES"
+   ],
+   "accent": "lime",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "carry",
+     "from": [
+      -0.3,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "umbrella",
+     "at": [
+      -0.3,
+      2,
+      0
+     ],
+     "size": 1.1,
+     "anim": "pop"
+    }
+   ],
+   "fx": "rain"
+  },
+  {
+   "at": "but if the",
+   "sky": "teal",
+   "lines": [
+    "WHAT DOES THE",
+    "REST EARN?"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "think",
+     "from": [
+      -1,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "note",
+     "at": [
+      0.7,
+      1.5,
+      0
+     ],
+     "size": 1.2,
+     "anim": "melt",
+     "color": "#35E07A",
+     "text": "$"
+    },
+    {
+     "type": "magnifier",
+     "at": [
+      0.8,
+      1.6,
+      0.6
+     ],
+     "size": 1,
+     "anim": "swing"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 52,
+    "to": 50,
+    "post": ""
+   }
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "IS YOUR CASH MELTING?",
+  "items": [
+   "Find your savings rate",
+   "Find inflation: 3.7% (US)",
+   "Lower rate? It's melting",
+   "Keep an emergency fund"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO HIDES CASH AT HOME"
+ ],
+ "question": "Cash at home or cash in the bank?"
+}

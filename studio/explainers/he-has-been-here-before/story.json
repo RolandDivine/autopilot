@@ -1,0 +1,576 @@
+{
+ "date": "2027-01-02",
+ "slug": "he-has-been-here-before",
+ "pillar": "CRYPTO",
+ "search": "bitcoin crash history",
+ "title": "Bitcoin Crash History: He Has Fallen Off This Cliff Before",
+ "voice": "Holding Bitcoin? He just fell off the same cliff again. Look at his bruises. December 2017. The top. He puts in $1,000. One year later, he has about $170. He climbs. Two years to a new high. November 2021. Down 74%. Up again. Then October 2025. By early December, down about 67%. So he always climbs back? No. He has so far. A bruise is not a promise. Do this today. Picture your $1,000 as $170. Would you still eat? Still sleep? Save this for the next crash. Follow me for the next story. And send this to the friend who only checks on green days.",
+ "caption": "Holding Bitcoin through a crash? It has been at the bottom of this cliff before.\n\nHow bad were past Bitcoin crashes? From December 2017 it fell 83% in about a year. From November 2021 it fell 74%.\n\nHow long did it take to come back? After those two bottoms, about 24 months and 16 months to reach a new high.\n\nWhere is it now? By 5 December 2026 it was down about 67% from its October 2025 high.\n\nTwo comebacks are not a rule. A new high may take far longer, or never come. Education, not financial advice.\n\nBig crash: do you freeze or do you plan?\n\nFollow for the next story, and send this to the friend who only checks on green days.\n\nAI-made animation and voice.\n\n#Bitcoin #BitcoinCrash #Crypto #Investing #MoneyLessons",
+ "sources": [
+  {
+   "claim": "Dec 2017-Dec 2018 -83%, 24 months to next high; Nov 2021-Nov 2022 -74%, 16 months; Oct 2025 onward -67% as of 5 Dec 2026",
+   "url": "https://www.nerdwallet.com/investing/news/bitcoin-crash-compared-to-previous"
+  },
+  {
+   "claim": "Closing high 6 Oct 2025; still more than 60% below it on 20 Dec 2026",
+   "url": "https://247wallst.com/investing/cryptocurrency/2026/12/21/bitcoin-is-down-60-from-its-high-how-often-did-btc-recover-after-similar-crashes/"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "BITCOIN FELL",
+   "*83% BEFORE*",
+   "NOW WHAT?"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#FF9F1C",
+   "hair": 3
+  }
+ },
+ "shots": [
+  {
+   "at": "Holding Bitcoin? He",
+   "sky": "red",
+   "lines": [
+    "HOLDING BITCOIN?",
+    "HE FELL AGAIN"
+   ],
+   "accent": "yellow",
+   "cam": "wide",
+   "ground": "none",
+   "act": [
+    {
+     "who": "hero",
+     "do": "fall",
+     "from": [
+      -0.5,
+      6,
+      0
+     ],
+     "to": [
+      1.5,
+      0.3,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "chart",
+     "at": [
+      0,
+      0,
+      -1
+     ],
+     "size": 2,
+     "anim": "grow",
+     "values": [
+      2,
+      5,
+      8,
+      6,
+      3
+     ]
+    },
+    {
+     "type": "coin",
+     "at": [
+      1.5,
+      6,
+      0
+     ],
+     "size": 1,
+     "anim": "drop",
+     "color": "#FF9F1C",
+     "text": "B"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 1000,
+    "to": 330,
+    "post": ""
+   },
+   "fx": "shake"
+  },
+  {
+   "at": "Look at his",
+   "sky": "orange",
+   "lines": [
+    "LOOK AT",
+    "HIS BRUISES"
+   ],
+   "accent": "white",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sad",
+     "from": [
+      0,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "at": [
+      0.8,
+      0,
+      0.3
+     ],
+     "size": 0.8,
+     "anim": "shake",
+     "color": "#FF9F1C",
+     "text": "B"
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "at": "December 2017. The",
+   "sky": "gold",
+   "lines": [
+    "DECEMBER 2017",
+    "THE TOP"
+   ],
+   "accent": "white",
+   "cam": "low",
+   "ground": "cliff",
+   "act": [
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      -0.5,
+      2,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "chart",
+     "at": [
+      0,
+      0,
+      -1.5
+     ],
+     "size": 1.6,
+     "anim": "grow",
+     "values": [
+      1,
+      2,
+      4,
+      8
+     ]
+    },
+    {
+     "type": "flag",
+     "at": [
+      0.8,
+      2,
+      0
+     ],
+     "size": 0.8,
+     "anim": "swing",
+     "color": "#FF4FA3",
+     "text": "TOP"
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 0,
+    "to": 1000,
+    "post": ""
+   },
+   "fx": "money"
+  },
+  {
+   "at": "One year later",
+   "sky": "blue",
+   "lines": [
+    "ONE YEAR LATER",
+    "ABOUT $170"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "none",
+   "act": [
+    {
+     "who": "hero",
+     "do": "fall",
+     "from": [
+      -1,
+      4,
+      0
+     ],
+     "to": [
+      1,
+      0.2,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "chart",
+     "at": [
+      0,
+      0,
+      -1.5
+     ],
+     "size": 1.5,
+     "anim": "grow",
+     "values": [
+      8,
+      6,
+      3,
+      1.4
+     ]
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 1000,
+    "to": 170,
+    "post": ""
+   },
+   "src": "NerdWallet: -83%"
+  },
+  {
+   "at": "He climbs. Two",
+   "sky": "green",
+   "lines": [
+    "2 YEARS TO",
+    "A NEW HIGH"
+   ],
+   "accent": "lime",
+   "cam": "follow",
+   "ground": "stairs",
+   "act": [
+    {
+     "who": "hero",
+     "do": "climb",
+     "from": [
+      -1.5,
+      0,
+      0
+     ],
+     "to": [
+      1.5,
+      3,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "calendar",
+     "at": [
+      1.2,
+      2.5,
+      -1
+     ],
+     "size": 1,
+     "anim": "spin",
+     "text": "2 YEARS"
+    }
+   ],
+   "src": "NerdWallet"
+  },
+  {
+   "at": "November 2021. Down",
+   "sky": "purple",
+   "card": {
+    "big": "-74%",
+    "small": "NOV 2021 TO NOV 2022",
+    "note": "Next new high: 16 months"
+   }
+  },
+  {
+   "at": "Up again. Then",
+   "sky": "cyan",
+   "lines": [
+    "UP AGAIN. THEN",
+    "OCTOBER 2025"
+   ],
+   "accent": "orange",
+   "cam": "wide",
+   "ground": "cliff",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      -3.5,
+      0,
+      0
+     ],
+     "to": [
+      1,
+      2,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "chart",
+     "at": [
+      0,
+      0,
+      -1.5
+     ],
+     "size": 2,
+     "anim": "grow",
+     "values": [
+      2,
+      3,
+      6,
+      9
+     ]
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "at": "By early December",
+   "sky": "night",
+   "lines": [
+    "BY DECEMBER",
+    "DOWN ABOUT 67%"
+   ],
+   "accent": "pink",
+   "cam": "wide",
+   "ground": "none",
+   "act": [
+    {
+     "who": "hero",
+     "do": "fall",
+     "from": [
+      0,
+      6,
+      0
+     ],
+     "to": [
+      2,
+      0.3,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "chart",
+     "at": [
+      0,
+      0,
+      -1.5
+     ],
+     "size": 2,
+     "anim": "grow",
+     "values": [
+      9,
+      7,
+      5,
+      3
+     ]
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 1000,
+    "to": 330,
+    "post": ""
+   },
+   "fx": "lightning",
+   "src": "NerdWallet, 5 Dec 2026"
+  },
+  {
+   "at": "So he always",
+   "sky": "teal",
+   "lines": [
+    "SO HE ALWAYS",
+    "CLIMBS BACK?"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "think",
+     "from": [
+      0,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "ladder",
+     "at": [
+      1.2,
+      0,
+      -0.6
+     ],
+     "size": 1.4,
+     "anim": "shake"
+    }
+   ]
+  },
+  {
+   "at": "No. He has",
+   "sky": "pink",
+   "lines": [
+    "A BRUISE IS",
+    "NOT A PROMISE"
+   ],
+   "accent": "white",
+   "cam": "push",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "shrug",
+     "from": [
+      0,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "ladder",
+     "at": [
+      1.2,
+      0,
+      -0.6
+     ],
+     "size": 1.4,
+     "anim": "break"
+    }
+   ]
+  },
+  {
+   "at": "Do this today",
+   "sky": "sunset",
+   "lines": [
+    "PICTURE $1,000",
+    "AS $170"
+   ],
+   "accent": "yellow",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "look",
+     "from": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "coinstack",
+     "at": [
+      0.7,
+      0,
+      0.2
+     ],
+     "size": 1,
+     "anim": "shrink",
+     "n": 8
+    }
+   ],
+   "count": {
+    "pre": "$",
+    "from": 1000,
+    "to": 170,
+    "post": ""
+   }
+  },
+  {
+   "at": "Would you still",
+   "sky": "grey",
+   "lines": [
+    "STILL EAT?",
+    "STILL SLEEP?"
+   ],
+   "accent": "cyan",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "stand_tired",
+     "from": [
+      -0.6,
+      0,
+      0.3
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "at": [
+      0.8,
+      0,
+      -0.8
+     ],
+     "size": 1,
+     "anim": "shake"
+    },
+    {
+     "type": "cup",
+     "at": [
+      -1.4,
+      0.4,
+      0
+     ],
+     "size": 0.8,
+     "anim": "tip"
+    }
+   ]
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "THE $170 TEST",
+  "items": [
+   "Picture $1,000 as $170",
+   "Rent and food still safe?",
+   "Could you wait 2+ years?",
+   "Past recovery: no promise"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO ONLY LOOKS ON GREEN DAYS"
+ ],
+ "question": "Big crash: do you freeze or do you plan?"
+}

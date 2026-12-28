@@ -1,0 +1,558 @@
+{
+ "date": "2027-01-05",
+ "slug": "push-the-car-first",
+ "pillar": "DISCIPLINE",
+ "search": "how to get motivated",
+ "title": "How to Get Motivated: Stop Waiting, Push the Car",
+ "voice": "If you're waiting to feel motivated, your car is already rolling backwards. The battery is dead, so he sits and waits. Night comes, and he's still sitting there. The lie is that the engine starts first. It doesn't, because the push starts first. There's even a therapy built on doing first and feeling later, and 26 trials found it helped with depression. If you feel that low, please talk to a professional. But if you're just stuck, push for 5 minutes. Write one bad line, and then listen, because that's the engine. Save this for the day you don't feel like it. Follow me for the next story. And send this to someone who's stuck.",
+ "caption": "Still waiting to feel motivated? You have the order backwards.\n\nHow do I get motivated? Start before you feel it. Shoes on, page open, one bad first line. The feeling often turns up after you move.\n\nIs there proof? Behavioural activation is a therapy built on planned action. A 2014 review of 26 trials with 1,524 people found it clearly reduced depression.\n\nWhat if 5 minutes feels like nothing? Good. It's meant to be too small to argue with.\n\nThat research was on depression, not laziness, and many of the trials were low quality. If you feel very low, please speak to a professional.\n\nPush first or wait for the mood: which is you?\n\nFollow for the next story, and send this to someone who's stuck.\n\nAI-made animation and voice.\n\n#Motivation #Discipline #Procrastination #SelfImprovement #Mindset",
+ "sources": [
+  {
+   "claim": "26 randomised trials, 1,524 participants; behavioural activation superior to controls (SMD -0.74); study quality generally low",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4061095"
+  }
+ ],
+ "cover": {
+  "lines": [
+   "MOTIVATION",
+   "*IS A LIAR*",
+   "PUSH FIRST"
+  ],
+  "shot": 0
+ },
+ "actors": {
+  "hero": {
+   "color": "#35B8FF",
+   "hair": 4
+  },
+  "friend": {
+   "color": "#FFD21F",
+   "hair": 1
+  }
+ },
+ "shots": [
+  {
+   "at": "If you're waiting",
+   "sky": "red",
+   "lines": [
+    "WAITING TO FEEL",
+    "MOTIVATED?"
+   ],
+   "accent": "yellow",
+   "cam": "wide",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "run",
+     "from": [
+      3,
+      0,
+      0.6
+     ],
+     "to": [
+      -1.5,
+      0,
+      0.6
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "at": [
+      1.5,
+      0,
+      0
+     ],
+     "size": 1.6,
+     "anim": "slide",
+     "color": "#FF4FA3",
+     "to": [
+      -3.5,
+      0,
+      0
+     ]
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 0,
+    "to": 0,
+    "post": " KM DONE"
+   },
+   "fx": "dust"
+  },
+  {
+   "at": "The battery is",
+   "sky": "grey",
+   "lines": [
+    "THE BATTERY",
+    "IS DEAD"
+   ],
+   "accent": "orange",
+   "cam": "close",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sad",
+     "from": [
+      -0.5,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "battery",
+     "at": [
+      0.7,
+      0.6,
+      0.3
+     ],
+     "size": 1.2,
+     "anim": "shake",
+     "level": 0
+    }
+   ],
+   "fx": "sparks"
+  },
+  {
+   "at": "so he sits",
+   "sky": "blue",
+   "lines": [
+    "SO HE SITS",
+    "AND WAITS"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "from": [
+      -1,
+      0,
+      0.4
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "at": [
+      0.9,
+      0,
+      -0.5
+     ],
+     "size": 1.3,
+     "anim": "none",
+     "color": "#FF4FA3"
+    }
+   ]
+  },
+  {
+   "at": "Night comes, and",
+   "sky": "night",
+   "lines": [
+    "NIGHT COMES",
+    "STILL WAITING"
+   ],
+   "accent": "pink",
+   "cam": "pull",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "from": [
+      -1,
+      0,
+      0.5
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "at": [
+      0.9,
+      0,
+      -0.4
+     ],
+     "size": 1.3,
+     "anim": "shake",
+     "color": "#FF4FA3"
+    },
+    {
+     "type": "clock",
+     "at": [
+      -1.2,
+      2.4,
+      -1
+     ],
+     "size": 0.9,
+     "anim": "spin"
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 0,
+    "to": 0,
+    "post": " KM DONE"
+   }
+  },
+  {
+   "at": "The lie is",
+   "sky": "orange",
+   "lines": [
+    "HERE'S THE LIE",
+    "ENGINE FIRST?"
+   ],
+   "accent": "white",
+   "cam": "low",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "think",
+     "from": [
+      -1,
+      0,
+      0.4
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "at": [
+      0.9,
+      0,
+      -0.3
+     ],
+     "size": 1.3,
+     "anim": "shake",
+     "color": "#FF4FA3"
+    }
+   ]
+  },
+  {
+   "at": "It doesn't, because",
+   "sky": "teal",
+   "lines": [
+    "NO. THE PUSH",
+    "COMES FIRST"
+   ],
+   "accent": "lime",
+   "cam": "mid",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -1.9,
+      0,
+      0
+     ],
+     "to": [
+      -0.6,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "at": [
+      0.6,
+      0,
+      0
+     ],
+     "size": 1.3,
+     "anim": "slide",
+     "color": "#FF4FA3",
+     "to": [
+      1.4,
+      0,
+      0
+     ]
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 0,
+    "to": 1,
+    "post": " KM DONE"
+   },
+   "fx": "dust"
+  },
+  {
+   "at": "There's even a",
+   "sky": "pink",
+   "lines": [
+    "DO FIRST",
+    "FEEL LATER"
+   ],
+   "accent": "yellow",
+   "cam": "close",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "point",
+     "from": [
+      -0.4,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "heart",
+     "at": [
+      0.7,
+      1.4,
+      0
+     ],
+     "size": 1,
+     "anim": "grow"
+    }
+   ]
+  },
+  {
+   "at": "and 26 trials",
+   "sky": "gold",
+   "card": {
+    "big": "26 TRIALS",
+    "small": "1,524 PEOPLE",
+    "note": "Ekers et al., PLOS ONE, 2014"
+   }
+  },
+  {
+   "at": "If you feel",
+   "sky": "cyan",
+   "lines": [
+    "FEELING LOW?",
+    "TALK TO SOMEONE"
+   ],
+   "accent": "white",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "from": [
+      -1.5,
+      0,
+      0
+     ],
+     "to": [
+      -0.3,
+      0,
+      0
+     ],
+     "face": "right"
+    },
+    {
+     "who": "friend",
+     "do": "wave",
+     "from": [
+      1,
+      0,
+      0
+     ],
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "heart",
+     "at": [
+      0.35,
+      2.1,
+      0
+     ],
+     "size": 0.7,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "at": "But if you're",
+   "sky": "green",
+   "lines": [
+    "JUST STUCK?",
+    "PUSH 5 MINUTES"
+   ],
+   "accent": "lime",
+   "cam": "follow",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "push",
+     "from": [
+      -2.5,
+      0,
+      0
+     ],
+     "to": [
+      0.8,
+      0,
+      0
+     ],
+     "face": "right"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "at": [
+      -1.2,
+      0,
+      0
+     ],
+     "size": 1.3,
+     "anim": "slide",
+     "color": "#FF4FA3",
+     "to": [
+      2.1,
+      0,
+      0
+     ]
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 1,
+    "to": 5,
+    "post": " KM DONE"
+   },
+   "fx": "dust"
+  },
+  {
+   "at": "Write one bad",
+   "sky": "sunset",
+   "lines": [
+    "WRITE ONE",
+    "BAD LINE"
+   ],
+   "accent": "yellow",
+   "cam": "mid",
+   "ground": "flat",
+   "act": [
+    {
+     "who": "hero",
+     "do": "type",
+     "from": [
+      0,
+      0,
+      0
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "at": [
+      -1.3,
+      1.2,
+      0
+     ],
+     "size": 0.9,
+     "anim": "pop"
+    },
+    {
+     "type": "laptop",
+     "at": [
+      1.3,
+      1.2,
+      0
+     ],
+     "size": 0.9,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ]
+  },
+  {
+   "at": "and then listen",
+   "sky": "blue",
+   "lines": [
+    "LISTEN.",
+    "ENGINE'S ON"
+   ],
+   "accent": "lime",
+   "cam": "wide",
+   "ground": "road",
+   "act": [
+    {
+     "who": "hero",
+     "do": "cheer",
+     "from": [
+      -1.5,
+      0,
+      0.8
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "at": [
+      -1,
+      0,
+      -0.4
+     ],
+     "size": 1.6,
+     "anim": "slide",
+     "color": "#FF4FA3",
+     "to": [
+      3.8,
+      0,
+      -0.4
+     ]
+    }
+   ],
+   "count": {
+    "pre": "",
+    "from": 5,
+    "to": 40,
+    "post": " KM DONE"
+   },
+   "fx": "confetti"
+  }
+ ],
+ "list": {
+  "at": "Save this",
+  "title": "THE 5-MINUTE PUSH",
+  "items": [
+   "Pick one stuck task",
+   "Do the first tiny step",
+   "Set a timer: 5 minutes",
+   "Stop or keep rolling"
+  ]
+ },
+ "send": [
+  "SEND THIS TO ONE FRIEND",
+  "WHO KEEPS WAITING TO START"
+ ],
+ "question": "Push first or wait for the mood: which is you?"
+}

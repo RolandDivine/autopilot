@@ -47,6 +47,8 @@ def story_parts(video):
     """Instagram story videos must be 60 s or less (Roland, 20 Oct 2026: split, don't skip).
     Longer videos are cut at the quietest pause nearest each 55 s mark and committed to assets/reels/stories/."""
     root = ROOT
+    if not os.path.exists(os.path.join(ROOT, video)):  # videos.yml checks out without the big folders
+        sh("git", "sparse-checkout", "add", "/" + video)
     dur = float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video))
     if dur <= 59.5:
         return [video]

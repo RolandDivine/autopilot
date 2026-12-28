@@ -30,6 +30,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         timeout-minutes: 6   # 28 Dec 2026: a frozen download blocked every post for an hour
+        with:   # the runner only starts other workflows, so it skips the big video folders (2.7 GB -> under 200 MB)
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/reels/
+            !/assets/youtube/
+            !/assets/vo/
+            !/assets/viral/
+            !/studio/explainers/
+            !/studio/film/
+            !/studio/cutaway/
+            !/studio/scripts/
+            !/research/
       - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
       - run: |
           git config user.name "autopilot"

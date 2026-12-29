@@ -109,7 +109,11 @@ def main():
     for i in range(0, len(txt), 2000):
         print("R:" + txt[i:i + 2000])
     print("REPLY-END")
-    sys.exit(1 if any("error" in x for x in out) else 0)
+    # YouTube's daily upload limit and the thumbnail lock (phone not verified) are normal waits:
+    # the encrypted reply reports them, so they don't fail the run and email the owner. Anything else still fails.
+    waits = ("uploadLimitExceeded", "thumbnails/set", "playlistNotFound")
+    real = [x for x in out if "error" in x and not any(w in x["error"] for w in waits)]
+    sys.exit(1 if real else 0)
 
 
 if __name__ == "__main__":

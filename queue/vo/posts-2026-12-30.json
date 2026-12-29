@@ -1,17 +1,4 @@
 {
- "liclip-the-taxi-with-no-address": {
-  "video": "studio/explainers/the-taxi-with-no-address/the-taxi-with-no-address.mp4",
-  "cover": "assets/covers/the-taxi-with-no-address.jpg",
-  "title": "How to Write Better AI Prompts: The 4-Part Address",
-  "youtube": true,
-  "playlist": "AI Explained",
-  "linkedin": false,
-  "facebook": false,
-  "reel_caption": "Getting rubbish answers from AI? You forgot to give it the address.\n\nHow do I write a better AI prompt? Use 4 parts: role, task, context, format. Google's own guide uses the same four and calls the first one persona.\n\nBefore: \"Help my bakery.\" After: \"Act as a copywriter. Write 3 captions for my bakery's Saturday sale on sourdough. Audience: local families. Under 15 words each, friendly tone.\"\n\nHow long should it be? Google says its most successful prompts average about 21 words, while people often type fewer than 9.\n\nA better prompt gives a better draft, not a guaranteed fact. Check names, numbers and claims.\n\nShort prompt or long prompt: what do you use?\n\nFollow for the next story, and send this to someone who says AI is useless.\n\nAI-made animation and voice.\n\n#AIPrompts #ChatGPT #PromptEngineering #AITips #Productivity",
-  "li_text": "Getting rubbish answers from AI? You forgot to give it the address.\n\nHow do I write a better AI prompt? Use 4 parts: role, task, context, format. Google's own guide uses the same four and calls the first one persona.\n\nBefore: \"Help my bakery.\" After: \"Act as a copywriter. Write 3 captions for my bakery's Saturday sale on sourdough. Audience: local families. Under 15 words each, friendly tone.\"\n\nHow long should it be? Google says its most successful prompts average about 21 words, while people often type fewer than 9.\n\nA better prompt gives a better draft, not a guaranteed fact. Check names, numbers and claims.\n\nShort prompt or long prompt: what do you use?\n\nFollow for the next story, and send this to someone who says AI is useless.\n\nAI-made animation and voice.\n\n#AIPrompts #ChatGPT #PromptEngineering #AITips #Productivity",
-  "at": "10:00",
-  "approved": true
- },
  "liclip-how-i-lost-the-8000": {
   "video": "studio/cutaway/stories/how-i-lost-the-8000.mp4",
   "cover": "assets/covers/how-i-lost-the-8000.jpg",
@@ -23,32 +10,6 @@
   "reel_caption": "Part 2: how I turned $8,000 into $150.\n\nAfter my big win I bought five new coins.\n\nCoins 1, 2 and 3 crashed to zero the moment I bought them.\nCoin 4: I bought the very top. I got $50 out.\nCoin 5 climbed to $3,000. I didn't sell, because I was thinking about everything I'd already lost. 24 hours later it was worth $100.\n\nThat's the trap. I wasn't trading anymore. I was trying to win my money back.\n\nPick your exit before you buy, and write it down. The market doesn't know what you lost, and it doesn't care.\n\nWould you have sold at $3,000? Be honest 👇\n\nFollow me for the next crypto lesson, and send this to someone who's trying to win it back.\n\nMy true story. Education, not financial advice. Animated in code, AI voice.\n\n#Crypto #Memecoins #CryptoTrading #MoneyLessons #TradingPsychology",
   "li_text": "",
   "at": "13:00",
-  "approved": true
- },
- "liclip-push-the-car-first": {
-  "video": "studio/explainers/push-the-car-first/push-the-car-first.mp4",
-  "cover": "assets/covers/push-the-car-first.jpg",
-  "title": "How to Get Motivated: Stop Waiting, Push the Car",
-  "youtube": true,
-  "playlist": "Discipline & Growth",
-  "linkedin": true,
-  "facebook": false,
-  "reel_caption": "Still waiting to feel motivated? You have the order backwards.\n\nHow do I get motivated? Start before you feel it. Shoes on, page open, one bad first line. The feeling often turns up after you move.\n\nIs there proof? Behavioural activation is a therapy built on planned action. A 2014 review of 26 trials with 1,524 people found it clearly reduced depression.\n\nWhat if 5 minutes feels like nothing? Good. It's meant to be too small to argue with.\n\nThat research was on depression, not laziness, and many of the trials were low quality. If you feel very low, please speak to a professional.\n\nPush first or wait for the mood: which is you?\n\nFollow for the next story, and send this to someone who's stuck.\n\nAI-made animation and voice.\n\n#Motivation #Discipline #Procrastination #SelfImprovement #Mindset",
-  "li_text": "Still waiting to feel motivated? You have the order backwards.\n\nHow do I get motivated? Start before you feel it. Shoes on, page open, one bad first line. The feeling often turns up after you move.\n\nIs there proof? Behavioural activation is a therapy built on planned action. A 2014 review of 26 trials with 1,524 people found it clearly reduced depression.\n\nWhat if 5 minutes feels like nothing? Good. It's meant to be too small to argue with.\n\nThat research was on depression, not laziness, and many of the trials were low quality. If you feel very low, please speak to a professional.\n\nPush first or wait for the mood: which is you?\n\nFollow for the next story, and send this to someone who's stuck.\n\nAI-made animation and voice.\n\n#Motivation #Discipline #Procrastination #SelfImprovement #Mindset",
-  "at": "16:00",
-  "approved": true
- },
- "liclip-the-shop-on-the-empty-island": {
-  "video": "studio/explainers/the-shop-on-the-empty-island/the-shop-on-the-empty-island.mp4",
-  "cover": "assets/covers/the-shop-on-the-empty-island.jpg",
-  "title": "Why Startups Fail: The App Nobody Asked For",
-  "youtube": true,
-  "playlist": "Build a Business",
-  "linkedin": false,
-  "facebook": false,
-  "reel_caption": "Building an app right now? Talk to 5 people before you add another feature.\n\nWhy do startups fail? CB Insights studied 431 venture-backed companies that shut down since 2023. 43% had poor product-market fit, meaning too few people wanted it enough.\n\nIsn't money the real reason? 70% ran out of capital. Companies could list more than one reason, so the two overlap.\n\nWhat should I ask users? Not \"would you use this?\" Ask when the problem last hurt, what they did, and what it cost them.\n\n5 chats won't prove a market. They can show you a wrong turn while it's still cheap. Education, not financial advice.\n\nBuild first or ask first: which are you?\n\nFollow for the next story, and send this to the friend with a secret app idea.\n\nAI-made animation and voice.\n\n#Startups #StartupTips #Founders #ProductMarketFit #Entrepreneur",
-  "li_text": "Building an app right now? Talk to 5 people before you add another feature.\n\nWhy do startups fail? CB Insights studied 431 venture-backed companies that shut down since 2023. 43% had poor product-market fit, meaning too few people wanted it enough.\n\nIsn't money the real reason? 70% ran out of capital. Companies could list more than one reason, so the two overlap.\n\nWhat should I ask users? Not \"would you use this?\" Ask when the problem last hurt, what they did, and what it cost them.\n\n5 chats won't prove a market. They can show you a wrong turn while it's still cheap. Education, not financial advice.\n\nBuild first or ask first: which are you?\n\nFollow for the next story, and send this to the friend with a secret app idea.\n\nAI-made animation and voice.\n\n#Startups #StartupTips #Founders #ProductMarketFit #Entrepreneur",
-  "at": "20:00",
   "approved": true
  }
 }

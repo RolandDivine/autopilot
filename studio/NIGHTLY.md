@@ -1,3 +1,6 @@
+# ONE A DAY (Roland, 29 Dec 2026): this replaces every older note about four a day
+"I don't think posting 4 every day... let one be perfectly good." One video a day at 13:00 UTC (2pm Lagos). Finished videos are lined up one a day in queue/vo to mid-February; a stronger new video takes the next slot and pushes the rest back. Alternate two styles: cutaway (studio/cutaway) and 3D world (studio/world3d). Do not refill to four.
+
 # Nightly build (runs in Roland's Claude conversation at 7:10 PM Lagos)
 
 Platforms: LinkedIn (RolandDivine2) and Instagram (@defi_ring_master) both post automatically from the queue (`instagram_autopost` is true). X is off: always set `"x": {"enabled": false}`. Never post anything directly.

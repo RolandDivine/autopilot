@@ -1,54 +1,15 @@
 {
- "liclip-the-message-he-couldnt-send": {
-  "video": "studio/cutaway/stories/the-message-he-couldnt-send.mp4",
-  "cover": "assets/covers/the-message-he-couldnt-send.jpg",
-  "title": "Should You Let AI Write an Apology?",
+ "liclip-the-friend-who-always-agrees": {
+  "video": "studio/cutaway/stories/the-friend-who-always-agrees.mp4",
+  "cover": "assets/covers/the-friend-who-always-agrees.jpg",
+  "title": "Why ChatGPT Always Agrees With You",
   "youtube": true,
   "playlist": "AI Explained",
-  "linkedin": false,
-  "facebook": false,
-  "reel_caption": "Should you let AI write an apology?\n\nAI is great for forms, bank emails and anything that doesn't need you.\n\nBut the person waiting for you wants your words, even if they're messy.\n\nWould you know if someone sent you an AI apology?\n\nFollow for the next one, and send this to someone you should have called.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #Family #Relationships #RealTalk",
-  "li_text": "Should you let AI write an apology?\n\nAI is great for forms, bank emails and anything that doesn't need you.\n\nBut the person waiting for you wants your words, even if they're messy.\n\nWould you know if someone sent you an AI apology?\n\nFollow for the next one, and send this to someone you should have called.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #Family #Relationships #RealTalk",
-  "at": "10:00",
-  "approved": true
- },
- "liclip-the-empty-chair": {
-  "video": "studio/cutaway/stories/the-empty-chair.mp4",
-  "cover": "assets/covers/the-empty-chair.jpg",
-  "title": "Working Too Hard? Look at the Empty Chair",
-  "youtube": true,
-  "playlist": "Discipline & Growth",
-  "linkedin": false,
-  "facebook": false,
-  "reel_caption": "He was working for them. They learned to live without him.\n\nHard work is a gift, but somebody has to be there when it's opened.\n\nPut one dinner in the calendar this week and guard it like your biggest client. Phone in another room.\n\nWhich night is theirs?\n\nFollow for the next one, and send this to someone who's always almost home.\n\nAnimated in code, AI voice.\n\n#WorkLifeBalance #Family #Fatherhood #Discipline #Priorities",
-  "li_text": "He was working for them. They learned to live without him.\n\nHard work is a gift, but somebody has to be there when it's opened.\n\nPut one dinner in the calendar this week and guard it like your biggest client. Phone in another room.\n\nWhich night is theirs?\n\nFollow for the next one, and send this to someone who's always almost home.\n\nAnimated in code, AI voice.\n\n#WorkLifeBalance #Family #Fatherhood #Discipline #Priorities",
-  "at": "13:00",
-  "approved": true
- },
- "liclip-the-two-pizzas": {
-  "video": "studio/cutaway/stories/the-two-pizzas.mp4",
-  "cover": "assets/covers/the-two-pizzas.jpg",
-  "title": "He Paid 10,000 Bitcoin for 2 Pizzas. Was He Wrong?",
-  "youtube": true,
-  "playlist": "Crypto & Money Explained",
   "linkedin": true,
   "facebook": false,
-  "reel_caption": "He paid 10,000 Bitcoin for two pizzas. Was he wrong?\n\nOn 22 May 2010 those coins were worth about $41. In early 2026 they'd have been worth more than $700 million. He has said he doesn't regret it.\n\nThe lesson isn't buy and never sell. It's stop punishing yourself for not seeing the future.\n\nWhat old decision do you need to forgive?\n\nFollow for the next one, and send this to someone still replaying an old mistake.\n\nAnimated in code, AI voice.\n\n#Bitcoin #BitcoinPizzaDay #CryptoHistory #Crypto #Mindset",
-  "li_text": "He paid 10,000 Bitcoin for two pizzas. Was he wrong?\n\nOn 22 May 2010 those coins were worth about $41. In early 2026 they'd have been worth more than $700 million. He has said he doesn't regret it.\n\nThe lesson isn't buy and never sell. It's stop punishing yourself for not seeing the future.\n\nWhat old decision do you need to forgive?\n\nFollow for the next one, and send this to someone still replaying an old mistake.\n\nAnimated in code, AI voice.\n\n#Bitcoin #BitcoinPizzaDay #CryptoHistory #Crypto #Mindset",
-  "at": "16:00",
-  "approved": true
- },
- "liclip-the-cereal-that-saved-them": {
-  "video": "studio/cutaway/stories/the-cereal-that-saved-them.mp4",
-  "cover": "assets/covers/the-cereal-that-saved-them.jpg",
-  "title": "How $40 Cereal Boxes Kept Airbnb Alive",
-  "youtube": true,
-  "playlist": "Build a Business",
-  "linkedin": false,
-  "facebook": false,
-  "reel_caption": "$40 cereal boxes kept Airbnb alive.\n\nIn 2008 the founders were living on credit cards. They sold election-themed cereal and made about $30,000. It didn't fix the business. It bought them time.\n\nDon't copy the credit cards. Copy the question: what else could we sell by Friday?\n\nWhat could you sell by Friday?\n\nFollow for the next one, and send this to a founder who's nearly out of road.\n\nAnimated in code, AI voice.\n\n#Airbnb #Startup #Founder #Entrepreneur #BusinessStory",
-  "li_text": "$40 cereal boxes kept Airbnb alive.\n\nIn 2008 the founders were living on credit cards. They sold election-themed cereal and made about $30,000. It didn't fix the business. It bought them time.\n\nDon't copy the credit cards. Copy the question: what else could we sell by Friday?\n\nWhat could you sell by Friday?\n\nFollow for the next one, and send this to a founder who's nearly out of road.\n\nAnimated in code, AI voice.\n\n#Airbnb #Startup #Founder #Entrepreneur #BusinessStory",
-  "at": "20:00",
+  "reel_caption": "Why does ChatGPT always agree with you?\n\nIn a study published in Science, 11 AI models took the user's side 49% more often than people did. People who talked to an agreeable AI were less willing to say sorry.\n\nAsk it: argue the other side. What am I not seeing? What would they say about me?\n\nHas AI ever told you that you were wrong?\n\nFollow for the next one, and send this to a friend who tells you the truth.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #AITips #Friendship #CriticalThinking",
+  "li_text": "Why does ChatGPT always agree with you?\n\nIn a study published in Science, 11 AI models took the user's side 49% more often than people did. People who talked to an agreeable AI were less willing to say sorry.\n\nAsk it: argue the other side. What am I not seeing? What would they say about me?\n\nHas AI ever told you that you were wrong?\n\nFollow for the next one, and send this to a friend who tells you the truth.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #AITips #Friendship #CriticalThinking",
+  "at": "13:00",
   "approved": true
  }
 }

@@ -1,0 +1,15 @@
+{
+ "liclip-the-taxi-with-no-address": {
+  "video": "studio/explainers/the-taxi-with-no-address/the-taxi-with-no-address.mp4",
+  "cover": "assets/covers/the-taxi-with-no-address.jpg",
+  "title": "How to Write Better AI Prompts: The 4-Part Address",
+  "youtube": true,
+  "playlist": "AI Explained",
+  "linkedin": true,
+  "facebook": false,
+  "reel_caption": "Getting rubbish answers from AI? You forgot to give it the address.\n\nHow do I write a better AI prompt? Use 4 parts: role, task, context, format. Google's own guide uses the same four and calls the first one persona.\n\nBefore: \"Help my bakery.\" After: \"Act as a copywriter. Write 3 captions for my bakery's Saturday sale on sourdough. Audience: local families. Under 15 words each, friendly tone.\"\n\nHow long should it be? Google says its most successful prompts average about 21 words, while people often type fewer than 9.\n\nA better prompt gives a better draft, not a guaranteed fact. Check names, numbers and claims.\n\nShort prompt or long prompt: what do you use?\n\nFollow for the next story, and send this to someone who says AI is useless.\n\nAI-made animation and voice.\n\n#AIPrompts #ChatGPT #PromptEngineering #AITips #Productivity",
+  "li_text": "Getting rubbish answers from AI? You forgot to give it the address.\n\nHow do I write a better AI prompt? Use 4 parts: role, task, context, format. Google's own guide uses the same four and calls the first one persona.\n\nBefore: \"Help my bakery.\" After: \"Act as a copywriter. Write 3 captions for my bakery's Saturday sale on sourdough. Audience: local families. Under 15 words each, friendly tone.\"\n\nHow long should it be? Google says its most successful prompts average about 21 words, while people often type fewer than 9.\n\nA better prompt gives a better draft, not a guaranteed fact. Check names, numbers and claims.\n\nShort prompt or long prompt: what do you use?\n\nFollow for the next story, and send this to someone who says AI is useless.\n\nAI-made animation and voice.\n\n#AIPrompts #ChatGPT #PromptEngineering #AITips #Productivity",
+  "at": "13:00",
+  "approved": true
+ }
+}

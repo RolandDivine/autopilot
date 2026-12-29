@@ -1,27 +1,14 @@
 {
- "liclip-the-coin-that-stands-still": {
-  "video": "studio/explainers/the-coin-that-stands-still/the-coin-that-stands-still.mp4",
-  "cover": "assets/covers/the-coin-that-stands-still.jpg",
-  "title": "Are Stablecoins Safe? The Weekend $1 Became 87 Cents",
+ "liclip-five-thousand-failures": {
+  "video": "studio/cutaway/stories/five-thousand-failures.mp4",
+  "cover": "assets/covers/five-thousand-failures.jpg",
+  "title": "He Failed 5,126 Times. Then It Worked",
   "youtube": true,
-  "playlist": "Crypto & Money Explained",
-  "linkedin": false,
+  "playlist": "Build a Business",
+  "linkedin": true,
   "facebook": false,
-  "reel_caption": "Hold stablecoins like USDC or USDT? Every coin is falling and yours isn't moving. Is it safe?\n\nWhat is it? A stablecoin. One coin should always be worth one dollar.\n\nHas one ever slipped? Yes. In March 2023, USDC fell to about 87 cents in one weekend. $3.3 billion of the money behind it was stuck in a bank that had just failed. It recovered once that money was available again.\n\nWhat should you ask? What's behind it? Who checks it? Can I swap it back today?\n\nA past recovery doesn't promise the next one. Education, not financial advice. Save the three questions.\n\nCash or stablecoins: which would you trust in a storm?\n\nFollow for the next story, and send this to one friend who holds stablecoins.\n\nAI-made animation and voice.\n\n#Stablecoins #Crypto #USDC #MoneyLessons #Investing",
-  "li_text": "Hold stablecoins like USDC or USDT? Every coin is falling and yours isn't moving. Is it safe?\n\nWhat is it? A stablecoin. One coin should always be worth one dollar.\n\nHas one ever slipped? Yes. In March 2023, USDC fell to about 87 cents in one weekend. $3.3 billion of the money behind it was stuck in a bank that had just failed. It recovered once that money was available again.\n\nWhat should you ask? What's behind it? Who checks it? Can I swap it back today?\n\nA past recovery doesn't promise the next one. Education, not financial advice. Save the three questions.\n\nCash or stablecoins: which would you trust in a storm?\n\nFollow for the next story, and send this to one friend who holds stablecoins.\n\nAI-made animation and voice.\n\n#Stablecoins #Crypto #USDC #MoneyLessons #Investing",
-  "at": "10:00",
-  "approved": true
- },
- "liclip-he-has-been-here-before": {
-  "video": "studio/explainers/he-has-been-here-before/he-has-been-here-before.mp4",
-  "cover": "assets/covers/he-has-been-here-before.jpg",
-  "title": "Bitcoin Crash History: He Has Fallen Off This Cliff Before",
-  "youtube": true,
-  "playlist": "Crypto & Money Explained",
-  "linkedin": false,
-  "facebook": false,
-  "reel_caption": "Holding Bitcoin through a crash? It has been at the bottom of this cliff before.\n\nHow bad were past Bitcoin crashes? From December 2017 it fell 83% in about a year. From November 2021 it fell 74%.\n\nHow long did it take to come back? After those two bottoms, about 24 months and 16 months to reach a new high.\n\nWhere is it now? By 5 December 2026 it was down about 67% from its October 2025 high.\n\nTwo comebacks are not a rule. A new high may take far longer, or never come. Education, not financial advice.\n\nBig crash: do you freeze or do you plan?\n\nFollow for the next story, and send this to the friend who only checks on green days.\n\nAI-made animation and voice.\n\n#Bitcoin #BitcoinCrash #Crypto #Investing #MoneyLessons",
-  "li_text": "Holding Bitcoin through a crash? It has been at the bottom of this cliff before.\n\nHow bad were past Bitcoin crashes? From December 2017 it fell 83% in about a year. From November 2021 it fell 74%.\n\nHow long did it take to come back? After those two bottoms, about 24 months and 16 months to reach a new high.\n\nWhere is it now? By 5 December 2026 it was down about 67% from its October 2025 high.\n\nTwo comebacks are not a rule. A new high may take far longer, or never come. Education, not financial advice.\n\nBig crash: do you freeze or do you plan?\n\nFollow for the next story, and send this to the friend who only checks on green days.\n\nAI-made animation and voice.\n\n#Bitcoin #BitcoinCrash #Crypto #Investing #MoneyLessons",
+  "reel_caption": "He failed 5,126 times. Then it worked.\n\nIt took James Dyson about five years and, by his count, 5,127 prototypes to get his vacuum cleaner right. Then the big makers said no.\n\nHe didn't repeat himself 5,000 times. He changed one thing each time and wrote it down.\n\nWhat's the one thing you'll change tomorrow?\n\nFollow for the next one, and send this to someone on version nine.\n\nAnimated in code, AI voice.\n\n#JamesDyson #Startup #Entrepreneur #NeverGiveUp #Business",
+  "li_text": "He failed 5,126 times. Then it worked.\n\nIt took James Dyson about five years and, by his count, 5,127 prototypes to get his vacuum cleaner right. Then the big makers said no.\n\nHe didn't repeat himself 5,000 times. He changed one thing each time and wrote it down.\n\nWhat's the one thing you'll change tomorrow?\n\nFollow for the next one, and send this to someone on version nine.\n\nAnimated in code, AI voice.\n\n#JamesDyson #Startup #Entrepreneur #NeverGiveUp #Business",
   "at": "13:00",
   "approved": true
  }

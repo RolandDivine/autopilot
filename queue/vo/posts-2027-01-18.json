@@ -1,1 +1,15 @@
-{}
+{
+ "liclip-the-new-intern": {
+  "video": "studio/cutaway/stories/the-new-intern.mp4",
+  "cover": "assets/covers/the-new-intern.jpg",
+  "title": "What Is an AI Agent? Give It One Key, Not All of Them",
+  "youtube": true,
+  "playlist": "AI Explained",
+  "linkedin": true,
+  "facebook": false,
+  "reel_caption": "What is an AI agent? A worker you give keys to.\n\nA chatbot talks. An agent does things: it can read your email, move files and spend money. A hidden instruction inside an email can trick it.\n\nStart with one key and one room. Let it write the email, but you press send.\n\nWhich key would you never hand over?\n\nFollow for the next one, and send this to someone who just switched on an agent.\n\nAnimated in code, AI voice.\n\n#AI #AIAgents #CyberSecurity #TechExplained #FutureOfWork",
+  "li_text": "What is an AI agent? A worker you give keys to.\n\nA chatbot talks. An agent does things: it can read your email, move files and spend money. A hidden instruction inside an email can trick it.\n\nStart with one key and one room. Let it write the email, but you press send.\n\nWhich key would you never hand over?\n\nFollow for the next one, and send this to someone who just switched on an agent.\n\nAnimated in code, AI voice.\n\n#AI #AIAgents #CyberSecurity #TechExplained #FutureOfWork",
+  "at": "13:00",
+  "approved": true
+ }
+}

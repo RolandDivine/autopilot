@@ -13,3 +13,10 @@ How it holds attention
 Ours: different subject, different palette per topic, lime highlight, no real logos or faked signs, Follow line at the end.
 
 Build: Blender (pip install bpy) + Cycles. scene_test.py is an original test scene. Speed on 2 cores: about 22 s a frame at 720x1280, 12 samples. A 45 s film at 24 fps is about 1,080 frames, so roughly 3-4 hours at 540x960 (then upscale) or 6-7 hours at 720x1280. Send a low-quality preview before the long render.
+
+## Finished film 1: ONE CALL (29 Dec 2026), `one-call/`
+A road with 80 street lamps, one per year of life; you at 7, you now, you at 80 on a glowing string phone. Posts 31 Dec 13:00 UTC. Reusable: toy characters (kid, you, old) in world.py, lip movement from the voice, camera list `SH`, captions in post.js, score in sound.py.
+- Voices: Fish voice design (free) -> private voices "GEN12 Cartoon Kid" and "GEN12 Eighty", read by Drama 3 with acting directions in [brackets]. Pick the model again on every page load.
+- Speed: about 9-14 s a frame at 540x960, 10 samples, 2 cores. Held shots are drawn on twos (12 a second), camera moves and the first 3 s at 24: 926 frames, about 3 hours. Look at the first frame at full size before the long render.
+- Instagram comments and DMs are NOT readable by the app (keyword replies have never sent one). Never promise "comment X and get Y"; use a link in the bio.
+- The free planner stays free (Roland, 29 Dec): free/2027-planner.pdf.

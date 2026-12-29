@@ -1,6 +1,8 @@
 # ONE A DAY (Roland, 29 Dec 2026): this replaces every older note about four a day
 "I don't think posting 4 every day... let one be perfectly good." One video a day at 13:00 UTC (2pm Lagos). Finished videos are lined up one a day in queue/vo to mid-February; a stronger new video takes the next slot and pushes the rest back. Alternate two styles: cutaway (studio/cutaway) and 3D world (studio/world3d). Do not refill to four.
 
+## STATUS (29 Dec 2026, daily check): 53 days of finished, approved videos queued (30 Dec to 20 Feb, no gaps). Tomorrow (Part 2, $8,000): title, first caption line and hashtags sharpened for "lost money on memecoins" / revenge-trading searches; no time-sensitive facts in it. Old Dec-7 post/videos runs still sit 'queued' on GitHub (not checkout-stuck in_progress, left alone).
+
 # Nightly build (runs in Roland's Claude conversation at 7:10 PM Lagos)
 
 Platforms: LinkedIn (RolandDivine2) and Instagram (@defi_ring_master) both post automatically from the queue (`instagram_autopost` is true). X is off: always set `"x": {"enabled": false}`. Never post anything directly.

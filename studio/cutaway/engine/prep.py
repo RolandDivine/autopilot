@@ -1,5 +1,5 @@
 import json,re,difflib,os,subprocess
-A='/home/claude/autopilot/studio/scripts/';B=json.load(open(A+'batch-2027-01-04.json'));n=lambda s:re.sub('[^a-z0-9]','',s.lower())
+A='/home/claude/autopilot/studio/scripts/';B=json.load(open(A+(os.environ.get('B') or 'batch-2027-01-04.json')));n=lambda s:re.sub('[^a-z0-9]','',s.lower())
 os.makedirs('w',exist_ok=True)
 for b in B:
     w=json.load(open(A+'voice/'+b['slug']+'.json'));s=b['script'].split();r=[n(x) for x in s];h=[n(x[2]) for x in w];t=[None]*len(s)

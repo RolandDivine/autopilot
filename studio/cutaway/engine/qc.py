@@ -1,7 +1,7 @@
 import json,re,subprocess,sys,difflib,soundfile as sf,cv2,numpy as np,os
 from faster_whisper import WhisperModel
 m=WhisperModel('small.en',compute_type='int8',cpu_threads=1);n=lambda s:re.sub('[^a-z0-9]','',s.lower())
-B={b['slug']:b for b in json.load(open('/home/claude/autopilot/studio/scripts/batch-2027-01-04.json'))}
+B={b['slug']:b for b in json.load(open('/home/claude/autopilot/studio/scripts/'+(os.environ.get('B') or 'batch-2027-01-04.json')))}
 for s in sys.argv[1:]:
     v=f'out/{s}.mp4';subprocess.run(['ffmpeg','-y','-v','error','-i',v,'-ar','16000','-ac','1','/tmp/z.wav']);x,_=sf.read('/tmp/z.wav',dtype='float32');t=' '.join(z.text for z in m.transcribe(x)[0])
     r=difflib.SequenceMatcher(None,[n(q) for q in B[s]['script'].split()],[n(q) for q in t.split()],autojunk=False).ratio()

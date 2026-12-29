@@ -26,3 +26,6 @@
 `studio/cutaway/engine`: `props.js` = 80 drawn props, `cut.js` = rooms, people, camera, labels, captions, cover, `score.py` = music and sound that follow the story (needs orchestra.py + the VSCO clone), `stories.js`/`s2.js`/`s3.js` = the 27 stories of 4-10 January as examples.
 Story: shell (house, tower, phone, head, castle, box, book, card, theatre, shop, stadium), cast, 6-9 rooms with props and people, shots [phrase, room, zoom, x, y, LABEL, LABEL2], nums, mood, cover. Timing comes from phrases copied word for word from the script.
 Steps: voice mp3 + word json in studio/scripts/voice -> prep.py -> `bash sheets.sh name slug` (LOOK at the sheet) -> `./one.sh slug` -> `python3 qc.py slug` (words, loudness, frozen or dark parts).
+
+## Live balance counter (29 Dec 2026)
+For money stories, add `hud` to the story: a counter that stays on screen and changes with the voice (`v` for one number, `two:[in,out]` for two, `bad:1` for red, `hide:1` to clear). Example: `engine/s4.js` (i-made-8000-and-lost-it). Open on the biggest picture of the story, never an empty room.

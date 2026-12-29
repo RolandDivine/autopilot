@@ -2,7 +2,7 @@
 and these are unreleased episodes. Video and thumbnail bytes never pass through GitHub; the job only opens an
 upload address, which goes back encrypted.
 
-Ops: start_upload, start_thumbnail, videos, channel, playlist, update_video, comment, update_channel.
+Ops: start_upload, start_thumbnail, videos, channel, playlist, update_video, comment, update_channel, analytics (read-only).
 """
 import os
 import sys
@@ -82,6 +82,15 @@ def run(c, o):
         ch = c.api("GET", "channels", {"part": "brandingSettings", "mine": "true"})["items"][0]
         bc = {**ch["brandingSettings"].get("channel", {}), **{k: o[k] for k in ("description", "keywords", "country") if k in o}}
         return c.api("PUT", "channels", {"part": "brandingSettings"}, {"id": ch["id"], "brandingSettings": {"channel": bc}})
+    if op == "analytics":  # read-only watch-time reports for this channel; each query fails on its own
+        res = {}
+        for name, q in o["queries"].items():
+            try:
+                r = c.api("GET", "reports", {"ids": "channel==MINE", **q}, base="https://youtubeanalytics.googleapis.com/v2")
+                res[name] = {"cols": [h["name"] for h in r.get("columnHeaders", [])], "rows": r.get("rows", [])}
+            except Exception as e:
+                res[name] = {"error": str(e)[:300]}
+        return res
     raise ValueError("unknown op")
 
 

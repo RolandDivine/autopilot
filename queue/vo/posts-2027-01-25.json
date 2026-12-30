@@ -1,16 +1,30 @@
 {
- "liclip-film-last-minute": {
-  "video": "studio/film/last-minute/last-minute.mp4",
-  "cover": "assets/covers/last-minute.jpg",
-  "title": "This Heart Has 60 Seconds | LAST MINUTE",
+ "liclip-the-sweetest-stranger": {
+  "video": "studio/cutaway/stories/the-sweetest-stranger.mp4",
+  "cover": "assets/covers/the-sweetest-stranger.jpg",
+  "title": "The Romance Crypto Scam: He Never Asked for Money",
   "youtube": true,
-  "playlist": "60-Second Films",
+  "playlist": "Crypto & Money Explained",
   "linkedin": false,
   "facebook": false,
-  "reel_caption": "This heart has 60 seconds.\n\nOne courier. One bridge. And the storm got there first.\n\nLAST MINUTE is an original one-minute animated film. The car is a 2040 concept: electric, solar roof, and four lift fans that slide out when the road runs out.\n\nWould you have jumped? 👇\n\nShare this with the friend who always arrives at the last minute.\nLike it, and follow or subscribe for the next film.\n\nAI-made animation, music and voice. Nothing here is real, including the traffic laws.\n\n#60SecondFilm #Animation #ShortFilm #FlyingCar #ActionFilm",
-  "li_text": "",
+  "reel_caption": "The romance crypto scam: he never asked her for money.\n\nHe showed her where he was \"investing\" and let her take a little out, so it felt real. Americans reported $7.2 billion lost to crypto investment fraud in 2025, the FBI says.\n\nIf someone you've never met shows you an investment, stop and tell someone out loud. It isn't stupidity. It's a trap built for lonely moments.\n\nWould you spot it by week one or month three?\n\nLike it, follow or subscribe for the next one, and share this with someone who lives alone.\n\nAnimated in code, AI voice.\n\n#CryptoScam #RomanceScam #ScamAlert #OnlineSafety #Crypto",
+  "li_text": "The romance crypto scam: he never asked her for money.\n\nHe showed her where he was \"investing\" and let her take a little out, so it felt real. Americans reported $7.2 billion lost to crypto investment fraud in 2025, the FBI says.\n\nIf someone you've never met shows you an investment, stop and tell someone out loud. It isn't stupidity. It's a trap built for lonely moments.\n\nWould you spot it by week one or month three?\n\nFollow for the next one, and send this to someone who lives alone.\n\nAnimated in code, AI voice.\n\n#CryptoScam #RomanceScam #ScamAlert #OnlineSafety #Crypto",
+  "at": "13:00",
+  "approved": true,
+  "x_text": "The most dangerous scammer never asks you for money.\n\nThey show you where they \"invest\" and let you withdraw a little, so it feels real. Victims aren't stupid. They were targeted when they were lonely.\n\nTalking about it out loud protects people."
+ },
+ "liclip-the-new-intern": {
+  "video": "studio/cutaway/stories/the-new-intern.mp4",
+  "cover": "assets/covers/the-new-intern.jpg",
+  "title": "What Is an AI Agent? Give It One Key, Not All of Them",
+  "youtube": true,
+  "playlist": "AI Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "What is an AI agent? A worker you give keys to.\n\nA chatbot talks. An agent does things: it can read your email, move files and spend money. A hidden instruction inside an email can trick it.\n\nStart with one key and one room. Let it write the email, but you press send.\n\nWhich key would you never hand over?\n\nLike it, follow or subscribe for the next one, and share this with someone who just switched on an agent.\n\nAnimated in code, AI voice.\n\n#AI #AIAgents #CyberSecurity #TechExplained #FutureOfWork",
+  "li_text": "What is an AI agent? A worker you give keys to.\n\nA chatbot talks. An agent does things: it can read your email, move files and spend money. A hidden instruction inside an email can trick it.\n\nStart with one key and one room. Let it write the email, but you press send.\n\nWhich key would you never hand over?\n\nFollow for the next one, and send this to someone who just switched on an agent.\n\nAnimated in code, AI voice.\n\n#AI #AIAgents #CyberSecurity #TechExplained #FutureOfWork",
   "at": "19:00",
   "approved": true,
-  "x_text": "One minute is enough for a story, if something is at stake.\n\nOne courier. One bridge. A storm that got there first. This film was made with AI, but the tool doesn't make you care.\n\nStart with the stakes. I build in public. Follow along."
+  "x_text": "A chatbot can give you a wrong answer. An AI agent can take a wrong action.\n\nSo treat it like a new worker: one key, one room, and a human who presses send.\n\nAccess should be earned. I build and teach this in public. Follow along."
  }
 }

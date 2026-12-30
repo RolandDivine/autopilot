@@ -10,3 +10,5 @@ Film 1: LAST MINUTE (donor heart, 60-second clock, collapsing bridge, 2040 flyin
   EXR; `meta` step saves camera/car matrices; post.py (fog, bloom, spray, rain, grain, clock, captions) ; sound.py (all synthesised).
 - About 12 s a frame at 540x960, so 4 to 5 hours. render.py skips finished frames. Send a preview first: 270x480, `e2` step, ~35 min.
 - Keep use_persistent_data off for shots whose lights are keyed: lights that start dark stay dark.
+
+Film 2: CAR BUILD (40 s). build.py -> buildpost.py -> buildscore.py (original score, real recorded instruments, 120 bpm). Replaces the synth track in buildsound.py.

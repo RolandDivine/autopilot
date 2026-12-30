@@ -1,0 +1,22 @@
+{
+ "title": "seven-1",
+ "kind": "new year",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "You don't need a big idea this year.\n\nYou need one small problem, seven days and one person willing to try it.",
+    "media": [
+     "media/xseven-1.png",
+     "media/xseven-2.png",
+     "media/xseven-3.png",
+     "media/xseven-4.png"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

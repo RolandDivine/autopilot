@@ -1,0 +1,16 @@
+{
+ "title": "Evidence",
+ "kind": "new year",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "You got here with less sleep, less money and less help than you planned for.\n\nDon't call that failure. Call it evidence of what you can do on a bad year."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

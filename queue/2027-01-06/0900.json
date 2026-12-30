@@ -1,0 +1,16 @@
+{
+ "title": "AI video",
+ "kind": "ai video",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "AI can make your video in minutes.\n\nIt can't decide what you want to say.\n\nThat's why so many AI videos look expensive and feel empty. Write the story first."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

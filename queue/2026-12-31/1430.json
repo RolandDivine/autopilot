@@ -1,0 +1,22 @@
+{
+ "title": "cancel-1",
+ "kind": "new year",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Your 2027 plan is missing a page: what you will stop.\n\nThree things to cancel before midnight.",
+    "media": [
+     "media/cancel-1.png",
+     "media/cancel-2.png",
+     "media/cancel-3.png",
+     "media/cancel-4.png"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

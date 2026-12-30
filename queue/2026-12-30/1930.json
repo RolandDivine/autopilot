@@ -1,0 +1,16 @@
+{
+ "title": "Fix the thing that broke the goals",
+ "kind": "new year",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Everybody is writing goals this week.\n\nTry this first: write down the one thing that kept breaking your goals in 2026.\n\nFix that, and half the list fixes itself."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

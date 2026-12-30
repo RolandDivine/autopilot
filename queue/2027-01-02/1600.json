@@ -1,0 +1,13 @@
+{
+ "title": "What I look at first in a company using AI",
+ "kind": "consulting",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "If you hired me to help with AI, I wouldn't start with the AI.\n\nI'd ask for a list of the ten tasks your team hates most.\n\nThen I'd put three questions next to each one.\n\nHow many hours does it take in a normal week?\nWhat happens if it's done slightly wrong?\nWho checks it today?\n\nThe tasks that take long, hurt little when they're wrong and already have someone checking them are where I'd begin. Summaries, first drafts, sorting, follow-ups.\n\nThe ones that can hurt a customer, move money or damage trust stay with a person for now. AI can prepare them. It shouldn't finish them.\n\nMost companies do this backwards. They buy a tool, then look for a problem it might fit. Three months later there's a subscription and no change.\n\nYou can do this exercise with your team on Monday, without me. It takes about an hour and costs nothing.\n\nIf you'd like a second pair of eyes on your list, write to me at rolanddivine15@gmail.com. I consult on AI and product, and I speak on this at events.\n\nShare this with the person in your company who keeps saying \"we should do something with AI\".",
+  "media": "media/li-1600.png"
+ }
+}

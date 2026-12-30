@@ -39,12 +39,17 @@ def run(c, o):
         return start(c, "thumbnails/set", {"videoId": o["id"]}, None, o.get("mime", "image/png"), o["size"])
     if op == "videos":
         ch = c.api("GET", "channels", {"part": "contentDetails", "mine": "true"})["items"][0]
-        ids = [i["contentDetails"]["videoId"] for i in c.api("GET", "playlistItems", {
-            "part": "contentDetails", "maxResults": 50,
-            "playlistId": ch["contentDetails"]["relatedPlaylists"]["uploads"]}).get("items", [])]
-        if not ids:
-            return []
-        return c.api("GET", "videos", {"part": "snippet,status,statistics,processingDetails", "id": ",".join(ids)})["items"]
+        up, ids, tok = ch["contentDetails"]["relatedPlaylists"]["uploads"], [], None
+        for _ in range(20):  # every page, not just the newest 50
+            r = c.api("GET", "playlistItems", {"part": "contentDetails", "maxResults": 50, "playlistId": up, **({"pageToken": tok} if tok else {})})
+            ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+            tok = r.get("nextPageToken")
+            if not tok:
+                break
+        out = []
+        for i in range(0, len(ids), 50):
+            out += c.api("GET", "videos", {"part": "snippet,status,statistics,processingDetails", "id": ",".join(ids[i:i + 50])})["items"]
+        return out
     if op == "channel":
         return c.api("GET", "channels", {"part": "id,snippet,statistics,brandingSettings,status", "mine": "true"})["items"][0]
     if op == "playlist":  # makes the playlist if it isn't there, then adds the videos in order

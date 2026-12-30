@@ -1,5 +1,69 @@
 [
  {
+  "created_at": "2026-12-30T21:03:03.000Z",
+  "edit_history_tweet_ids": [
+   "2138380367648194986"
+  ],
+  "id": "2138380367648194986",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 30,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "text": "\"The boss was on the call\" is no longer proof of anything.\n\nIn 2024, a finance worker at Arup sent about $25 million after a video meeting where everyone else was a deepfake.\n\nBig payments need a second check on a different channel. https://t.co/1qPo7CaLoZ"
+ },
+ {
+  "created_at": "2026-12-30T20:01:05.000Z",
+  "edit_history_tweet_ids": [
+   "2138364775289721080"
+  ],
+  "id": "2138364775289721080",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 7,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "text": "A year of waiting and a year of learning take the same twelve months.\n\nOnly one leaves you with a skill."
+ },
+ {
+  "created_at": "2026-12-30T18:32:31.000Z",
+  "edit_history_tweet_ids": [
+   "2138342486481272900"
+  ],
+  "id": "2138342486481272900",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 15,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "text": "Everybody is writing goals this week.\n\nTry this first: write down the one thing that kept breaking your goals in 2026.\n\nFix that, and half the list fixes itself."
+ },
+ {
+  "created_at": "2026-12-30T16:02:05.000Z",
+  "edit_history_tweet_ids": [
+   "2138304628915929502"
+  ],
+  "id": "2138304628915929502",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 13,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "text": "Make the habit so small that a bad day can't kill it.\n\nTen minutes. One page. One call."
+ },
+ {
   "created_at": "2026-12-30T14:02:33.000Z",
   "edit_history_tweet_ids": [
    "2138274547266695270"
@@ -7,7 +71,7 @@
   "id": "2138274547266695270",
   "public_metrics": {
    "bookmark_count": 0,
-   "impression_count": 1,
+   "impression_count": 60,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -23,7 +87,7 @@
   "id": "2138260205863612803",
   "public_metrics": {
    "bookmark_count": 0,
-   "impression_count": 11,
+   "impression_count": 67,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -39,7 +103,7 @@
   "id": "2138237684632162402",
   "public_metrics": {
    "bookmark_count": 0,
-   "impression_count": 88,
+   "impression_count": 103,
    "like_count": 1,
    "quote_count": 0,
    "reply_count": 0,
@@ -55,7 +119,7 @@
   "id": "2138233211260190782",
   "public_metrics": {
    "bookmark_count": 0,
-   "impression_count": 58,
+   "impression_count": 86,
    "like_count": 2,
    "quote_count": 0,
    "reply_count": 0,
@@ -71,7 +135,7 @@
   "id": "2138229116919029969",
   "public_metrics": {
    "bookmark_count": 0,
-   "impression_count": 76,
+   "impression_count": 109,
    "like_count": 1,
    "quote_count": 0,
    "reply_count": 0,
@@ -209,191 +273,5 @@
    }
   ],
   "text": "2-minute task: list 3 things you paid for this week. Who stood in the middle each time?\n\nLesson 2 (what a blockchain is) drops Wednesday."
- },
- {
-  "created_at": "2026-10-12T12:01:31.000Z",
-  "edit_history_tweet_ids": [
-   "2109615444307144913"
-  ],
-  "id": "2109615444307144913",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 0,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109615432495997190",
-    "type": "replied_to"
-   }
-  ],
-  "text": "That's why crypto exists:\n\n→ value without a middleman\n→ supply rules anyone can check\n→ open to anyone with internet\n\nIt is not risk-free. Prices swing hard. We'll cover risk properly."
- },
- {
-  "created_at": "2026-10-12T12:01:28.000Z",
-  "edit_history_tweet_ids": [
-   "2109615432495997190"
-  ],
-  "id": "2109615432495997190",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 5,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109615420735099084",
-    "type": "replied_to"
-   }
-  ],
-  "text": "In 2008, someone called Satoshi Nakamoto published a 9-page paper: \"Bitcoin: A Peer-to-Peer Electronic Cash System.\"\n\nThe idea: send value person to person, with no bank in the middle."
- },
- {
-  "created_at": "2026-10-12T12:01:25.000Z",
-  "edit_history_tweet_ids": [
-   "2109615420735099084"
-  ],
-  "id": "2109615420735099084",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 2,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109615408911360120",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Most of your money runs through middlemen: your bank, the central bank, the government.\n\nThey keep it working. They can also print more, delay a transfer or freeze an account."
- },
- {
-  "created_at": "2026-10-12T12:01:22.000Z",
-  "edit_history_tweet_ids": [
-   "2109615408911360120"
-  ],
-  "id": "2109615408911360120",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 9,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109615396282388780",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Money does 3 jobs:\n\n→ pay for things\n→ keep value over time\n→ put a price on things\n\nWhen money stops doing one of these well, people go looking for alternatives."
- },
- {
-  "created_at": "2026-10-12T12:01:19.000Z",
-  "edit_history_tweet_ids": [
-   "2109615396282388780"
-  ],
-  "id": "2109615396282388780",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 18,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Starting something today: crypto from zero.\n\n100 short lessons. No jargon. No \"buy this.\"\n\nLesson 1 isn't about crypto at all. It's about money."
- },
- {
-  "created_at": "2026-10-12T08:48:33.000Z",
-  "edit_history_tweet_ids": [
-   "2109566883720749537"
-  ],
-  "id": "2109566883720749537",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 47,
-   "like_count": 2,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "The prediction market industry now hinges on one word.\n\nSwap → CFTC, one federal rulebook.\nBet → state gambling law, 50 rulebooks.\n\nLast week the NFL told the Supreme Court \"bet.\" The CFTC proposed \"swap.\" Kalshi responds Nov 9."
- },
- {
-  "created_at": "2026-09-16T14:01:50.000Z",
-  "edit_history_tweet_ids": [
-   "2100223639673074105"
-  ],
-  "id": "2100223639673074105",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 8,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2100223638427386042",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Don’t just consume information. Evaluate it. What is the source? What is the evidence? What decision should this information actually change?"
- },
- {
-  "created_at": "2026-09-16T14:01:50.000Z",
-  "edit_history_tweet_ids": [
-   "2100223638427386042"
-  ],
-  "id": "2100223638427386042",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 16,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "We live in an economy where attention moves faster than verification. The ability to separate signal from noise is now an economic skill."
- },
- {
-  "created_at": "2026-09-16T09:01:38.000Z",
-  "edit_history_tweet_ids": [
-   "2100148092385337433"
-  ],
-  "id": "2100148092385337433",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 6,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2100148091085115653",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Knowledge matters when it changes decisions. Ask: what is inflation doing to my cash, my debt, my investments and my future purchasing power?"
  }
 ]

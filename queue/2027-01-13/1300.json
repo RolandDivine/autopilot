@@ -1,0 +1,32 @@
+{
+ "title": "What it is, in plain words",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "\"So what are you actually building?\"\n\nFair question. Here is Klærus in plain words.\n\nYou look at a crypto price. You have an opinion: in the next few minutes or hours it will go up, or it will go down.\n\nYou choose a side, an amount and a length of time. Before you press anything, the app shows you what could happen. The chart draws where the trade would end and where it would pay in full, and you see the most you can lose.\n\nThen you decide. Sometimes the right decision is to close it and go for a walk.\n\nToday it is a demo. It uses live prices and play money, so nobody can win or lose real money on it.\n\nIt won't make anyone a better guesser. I can't promise that and I wouldn't trust anyone who does. What I want is that nobody presses a button without knowing what they are saying yes to.\n\nIf you had to explain your own project to a stranger in five sentences, what would you say?",
+  "media": "media/klaerus.pdf",
+  "media_title": "What are you actually building?"
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "What am I actually building? Klærus, in plain words: you have a view on a crypto price, and before you press anything, you see what could happen.\n\nToday it's a demo with play money.\n\nCan you explain your own project in five sentences?\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+  "media": [
+   "ig/1300-1.jpg",
+   "ig/1300-2.jpg",
+   "ig/1300-3.jpg",
+   "ig/1300-4.jpg",
+   "ig/1300-5.jpg"
+  ],
+  "alt": [
+   "What it is, in plain words, slide 1",
+   "What it is, in plain words, slide 2",
+   "What it is, in plain words, slide 3",
+   "What it is, in plain words, slide 4",
+   "What it is, in plain words, slide 5"
+  ]
+ }
+}

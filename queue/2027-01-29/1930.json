@@ -1,0 +1,20 @@
+{
+ "title": "Day 11: prepare for a crowd",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "One person using your app is easy. A crowd is different.\n\n29 December: we simulated a crowd, found what slowed it down and fixed it.\n\nIf ten times more people came to you on Monday, what would break first?",
+    "media": [
+     "ig/1300-1.jpg",
+     "ig/1300-3.jpg"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

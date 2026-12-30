@@ -1,0 +1,32 @@
+{
+ "title": "Before the code",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "Before I show you what I'm building, you should know we didn't start with code.\n\nWe started by watching how people trade crypto today.\n\nMost apps show you a price and a button. They leave you to work out what the trade could mean for you. How much could you lose? What would a good result look like? You often find out afterwards.\n\nWe wanted to turn that around. Show the possible outcomes first. Then let the person decide.\n\nThat one idea shaped everything that came after it.\n\nThe project is called Klærus. It's a web app I'm building with a small team, and today it is a demo that runs on play money. The code reached GitHub on 3 September 2026, and it has taken 11 build days since then to get to the version we have now.\n\nOver the next three weeks I'll walk you through those days. What we fixed, what we threw away, and what we got wrong before we got it right.\n\nNo launch date and no big promises. Only the work.\n\nWhat is the most confusing thing about trading apps for you?",
+  "media": "media/klaerus.pdf",
+  "media_title": "We didn't start with code."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "I'm building something with a small team, and it didn't start with code.\n\nWe wanted a trading app that shows you the possible outcomes before you press the button. It's called Klærus.\n\nWhat confuses you most about trading apps?\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+  "media": [
+   "ig/1300-1.jpg",
+   "ig/1300-2.jpg",
+   "ig/1300-3.jpg",
+   "ig/1300-4.jpg",
+   "ig/1300-5.jpg"
+  ],
+  "alt": [
+   "Before the code, slide 1",
+   "Before the code, slide 2",
+   "Before the code, slide 3",
+   "Before the code, slide 4",
+   "Before the code, slide 5"
+  ]
+ }
+}

@@ -97,4 +97,4 @@ rooms:[{items:[['p',340,'him','hug'],['p',600,'wife','hug',{fl:-1}],['photo',850
 shots:[[0,0,1.05,500,470],["After he's gone",1,1.02,500,460],['Everything he saved',2,1.0,480,450],['The vault',2,1.25,620,440,"IT DOESN'T","CARE"],["There's no manager",3,1.05,500,460],['Analysts at',4,1.0,500,480],['So write a',5,1.0,480,470,'WRITE A','LETTER'],['Then ask a',6,1.02,480,460],['Never put',6,1.2,500,460],['You protected',7,1.02,480,460]],
 nums:[{a:'three point seven',z:'Some of that',to:3.7,dp:1,post:'M BTC',sub:'could be lost for good'}],
 mood:[[0,'warm'],["After he's gone",'dark'],['So write a','light'],['You protected','warm']],snd:[["doesn't care",'slam']],send:"THE PERSON YOU'D|LEAVE IT TO",end:7,cover:['HE DIED WITH','THE PASSWORD','TELL YOUR FAMILY',2,"doesn't care"],key:-1,bpm:82};
-for(const f of['./s2.js','./s3.js','./s4.js'])if(require('fs').existsSync(__dirname+'/'+f))Object.assign(X,require(f));
+for(const f of['./s2.js','./s3.js','./s4.js','./s5.js'])if(require('fs').existsSync(__dirname+'/'+f))Object.assign(X,require(f));

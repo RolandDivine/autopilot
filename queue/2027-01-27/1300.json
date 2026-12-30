@@ -1,0 +1,32 @@
+{
+ "title": "Day 9: the screen must be true",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "If the screen says it, the app has to do it.\n\n10 October 2026, build day nine of Klærus.\n\nThe product had changed since September. Some of the figures people could see on the screen had not caught up. Nobody had lied. We had just moved faster than our own words.\n\nSo we stopped and went through them, one by one, and brought them up to date.\n\nA beautiful design can't save a wrong number. It makes it worse, because people believe beautiful things.\n\nThis happens in every business. The menu still shows the old price. The website still says \"24 hour support\". The brochure still promises something nobody remembers agreeing to.\n\nTake twenty minutes this week and read your own public words as if you were a customer. Every number, every promise. Then fix the first one that isn't true any more.\n\nWhen did an app or a company last show you something that wasn't true?",
+  "media": "media/klaerus.pdf",
+  "media_title": "If the screen says it, the app has to do it."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "If the screen says it, the app has to do it. A beautiful design can't save a wrong number.\n\nBuild day nine, 10 October 2026.\n\nWhen did an app last show you something that wasn't true?\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+  "media": [
+   "ig/1300-1.jpg",
+   "ig/1300-2.jpg",
+   "ig/1300-3.jpg",
+   "ig/1300-4.jpg",
+   "ig/1300-5.jpg"
+  ],
+  "alt": [
+   "Day 9: the screen must be true, slide 1",
+   "Day 9: the screen must be true, slide 2",
+   "Day 9: the screen must be true, slide 3",
+   "Day 9: the screen must be true, slide 4",
+   "Day 9: the screen must be true, slide 5"
+  ]
+ }
+}

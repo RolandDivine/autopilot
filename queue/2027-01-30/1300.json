@@ -1,0 +1,32 @@
+{
+ "title": "Eleven days, eleven lessons",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "Eleven build days, spread over just under four months. Here is what they taught us, one line each.\n\n1. Fix the small annoying thing first.\n2. Check your own house before you blame the tools.\n3. Use your own product like a stranger.\n4. If nothing changed, do nothing.\n5. Not every idea ships.\n6. Doubt your own numbers.\n7. Give the truth one home.\n8. Show both outcomes before the decision.\n9. If the screen says it, the app has to do it.\n10. Show it before it's perfect.\n11. Prepare for the crowd before it comes.\n\nNone of these are about trading. You could use them for a shop, a school or a wedding.\n\nKlærus is still a demo that uses play money, and we're still building it. I'll share more when there is something real to share.\n\nThank you for following this so closely. The questions you ask change what we work on.\n\nWhich number do you need most right now?",
+  "media": "media/klaerus.pdf",
+  "media_title": "11 build days. 11 lessons."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "Eleven build days, eleven lessons, and none of them are only about trading.\n\nSave this one. Which number do you need most right now?\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+  "media": [
+   "ig/1300-1.jpg",
+   "ig/1300-2.jpg",
+   "ig/1300-3.jpg",
+   "ig/1300-4.jpg",
+   "ig/1300-5.jpg"
+  ],
+  "alt": [
+   "Eleven days, eleven lessons, slide 1",
+   "Eleven days, eleven lessons, slide 2",
+   "Eleven days, eleven lessons, slide 3",
+   "Eleven days, eleven lessons, slide 4",
+   "Eleven days, eleven lessons, slide 5"
+  ]
+ }
+}

@@ -8,5 +8,21 @@
  "linkedin": {
   "enabled": true,
   "text": "Tell fewer people your goal. Show more people your work.\n\nA goal gets congratulations straight away, before anything has happened. For some of us, that small reward is enough to take the hunger out of it.\n\nWork gets a different kind of reply. \"This part confused me.\" \"Can you make one for my sister?\" It's less sweet and far more useful.\n\nSo keep the big number in your notebook. When someone asks what you're doing this year, show them what you did this week.\n\nIf you have nothing to show yet, that's fine too. Now you know what this afternoon is for.\n\nShare this with someone who has announced the same goal three years running, and laugh about it together. Follow for more."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "Tell fewer people your goal. Show more people your work.\n\nA goal gets congratulations straight away, before anything has happened. For some of us, that small reward is enough to take the hunger out of it.\n\nLike it, save it and follow @defi_ring_master. Share this with someone who has announced the same goal three years running, and laugh about it together.\n\n#discipline #habits #consistency #productivity #selfimprovement",
+  "media": [
+   "ig/1000-1.jpg",
+   "ig/1000-2.jpg",
+   "ig/1000-3.jpg",
+   "ig/1000-4.jpg"
+  ],
+  "alt": [
+   "Post the work, keep the goal, slide 1",
+   "Post the work, keep the goal, slide 2",
+   "Post the work, keep the goal, slide 3",
+   "Post the work, keep the goal, slide 4"
+  ]
  }
 }

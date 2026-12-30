@@ -8,5 +8,21 @@
  "linkedin": {
   "enabled": true,
   "text": "To everyone who read, shared, disagreed or quietly saved something this month: thank you.\n\nYou had many other places to put your attention. You gave some of it to a person who is still building, still learning and still getting things wrong.\n\nI don't take that lightly.\n\nIf one of these posts helped you start, finish or forgive yourself for something, I would love to hear about it. It tells me what to write next, and on some evenings it tells me to keep going.\n\nTomorrow, rest. On Monday we begin again, a little wiser and hopefully with fewer apps.\n\nWho should be here with us in February? Share this with them."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "To everyone who read, shared, disagreed or quietly saved something this month: thank you.\n\nYou had many other places to put your attention. You gave some of it to a person who is still building, still learning and still getting things wrong.\n\nWho should be here with us in February? Share this with them.\n\nLike it, save it and follow @defi_ring_master. Share this with them.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+  "media": [
+   "ig/1900-1.jpg",
+   "ig/1900-2.jpg",
+   "ig/1900-3.jpg",
+   "ig/1900-4.jpg"
+  ],
+  "alt": [
+   "Thank you for January, slide 1",
+   "Thank you for January, slide 2",
+   "Thank you for January, slide 3",
+   "Thank you for January, slide 4"
+  ]
  }
 }

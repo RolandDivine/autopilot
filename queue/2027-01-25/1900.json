@@ -8,5 +8,21 @@
  "linkedin": {
   "enabled": true,
   "text": "There is one in every family and every team.\n\nThey remember the birthdays, notice when somebody goes quiet, send the reminder, book the thing and stay until the end.\n\nNobody thanks them, because everything just seems to work.\n\nIf that is you, this note is yours.\n\nWhat you do is building. You don't get a product at the end, or a photo. You get people who feel held, and a group that didn't fall apart in a hard month. That is rare, and it is worth more than it looks.\n\nNow please let someone do something for you this week. Say yes the first time they offer.\n\nAnd if it isn't you, you know exactly who it is. Tell them tonight."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "There is one in every family and every team.\n\nThey remember the birthdays, notice when somebody goes quiet, send the reminder, book the thing and stay until the end.\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+  "media": [
+   "ig/1900-1.jpg",
+   "ig/1900-2.jpg",
+   "ig/1900-3.jpg",
+   "ig/1900-4.jpg"
+  ],
+  "alt": [
+   "To the one who holds it together, slide 1",
+   "To the one who holds it together, slide 2",
+   "To the one who holds it together, slide 3",
+   "To the one who holds it together, slide 4"
+  ]
  }
 }

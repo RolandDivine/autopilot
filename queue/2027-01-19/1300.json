@@ -1,0 +1,32 @@
+{
+ "title": "How I use AI to build",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "AI makes me faster. It has never told me what to build.\n\nPeople assume that building with AI means typing a wish and getting a product. I wish. Here is how I split the work while building Klærus and my other tools.\n\nMine: the problem, the decision, the standard, the responsibility.\n\nShared: research, drafts, options, testing.\n\nAI's: repeating, checking, sorting, reminding.\n\nThe reason Klærus exists came from my own trading and from people repeating the same complaint. No model handed me that.\n\nAnd when AI gives me something confident and wrong, which happens, it's still my name on the work. So I check it.\n\nWhen people tell me AI only gives them average results, I usually find they have given it the first list and kept the last one for themselves.\n\nTry it this week. Write your own three lists. If \"decide\" has moved into the AI column, bring it home.\n\nIf you want help setting this up for your team, write to me: rolanddivine15@gmail.com\n\nWhat would never leave your first list?",
+  "media": "media/klaerus.pdf",
+  "media_title": "AI makes me faster. It never told me what to build."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "AI makes me faster. It has never told me what to build.\n\nThree lists: what's mine, what's shared, what's AI's.\n\nWhat would never leave your first list?\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+  "media": [
+   "ig/1300-1.jpg",
+   "ig/1300-2.jpg",
+   "ig/1300-3.jpg",
+   "ig/1300-4.jpg",
+   "ig/1300-5.jpg"
+  ],
+  "alt": [
+   "How I use AI to build, slide 1",
+   "How I use AI to build, slide 2",
+   "How I use AI to build, slide 3",
+   "How I use AI to build, slide 4",
+   "How I use AI to build, slide 5"
+  ]
+ }
+}

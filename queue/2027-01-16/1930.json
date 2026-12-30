@@ -1,0 +1,20 @@
+{
+ "title": "Day 3: use your own product",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "The most uncomfortable day of building is the day you use your own product.\n\n5 September: we stopped coding and used Klærus like a stranger would.\n\nThen we fixed what we found, and gave it a dark mode. One change, 33 files.\n\nLight or dark?",
+    "media": [
+     "ig/1300-3.jpg",
+     "ig/1300-4.jpg"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

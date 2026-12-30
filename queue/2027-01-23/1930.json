@@ -1,0 +1,20 @@
+{
+ "title": "Day 7: one source",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "If the same number lives in five places, one day two of them will disagree.\n\n15 September: we gave every number in Klærus one home. Every screen reads from there.\n\nBoring work. Trust is mostly made of it.",
+    "media": [
+     "ig/1300-1.jpg",
+     "ig/1300-2.jpg"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

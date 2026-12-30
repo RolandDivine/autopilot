@@ -1,0 +1,20 @@
+{
+ "title": "Day 10: show it",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "If you wait for perfect, nobody sees it.\n\n14 October: we made a demo with play money and a short tour. It wasn't perfect.\n\nWhatever you're making, build the play money version first.\n\nThe sample chapter. The one day menu. The class of four.",
+    "media": [
+     "ig/1300-1.jpg",
+     "ig/1300-3.jpg"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

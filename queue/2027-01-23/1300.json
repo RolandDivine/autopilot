@@ -1,0 +1,32 @@
+{
+ "title": "Day 7: one source",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "If the same number is written in five places, one day two of them will disagree.\n\nThat was build day seven of Klærus, 15 September 2026.\n\nThe same figure appeared in several parts of the app. Each one was correct, for now. But they were copies, and copies drift. Someone updates one and forgets another, and suddenly your product is arguing with itself in front of a customer.\n\nSo we gave our numbers one home, and every screen reads from there.\n\nIt's boring work. Nobody will clap. But trust is mostly built out of boring work, and it's usually lost over a small contradiction. A price on the poster that is different at the counter. A date in the email that isn't the date on the website.\n\nYou can do this in an afternoon for any business. Choose one place where the truth lives: prices, opening hours, policies. Everything else points to it.\n\nWhere does your business keep its truth?",
+  "media": "media/klaerus.pdf",
+  "media_title": "One number. Five places."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "If the same number is written in five places, one day two of them will disagree.\n\nBuild day seven, 15 September 2026.\n\nWhere does your business keep its truth?\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+  "media": [
+   "ig/1300-1.jpg",
+   "ig/1300-2.jpg",
+   "ig/1300-3.jpg",
+   "ig/1300-4.jpg",
+   "ig/1300-5.jpg"
+  ],
+  "alt": [
+   "Day 7: one source, slide 1",
+   "Day 7: one source, slide 2",
+   "Day 7: one source, slide 3",
+   "Day 7: one source, slide 4",
+   "Day 7: one source, slide 5"
+  ]
+ }
+}

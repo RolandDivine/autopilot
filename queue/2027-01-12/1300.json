@@ -1,0 +1,32 @@
+{
+ "title": "Day 1: the search box",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "The first thing we fixed on Klærus was embarrassingly small.\n\nIt was 3 September 2026, build day one. We had just moved the project to GitHub, so from that day every change has a date.\n\nOn a phone, you had to swipe sideways through 42 markets to find yours. Forty two. If your coin was near the end, you were swiping for a while.\n\nNow you type two letters.\n\nNobody will ever write to thank us for a search box. That's how it should be. You only notice these things when they are missing, and then you close the app.\n\nWhen you build, you want to work on the big, clever part. But people meet the small, annoying part first. If that part wastes their time, they never reach the clever one.\n\nSo we started there.\n\nWhat small thing makes you close an app?",
+  "media": "media/klaerus.pdf",
+  "media_title": "The first fix was embarrassingly small."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "Build day one, 3 September 2026: you had to swipe through 42 markets to find yours. Now you type two letters.\n\nWhat small thing makes you close an app?\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+  "media": [
+   "ig/1300-1.jpg",
+   "ig/1300-2.jpg",
+   "ig/1300-3.jpg",
+   "ig/1300-4.jpg",
+   "ig/1300-5.jpg"
+  ],
+  "alt": [
+   "Day 1: the search box, slide 1",
+   "Day 1: the search box, slide 2",
+   "Day 1: the search box, slide 3",
+   "Day 1: the search box, slide 4",
+   "Day 1: the search box, slide 5"
+  ]
+ }
+}

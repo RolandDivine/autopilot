@@ -1,0 +1,32 @@
+{
+ "title": "Day 4: do less",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "If nothing changed, do nothing.\n\nThat was the whole lesson of build day four on Klærus, 6 September 2026.\n\nOur price screen was redrawing everything, all the time, even the prices that hadn't moved. It was working very hard and achieving very little. You could feel it. The screen looked nervous.\n\nSo we added one question. Is this price the same as before? If yes, leave it alone.\n\nThe screen became calm.\n\nWe also added a switch for light, dark, or \"follow my device\". That last option is my favourite, because it means: get out of the person's way.\n\nI recognise that screen in people too. Checking the numbers every ten minutes. Rewriting a message that was fine. Moving tasks from one list to another. Lots of drawing, nothing new.\n\nSometimes the fix is less work.\n\nWhat could you stop doing this week, and nobody would notice?",
+  "media": "media/klaerus.pdf",
+  "media_title": "If nothing changed, do nothing."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "If nothing changed, do nothing. That was the lesson of build day four, 6 September 2026.\n\nWhat could you stop doing this week, and nobody would notice?\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+  "media": [
+   "ig/1300-1.jpg",
+   "ig/1300-2.jpg",
+   "ig/1300-3.jpg",
+   "ig/1300-4.jpg",
+   "ig/1300-5.jpg"
+  ],
+  "alt": [
+   "Day 4: do less, slide 1",
+   "Day 4: do less, slide 2",
+   "Day 4: do less, slide 3",
+   "Day 4: do less, slide 4",
+   "Day 4: do less, slide 5"
+  ]
+ }
+}

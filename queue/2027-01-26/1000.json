@@ -10,5 +10,21 @@
   "text": "A new app gives you a wonderful evening. You choose colours, make lists, move old tasks into new boxes. It feels like progress.\n\nOn Thursday you have two systems and the same problem.\n\nBefore you download anything, try one week with paper.\n\nOne sheet for the day. Three tasks at the top. Everything else below the line. Cross things out by hand.\n\nIf paper fails, look at why. Did you forget to look at it? Did you write twelve tasks? Did you never start the first one? No app fixes those.\n\nIf paper works, then you know what you need, and you can pick a tool in ten minutes.\n\nI build software for a living and I still believe this. A tool makes a good habit faster. It can't start one.\n\nShare this with someone who has five productivity apps.",
   "media": "media/li-1000.png",
   "media_title": "You don't need another app."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "A new app gives you a wonderful evening. You choose colours, make lists, move old tasks into new boxes. It feels like progress.\n\nLike it, save it and follow @defi_ring_master. Share this with someone who has five productivity apps.\n\n#discipline #habits #consistency #productivity #selfimprovement",
+  "media": [
+   "ig/1000-1.jpg",
+   "ig/1000-2.jpg",
+   "ig/1000-3.jpg",
+   "ig/1000-4.jpg"
+  ],
+  "alt": [
+   "Before you add an app, slide 1",
+   "Before you add an app, slide 2",
+   "Before you add an app, slide 3",
+   "Before you add an app, slide 4"
+  ]
  }
 }

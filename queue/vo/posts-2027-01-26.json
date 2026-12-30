@@ -1,0 +1,30 @@
+{
+ "liclip-seventy-six-fridges": {
+  "video": "studio/cutaway/stories/seventy-six-fridges.mp4",
+  "cover": "assets/covers/seventy-six-fridges.jpg",
+  "title": "He Smashed 76 Fridges to Save the Factory (Haier Story)",
+  "youtube": true,
+  "playlist": "Build a Business",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "He smashed 76 fridges to save the factory.\n\nChina, 1985. A customer returns a broken fridge, and the new boss finds 76 faulty ones in stock. His workers want to buy them cheap. He hands them a sledgehammer. Three years later the factory won a national gold medal for quality. Today it's Haier.\n\nYour standard is what you refuse to let out of the door. What did you let out this week?\n\nLike it, follow or subscribe for the next true story, and share this with someone who still cares about good work.\n\nAnimated in code, AI voice.\n\n#BusinessStory #Leadership #Quality #Entrepreneurship #TrueStory",
+  "li_text": "",
+  "at": "13:00",
+  "approved": true,
+  "x_text": "Selling the faulty fridges cheaply to his own workers would have been kind.\n\nIt would also have taught everyone that faulty was fine.\n\nHe smashed all 76. People believe your standard when they see what it costs you."
+ },
+ "liclip-the-chatbot-that-promised": {
+  "video": "studio/cutaway/stories/the-chatbot-that-promised.mp4",
+  "cover": "assets/covers/the-chatbot-that-promised.jpg",
+  "title": "Air Canada's Chatbot Made a Promise. The Airline Had to Pay",
+  "youtube": true,
+  "playlist": "AI Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "The airline said, don't blame us, blame the chatbot. It was their chatbot.\n\nA grieving passenger was told he could claim a discount after buying his ticket. The airline refused. In February 2024 a Canadian tribunal ordered it to pay him CA$812.02.\n\nIf your bot says it, you said it. Has a chatbot ever told you something wrong?\n\nLike it, follow or subscribe for the next one, and share this with anyone who talks to customer service.\n\nSource: Moffatt v. Air Canada, 2024 BCCRT 149.\n\nAnimated in code, AI voice.\n\n#AI #Chatbot #AirCanada #ConsumerRights #TechExplained",
+  "li_text": "",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "Companies want AI to answer customers. Few have decided who pays when it's wrong.\n\nA tribunal decided for one airline: the company does.\n\nIf your bot says it, you said it. I help teams plan this before it gets expensive."
+ }
+}

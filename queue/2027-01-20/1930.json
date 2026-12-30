@@ -1,0 +1,20 @@
+{
+ "title": "Day 5: the idea that did not ship",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "We built an idea, looked at it honestly, and said no.\n\n7 September: that version never went into the product.\n\n\"It's already made, just put it in\" is how products get worse.\n\nYou paid for the lesson. You don't have to ship it.",
+    "media": [
+     "ig/1300-1.jpg",
+     "ig/1300-2.jpg"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

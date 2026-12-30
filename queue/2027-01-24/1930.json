@@ -1,0 +1,20 @@
+{
+ "title": "What we keep to ourselves",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Building in public doesn't mean showing everything.\n\nLeaving something out is fine. Saying something untrue isn't.\n\nShare the problem, the lesson and the result. Keep the recipe.",
+    "media": [
+     "ig/1300-1.jpg",
+     "ig/1300-2.jpg"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

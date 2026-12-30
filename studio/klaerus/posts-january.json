@@ -1,0 +1,740 @@
+[
+ {
+  "date": "2027-01-11",
+  "title": "Before the code",
+  "label": "THE STORY SO FAR",
+  "li": "Before I show you what I'm building, you should know we didn't start with code.\n\nWe started by watching how people trade crypto today.\n\nMost apps show you a price and a button. They leave you to work out what the trade could mean for you. How much could you lose? What would a good result look like? You often find out afterwards.\n\nWe wanted to turn that around. Show the possible outcomes first. Then let the person decide.\n\nThat one idea shaped everything that came after it.\n\nThe project is called Klærus. It's a web app I'm building with a small team, and today it is a demo that runs on play money. The code reached GitHub on 3 September 2026, and it has taken 11 build days since then to get to the version we have now.\n\nOver the next three weeks I'll walk you through those days. What we fixed, what we threw away, and what we got wrong before we got it right.\n\nNo launch date and no big promises. Only the work.\n\nWhat is the most confusing thing about trading apps for you?",
+  "x": "I've been building something with a small team, and we didn't start with code.\n\nWe started by watching how people trade crypto.\n\nMost apps show you a price. We wanted to show you the possible outcomes first.\n\nIt's called Klærus. Today it's a play-money demo.",
+  "ig": "I'm building something with a small team, and it didn't start with code.\n\nWe wanted a trading app that shows you the possible outcomes before you press the button. It's called Klærus.\n\nWhat confuses you most about trading apps?",
+  "slides": [
+   {
+    "t": "We didn't start with *code*.",
+    "s": "The story behind what I'm building"
+   },
+   {
+    "t": "We watched how people trade.",
+    "s": "Most apps show you a price and a button. They leave you to work out what the trade could mean for you."
+   },
+   {
+    "t": "So we turned it around.\n*Outcomes first.*",
+    "s": "Then let the person decide."
+   },
+   {
+    "t": "This is how it looked on 3 September 2026",
+    "img": [
+     [
+      "first.png",
+      ""
+     ]
+    ],
+    "s": "11 build days later it looks very different. I'll show you all of them."
+   },
+   {
+    "t": "What confuses *you* most about trading apps?",
+    "s": "Tell me. The answers become the next posts."
+   }
+  ]
+ },
+ {
+  "date": "2027-01-12",
+  "title": "Day 1: the search box",
+  "label": "BUILD LOG 01 · 3 SEP 2026",
+  "li": "The first thing we fixed on Klærus was embarrassingly small.\n\nIt was 3 September 2026, build day one. We had just moved the project to GitHub, so from that day every change has a date.\n\nOn a phone, you had to swipe sideways through 42 markets to find yours. Forty two. If your coin was near the end, you were swiping for a while.\n\nNow you type two letters.\n\nNobody will ever write to thank us for a search box. That's how it should be. You only notice these things when they are missing, and then you close the app.\n\nWhen you build, you want to work on the big, clever part. But people meet the small, annoying part first. If that part wastes their time, they never reach the clever one.\n\nSo we started there.\n\nWhat small thing makes you close an app?",
+  "x": "Build day one of Klærus, 3 September.\n\nOn a phone you had to swipe past 42 markets to find yours.\n\nNow you type two letters.\n\nPeople meet the small annoying part of your product before they meet the clever one. Fix that first.",
+  "ig": "Build day one, 3 September 2026: you had to swipe through 42 markets to find yours. Now you type two letters.\n\nWhat small thing makes you close an app?",
+  "slides": [
+   {
+    "t": "The first fix was *embarrassingly* small.",
+    "s": "Build day one of Klærus"
+   },
+   {
+    "t": "Before: swipe through 42 markets",
+    "img": [
+     [
+      "mk1.png",
+      ""
+     ]
+    ],
+    "s": null
+   },
+   {
+    "t": "After: type *two letters*",
+    "img": [
+     [
+      "mk2.png",
+      ""
+     ]
+    ],
+    "s": null
+   },
+   {
+    "t": "People meet the annoying part *first*.",
+    "s": "If it wastes their time, they never reach the clever part."
+   },
+   {
+    "t": "What small thing makes you *close an app*?",
+    "s": null
+   }
+  ],
+  "xi": [
+   2,
+   3
+  ]
+ },
+ {
+  "date": "2027-01-13",
+  "title": "What it is, in plain words",
+  "label": "IN PLAIN WORDS",
+  "li": "\"So what are you actually building?\"\n\nFair question. Here is Klærus in plain words.\n\nYou look at a crypto price. You have an opinion: in the next few minutes or hours it will go up, or it will go down.\n\nYou choose a side, an amount and a length of time. Before you press anything, the app shows you what could happen. The chart draws where the trade would end and where it would pay in full, and you see the most you can lose.\n\nThen you decide. Sometimes the right decision is to close it and go for a walk.\n\nToday it is a demo. It uses live prices and play money, so nobody can win or lose real money on it.\n\nIt won't make anyone a better guesser. I can't promise that and I wouldn't trust anyone who does. What I want is that nobody presses a button without knowing what they are saying yes to.\n\nIf you had to explain your own project to a stranger in five sentences, what would you say?",
+  "x": null,
+  "ig": "What am I actually building? Klærus, in plain words: you have a view on a crypto price, and before you press anything, you see what could happen.\n\nToday it's a demo with play money.\n\nCan you explain your own project in five sentences?",
+  "slides": [
+   {
+    "t": "What are you *actually* building?",
+    "s": "Klærus in plain words"
+   },
+   {
+    "t": "You have an opinion.",
+    "s": "This crypto price will go up, or down, in the next minutes or hours."
+   },
+   {
+    "t": "You see what could happen *before* you decide",
+    "img": [
+     [
+      "line2.png",
+      ""
+     ]
+    ],
+    "s": "Two lines: where the trade would end, and where it would pay in full."
+   },
+   {
+    "t": "Then *you* choose.",
+    "s": "Sometimes the right choice is to close it and go for a walk."
+   },
+   {
+    "t": "Today it's a demo with *play money*.",
+    "s": "Can you explain your project in five sentences?"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-14",
+  "title": "Day 2: ask once",
+  "label": "BUILD LOG 02 · 4 SEP 2026",
+  "li": "Our charts were slow, and at first it looked like somebody else's fault.\n\nIt was 4 September 2026, build day two of Klærus. We were ready to blame the tools.\n\nThen we looked properly. Every screen in the app was asking the same question at the same moment. Imagine ten people in an office each calling the same shop to ask if it's open.\n\nSo we taught the app to ask once and share the answer with everyone who was waiting.\n\nThe charts got faster, and we had nobody to be angry with except ourselves.\n\nI think about that day often. When something is slow, in software or in a team, the first story we tell is about someone else. It is worth checking your own house before you write the complaint.\n\nThe same day we also made trade results clearer and opened up the full trade history.\n\nWhen did a problem turn out to be your own?",
+  "x": "Our charts were slow and we were ready to blame the tools.\n\nIt was us. Every screen was asking the same question at the same time.\n\nWe taught the app to ask once and share the answer.\n\nCheck your own house before you write the complaint.",
+  "ig": "The charts were slow and we were ready to blame the tools. It was us.\n\nBuild day two, 4 September 2026.\n\nWhen did a problem turn out to be your own?",
+  "slides": [
+   {
+    "t": "We wanted to blame *the tools*.",
+    "s": "Build day two of Klærus"
+   },
+   {
+    "t": "Ten people calling the same shop.",
+    "s": "Every screen was asking the same question at the same moment."
+   },
+   {
+    "t": "So we taught it to *ask once*",
+    "img": [
+     [
+      "askonce.png",
+      ""
+     ]
+    ],
+    "s": "And share the answer with everyone who is waiting."
+   },
+   {
+    "t": "The charts got faster.",
+    "s": "We had nobody to be angry with except ourselves."
+   },
+   {
+    "t": "When did a problem turn out to be *your own*?",
+    "s": null
+   }
+  ],
+  "xi": [
+   1,
+   3
+  ]
+ },
+ {
+  "date": "2027-01-15",
+  "title": "Put a number on it",
+  "label": "THE IDEA",
+  "li": "Two people say \"I'm sure it will go up\".\n\nOne of them means nine times out of ten. The other means a bit more than half.\n\nThey use the same word. They will take the same trade. They are carrying completely different risk, and neither of them knows it.\n\nThis is one of the questions behind what I'm building. Not \"will it go up?\", because nobody knows that. The better question is \"how sure am I, and what happens if I'm wrong?\"\n\nYou can practise this without any app and without any money.\n\nNext time you're certain about something, put a number on it. \"I'm 70% sure she'll say yes.\" \"I'm 60% sure we'll finish by Friday.\" Write it down and check later.\n\nMost people find they were speaking with more confidence than they had. I did.\n\nIt changes how you plan, how you argue and how you spend.\n\nEducation, not financial advice.\n\nWhat are you sure about today, and what's the real number?",
+  "x": null,
+  "ig": "Two people say \"I'm sure\". One means 9 out of 10. The other means a bit more than half. Same word, completely different risk.\n\nWhat are you sure about today, and what's the real number?",
+  "slides": [
+   {
+    "t": "\"I'm *sure* it will go up.\"",
+    "s": "Two people say it. They mean different things."
+   },
+   {
+    "t": "One means *9 out of 10*.",
+    "s": "The other means a bit more than half."
+   },
+   {
+    "t": "Same word.\nSame trade.\n*Different risk.*",
+    "s": null
+   },
+   {
+    "t": "Put a number on it.",
+    "s": "\"I'm 70% sure.\" Write it down. Check later. Most of us sound surer than we are."
+   },
+   {
+    "t": "What are you sure about today, and what's *the real number*?",
+    "s": "Education, not financial advice."
+   }
+  ]
+ },
+ {
+  "date": "2027-01-16",
+  "title": "Day 3: use your own product",
+  "label": "BUILD LOG 03 · 5 SEP 2026",
+  "li": "The most uncomfortable day of building is the day you stop building and use the thing.\n\nFor us that was 5 September 2026, build day three of Klærus.\n\nWe closed the code and used the app like a normal person, on more than one device. When you build something you know where every button is, so you never get lost. A stranger does.\n\nYou start to see everything you missed. You also start to feel sorry for the people you nearly gave it to.\n\nWe made a list and fixed what we found.\n\nThen, the same day, we gave the whole product a dark mode. It went in as one change across 33 files. People trade at night, and a bright white screen at midnight isn't kind to anyone.\n\nIf you make anything, try it this weekend. Sit on the other side of your own work for one hour. Don't explain and don't defend. Just use it.\n\nLight or dark: which one are you?",
+  "x": "The most uncomfortable day of building is the day you use your own product.\n\n5 September: we stopped coding and used Klærus like a stranger would.\n\nThen we fixed what we found, and gave it a dark mode. One change, 33 files.\n\nLight or dark?",
+  "ig": "The most uncomfortable day of building is the day you use your own product like a stranger would.\n\nBuild day three, 5 September 2026.\n\nLight or dark: which one are you?",
+  "slides": [
+   {
+    "t": "We stopped building and *used it*.",
+    "s": "Build day three of Klærus"
+   },
+   {
+    "t": "You know where every button is.",
+    "s": "A stranger doesn't. So sit on the other side of your own work."
+   },
+   {
+    "t": "Same day: *light and dark*",
+    "img": [
+     [
+      "mood1.png",
+      ""
+     ],
+     [
+      "mood2.png",
+      ""
+     ]
+    ],
+    "s": null
+   },
+   {
+    "t": "One change. 33 files.",
+    "img": [
+     [
+      "dark33.png",
+      ""
+     ]
+    ],
+    "s": "People trade at night. A white screen at midnight isn't kind."
+   },
+   {
+    "t": "Light or dark: which one are *you*?",
+    "s": null
+   }
+  ],
+  "xi": [
+   3,
+   4
+  ]
+ },
+ {
+  "date": "2027-01-17",
+  "title": "The complaint that kept coming back",
+  "label": "WHY I STARTED",
+  "li": "Close to 200 people were in my trading community. Different accounts, different styles, one complaint.\n\n\"I was right. Why did I still lose?\"\n\nI had the same problem. I would be right about the direction and wrong about the timing. Too early, too late, or out just before the move.\n\nWhen one person says it, you give advice. When nearly everybody says it, including you, advice isn't the answer. Something in the way we trade is making it hard to see what we are agreeing to.\n\nThat is where the idea for Klærus came from. I kept hearing the same sentence, and I couldn't call it their mistake any more.\n\nI'm not saying the app solves being wrong. Nothing does. It shows you more before you say yes.\n\nIf you lead a class, a team or a family group, keep a list of the questions that keep coming back, and count them. The longest line on that list may be worth more than your best idea.\n\nWhich question have you answered too many times?",
+  "x": "Close to 200 people in my trading community had one complaint:\n\n\"I was right. Why did I still lose?\"\n\nI had the same problem.\n\nWhen everyone repeats the same sentence, advice isn't the answer. That's how Klærus began.",
+  "ig": "Close to 200 people in my trading community, one complaint: \"I was right. Why did I still lose?\"\n\nI had the same problem. That's where the idea came from.\n\nWhich question have you answered too many times?",
+  "slides": [
+   {
+    "t": "\"I was right.\nWhy did I still *lose*?\"",
+    "s": "Close to 200 people. One complaint."
+   },
+   {
+    "t": "I had the *same* problem.",
+    "s": "Right about the direction. Wrong about the timing."
+   },
+   {
+    "t": "One person needs advice.\n200 people need something *better*.",
+    "s": null
+   },
+   {
+    "t": "That's where Klærus started.",
+    "s": "It doesn't fix being wrong. Nothing does. It shows you more before you say yes."
+   },
+   {
+    "t": "Which question have *you* answered too many times?",
+    "s": "Count them. The longest line may be your best idea."
+   }
+  ]
+ },
+ {
+  "date": "2027-01-18",
+  "title": "Day 4: do less",
+  "label": "BUILD LOG 04 · 6 SEP 2026",
+  "li": "If nothing changed, do nothing.\n\nThat was the whole lesson of build day four on Klærus, 6 September 2026.\n\nOur price screen was redrawing everything, all the time, even the prices that hadn't moved. It was working very hard and achieving very little. You could feel it. The screen looked nervous.\n\nSo we added one question. Is this price the same as before? If yes, leave it alone.\n\nThe screen became calm.\n\nWe also added a switch for light, dark, or \"follow my device\". That last option is my favourite, because it means: get out of the person's way.\n\nI recognise that screen in people too. Checking the numbers every ten minutes. Rewriting a message that was fine. Moving tasks from one list to another. Lots of drawing, nothing new.\n\nSometimes the fix is less work.\n\nWhat could you stop doing this week, and nobody would notice?",
+  "x": "If nothing changed, do nothing.\n\nOur screen was redrawing every price, even the ones that hadn't moved.\n\nWe added one question: is it the same as before? Then leave it alone.\n\nThe screen became calm. Works on people too.",
+  "ig": "If nothing changed, do nothing. That was the lesson of build day four, 6 September 2026.\n\nWhat could you stop doing this week, and nobody would notice?",
+  "slides": [
+   {
+    "t": "If nothing changed, *do nothing*.",
+    "s": "Build day four of Klærus"
+   },
+   {
+    "t": "The screen looked nervous.",
+    "s": "It redrew every price, all the time, even the ones that hadn't moved."
+   },
+   {
+    "t": "One question fixed it",
+    "img": [
+     [
+      "skip.png",
+      ""
+     ]
+    ],
+    "s": "Same price as before? Leave it alone."
+   },
+   {
+    "t": "And a switch that *gets out of your way*",
+    "img": [
+     [
+      "theme.png",
+      ""
+     ]
+    ],
+    "s": null
+   },
+   {
+    "t": "What could you *stop doing* this week?",
+    "s": null
+   }
+  ],
+  "xi": [
+   1,
+   3
+  ]
+ },
+ {
+  "date": "2027-01-19",
+  "title": "How I use AI to build",
+  "label": "HOW WE WORK",
+  "li": "AI makes me faster. It has never told me what to build.\n\nPeople assume that building with AI means typing a wish and getting a product. I wish. Here is how I split the work while building Klærus and my other tools.\n\nMine: the problem, the decision, the standard, the responsibility.\n\nShared: research, drafts, options, testing.\n\nAI's: repeating, checking, sorting, reminding.\n\nThe reason Klærus exists came from my own trading and from people repeating the same complaint. No model handed me that.\n\nAnd when AI gives me something confident and wrong, which happens, it's still my name on the work. So I check it.\n\nWhen people tell me AI only gives them average results, I usually find they have given it the first list and kept the last one for themselves.\n\nTry it this week. Write your own three lists. If \"decide\" has moved into the AI column, bring it home.\n\nIf you want help setting this up for your team, write to me: rolanddivine15@gmail.com\n\nWhat would never leave your first list?",
+  "x": null,
+  "ig": "AI makes me faster. It has never told me what to build.\n\nThree lists: what's mine, what's shared, what's AI's.\n\nWhat would never leave your first list?",
+  "slides": [
+   {
+    "t": "AI makes me faster.\nIt never told me *what to build*.",
+    "s": null
+   },
+   {
+    "t": "*Mine*",
+    "s": "The problem. The decision. The standard. The responsibility."
+   },
+   {
+    "t": "*Shared*",
+    "s": "Research. Drafts. Options. Testing."
+   },
+   {
+    "t": "*AI's*",
+    "s": "Repeating. Checking. Sorting. Reminding."
+   },
+   {
+    "t": "What would never leave *your* first list?",
+    "s": "Average results usually mean the lists got swapped."
+   }
+  ]
+ },
+ {
+  "date": "2027-01-20",
+  "title": "Day 5: the idea that did not ship",
+  "label": "BUILD LOG 05 · 7 SEP 2026",
+  "li": "We put real work into an idea, looked at it honestly, and said no.\n\nThat was 7 September 2026, build day five of Klærus. The version we built that day did not go into the product.\n\nIt hurts a little. You did the work, so you want it to live. There is a voice that says, \"It's already made, just put it in.\"\n\nBut the person using the product doesn't care how long something took. They only feel whether it helps. If it doesn't, it's one more thing in their way.\n\nIt wasn't wasted. We could only say what we really wanted after we had seen what we didn't.\n\nI think saying no to finished work is a skill, and most of us practise it far too rarely. We keep the chapter, the feature, the meeting and the plan, because we already paid for it.\n\nYou paid for the lesson. You don't have to keep the receipt on the wall.\n\nHave you ever finished something and still said no to it?",
+  "x": "We built an idea, looked at it honestly, and said no.\n\n7 September: that version never went into the product.\n\n\"It's already made, just put it in\" is how products get worse.\n\nYou paid for the lesson. You don't have to ship it.",
+  "ig": "We put real work into an idea, looked at it honestly, and said no. Build day five, 7 September 2026.\n\nHave you ever finished something and still said no to it?",
+  "slides": [
+   {
+    "t": "Not every idea *ships*.",
+    "s": "Build day five of Klærus"
+   },
+   {
+    "t": "\"It's already made.\nJust put it in.\"",
+    "s": "That voice makes products worse."
+   },
+   {
+    "t": "The user doesn't care how long it took.",
+    "s": "They only feel whether it helps."
+   },
+   {
+    "t": "It wasn't wasted.",
+    "s": "We only knew what we wanted after we saw what we didn't."
+   },
+   {
+    "t": "Have you ever finished something and still said *no*?",
+    "s": null
+   }
+  ]
+ },
+ {
+  "date": "2027-01-21",
+  "title": "Day 6: doubt your own numbers",
+  "label": "BUILD LOG 06 · 14 SEP 2026",
+  "li": "The most important day so far had almost nothing to show.\n\n14 September 2026, build day six of Klærus. No new screen. No new button. Nothing you could put in a picture that would impress anyone.\n\nWe went back and checked our own maths.\n\nWe found things to correct, corrected them, and ran everything again. By the end of December, 288 automatic checks were running on the code. They take about 13 seconds, and they don't get tired or polite.\n\nIf your product deals with numbers, somebody has to doubt them. It's better if that somebody is you, on a quiet Monday, than a person who trusted you.\n\nIt's also not a comfortable feeling. You have to walk up to your own work and assume it's wrong.\n\nI'd suggest it for more than software. The budget. The quote you sent. The number you repeat in every meeting because someone once told you.\n\nWho checks your work, and when did they last tell you something you didn't want to hear?",
+  "x": "The most important build day had nothing to show.\n\n14 September: no new screen. We went back and checked our own maths, and corrected it.\n\nBy late December, 288 automatic checks ran on the code.\n\nIf it deals with numbers, somebody has to doubt them.",
+  "ig": "The most important build day had almost nothing to show. We went back and checked our own maths.\n\nBuild day six, 14 September 2026.\n\nWho checks your work?",
+  "slides": [
+   {
+    "t": "The most important day had *nothing to show*.",
+    "s": "Build day six of Klærus"
+   },
+   {
+    "t": "We doubted our own *maths*.",
+    "s": "Then we corrected what needed correcting and ran everything again."
+   },
+   {
+    "t": "288 checks. 13 seconds.",
+    "img": [
+     [
+      "tests.png",
+      ""
+     ]
+    ],
+    "s": "They don't get tired and they don't get polite."
+   },
+   {
+    "t": "Better you than *a person who trusted you*.",
+    "s": null
+   },
+   {
+    "t": "Who checks *your* work?",
+    "s": null
+   }
+  ],
+  "xi": [
+   1,
+   3
+  ]
+ },
+ {
+  "date": "2027-01-22",
+  "title": "Showing the losses",
+  "label": "HOW WE THINK",
+  "li": "Most apps are very good at showing you your wins.\n\nThere's confetti. There's a badge. There's a button to share it with your friends.\n\nThe losses are somewhere in a menu, in small grey letters.\n\nI understand why. A happy person comes back. But if an app hides the losses, it's lying to you with good design.\n\nSo when we redesigned the profile page in Klærus, we put the net result at the top, whatever it is. The picture here is a demo account with play money, and it's down. We chose to show it that way on purpose.\n\nYou can't learn from a number you never see. And you can't make a grown up decision about whether to continue.\n\nYou can do this for yourself, with no app at all. Write down what you gained this month and what you lost, with the same pen and the same size of letters. Money, time, or both.\n\nWhere in your life are the losses written in small grey letters?",
+  "x": null,
+  "ig": "Most apps show your wins with confetti and hide your losses in a menu.\n\nWe put the net result at the top, whatever it is. This is a demo account with play money, and it's down.\n\nWhere are your losses written in small grey letters?",
+  "slides": [
+   {
+    "t": "Your wins get *confetti*.",
+    "s": "Your losses are in a menu, in small grey letters."
+   },
+   {
+    "t": "If an app hides the losses, it's *lying with good design*.",
+    "s": null
+   },
+   {
+    "t": "So we put it at the top",
+    "img": [
+     [
+      "profile.png",
+      ""
+     ]
+    ],
+    "s": "A demo account, play money, and it's down. We show it on purpose."
+   },
+   {
+    "t": "You can't learn from a number you *never see*.",
+    "s": null
+   },
+   {
+    "t": "Where are *your* losses in small grey letters?",
+    "s": null
+   }
+  ]
+ },
+ {
+  "date": "2027-01-23",
+  "title": "Day 7: one source",
+  "label": "BUILD LOG 07 · 15 SEP 2026",
+  "li": "If the same number is written in five places, one day two of them will disagree.\n\nThat was build day seven of Klærus, 15 September 2026.\n\nThe same figure appeared in several parts of the app. Each one was correct, for now. But they were copies, and copies drift. Someone updates one and forgets another, and suddenly your product is arguing with itself in front of a customer.\n\nSo we gave our numbers one home, and every screen reads from there.\n\nIt's boring work. Nobody will clap. But trust is mostly built out of boring work, and it's usually lost over a small contradiction. A price on the poster that is different at the counter. A date in the email that isn't the date on the website.\n\nYou can do this in an afternoon for any business. Choose one place where the truth lives: prices, opening hours, policies. Everything else points to it.\n\nWhere does your business keep its truth?",
+  "x": "If the same number lives in five places, one day two of them will disagree.\n\n15 September: we gave every number in Klærus one home. Every screen reads from there.\n\nBoring work. Trust is mostly made of it.",
+  "ig": "If the same number is written in five places, one day two of them will disagree.\n\nBuild day seven, 15 September 2026.\n\nWhere does your business keep its truth?",
+  "slides": [
+   {
+    "t": "One number.\n*Five places.*",
+    "s": "Build day seven of Klærus"
+   },
+   {
+    "t": "One day, two of them will *disagree*.",
+    "s": "And your product will argue with itself in front of a customer."
+   },
+   {
+    "t": "So we gave our numbers *one home*.",
+    "s": "Every screen reads from there."
+   },
+   {
+    "t": "Trust is made of *boring work*.",
+    "s": "It's lost over a small contradiction."
+   },
+   {
+    "t": "Where does your business keep *its truth*?",
+    "s": null
+   }
+  ]
+ },
+ {
+  "date": "2027-01-24",
+  "title": "What we keep to ourselves",
+  "label": "BUILDING IN PUBLIC",
+  "li": "Building in public doesn't mean showing everything.\n\nSome of you will ask how Klærus works inside. The honest answer is that we're keeping that part to ourselves for now. I'm happy to show you what it does.\n\nI think there's a clean line here, and it's useful for anyone who shares their work.\n\nLeaving something out is fine. Saying something untrue isn't.\n\nSo you'll see what we fixed, what we learned and what we changed our minds about. You won't see how the engine is built. And if I can't talk about something, I'll say \"I can't talk about that\" instead of inventing a nicer story.\n\nIf you're afraid to share your own work because somebody might copy it, try the same rule. Share the problem, the lesson and the result. Keep the recipe.\n\nMost people won't copy you. They're busy. But you'll feel free to speak, and that's worth a lot.\n\nWhat part of your work could you share without giving away the recipe?",
+  "x": "Building in public doesn't mean showing everything.\n\nLeaving something out is fine. Saying something untrue isn't.\n\nShare the problem, the lesson and the result. Keep the recipe.",
+  "ig": "Building in public doesn't mean showing everything. Leaving something out is fine. Saying something untrue isn't.\n\nWhat could you share without giving away the recipe?",
+  "slides": [
+   {
+    "t": "Building in public isn't showing *everything*.",
+    "s": null
+   },
+   {
+    "t": "Leaving something out is *fine*.",
+    "s": "Saying something untrue isn't."
+   },
+   {
+    "t": "Share:\nthe problem\nthe lesson\n*the result*",
+    "s": null
+   },
+   {
+    "t": "Keep *the recipe*.",
+    "s": "I'll show you what Klærus does. How the engine works stays with us for now."
+   },
+   {
+    "t": "What could *you* share without giving away the recipe?",
+    "s": null
+   }
+  ]
+ },
+ {
+  "date": "2027-01-25",
+  "title": "Day 8: both lines",
+  "label": "BUILD LOG 08 · 24 SEP 2026",
+  "li": "This was the day it started to look like the idea in our heads.\n\n24 September 2026, build day eight of Klærus.\n\nUntil then, our chart was like every other chart. It showed you where the price had been. Interesting, but it said nothing about you.\n\nOn that day we made it draw two lines before you place a trade. One shows where the trade would end. The other shows where it would pay in full.\n\nYou see both before you decide anything.\n\nOn phones we also moved the chart next to the order, so you never have to remember one screen while looking at another.\n\nIt's two thin lines. But they change the question in your head from \"Will I win?\" to \"Am I okay with both of these?\"\n\nI wish more things in life came with those two lines. Contracts. Loans. Job offers.\n\nWould you decide differently if you always saw both lines first?",
+  "x": "The day it started to look like the idea in our heads.\n\n24 September: before you place a trade, the chart draws two lines. Where it would end. Where it would pay in full.\n\nThe question changes from \"Will I win?\" to \"Am I okay with both?\"",
+  "ig": "Two thin lines changed everything: where a trade would end, and where it would pay in full. You see both before you decide.\n\nBuild day eight, 24 September 2026.\n\nWould you decide differently if you saw both lines first?",
+  "slides": [
+   {
+    "t": "The day it looked like *the idea in our heads*.",
+    "s": "Build day eight of Klærus"
+   },
+   {
+    "t": "3 September: just a chart",
+    "img": [
+     [
+      "line1.png",
+      ""
+     ]
+    ],
+    "s": "It showed where the price had been. It said nothing about you."
+   },
+   {
+    "t": "Now: *both outcomes*, drawn first",
+    "img": [
+     [
+      "line2.png",
+      ""
+     ]
+    ],
+    "s": "Where the trade would end. Where it would pay in full."
+   },
+   {
+    "t": "From \"Will I win?\"\nto \"Am I okay with *both*?\"",
+    "s": null
+   },
+   {
+    "t": "Would you decide differently if you saw *both lines* first?",
+    "s": null
+   }
+  ],
+  "xi": [
+   2,
+   3
+  ]
+ },
+ {
+  "date": "2027-01-26",
+  "title": "The most you can lose",
+  "label": "THE IDEA",
+  "li": "\"What is the most I can lose?\" should be the easiest question in finance to answer.\n\nOften it isn't. You have to read, calculate, or ask someone who earns money when you say yes.\n\nIt was one of the first things we wanted to be clear about in Klærus. Before you place a trade, the most you can lose is written there in dollars. Today those are play dollars, because it's a demo.\n\nKnowing the number doesn't make a trade a good idea. You can know exactly what you'll lose and still lose it. Short term trading is hard, and most people who do it often should expect to lose money.\n\nBut there's a big difference between choosing a risk and discovering one.\n\nSo borrow the question. Use it on the loan, the business partner, the course, the shop lease. Ask it out loud and wait.\n\nIf the other person can't answer in one sentence, you have your answer.\n\nEducation, not financial advice.\n\nWhat did you once say yes to without knowing the most you could lose?",
+  "x": null,
+  "ig": "\"What is the most I can lose?\" should be the easiest question in finance to answer.\n\nThere's a big difference between choosing a risk and discovering one.\n\nWhat did you say yes to without knowing the most you could lose?",
+  "slides": [
+   {
+    "t": "\"What's the *most* I can lose?\"",
+    "s": "It should be the easiest question in finance."
+   },
+   {
+    "t": "Often you have to *dig* for it.",
+    "s": "Or ask someone who earns money when you say yes."
+   },
+   {
+    "t": "Choosing a risk is one thing.\n*Discovering* one is another.",
+    "s": null
+   },
+   {
+    "t": "Use it everywhere.",
+    "s": "The loan. The partner. The lease. If they can't answer in one sentence, you have your answer."
+   },
+   {
+    "t": "When did you say yes *without knowing*?",
+    "s": "Education, not financial advice."
+   }
+  ]
+ },
+ {
+  "date": "2027-01-27",
+  "title": "Day 9: the screen must be true",
+  "label": "BUILD LOG 09 · 10 OCT 2026",
+  "li": "If the screen says it, the app has to do it.\n\n10 October 2026, build day nine of Klærus.\n\nThe product had changed since September. Some of the figures people could see on the screen had not caught up. Nobody had lied. We had just moved faster than our own words.\n\nSo we stopped and went through them, one by one, and brought them up to date.\n\nA beautiful design can't save a wrong number. It makes it worse, because people believe beautiful things.\n\nThis happens in every business. The menu still shows the old price. The website still says \"24 hour support\". The brochure still promises something nobody remembers agreeing to.\n\nTake twenty minutes this week and read your own public words as if you were a customer. Every number, every promise. Then fix the first one that isn't true any more.\n\nWhen did an app or a company last show you something that wasn't true?",
+  "x": "If the screen says it, the app has to do it.\n\n10 October: the product had changed, and some figures hadn't caught up. So we went through them and fixed them.\n\nA beautiful design can't save a wrong number. People believe beautiful things.",
+  "ig": "If the screen says it, the app has to do it. A beautiful design can't save a wrong number.\n\nBuild day nine, 10 October 2026.\n\nWhen did an app last show you something that wasn't true?",
+  "slides": [
+   {
+    "t": "If the screen says it, the app *has to do it*.",
+    "s": "Build day nine of Klærus"
+   },
+   {
+    "t": "Nobody lied.",
+    "s": "We had just moved faster than our own words."
+   },
+   {
+    "t": "So we checked the figures.\n*One by one.*",
+    "s": null
+   },
+   {
+    "t": "A beautiful design makes a wrong number *worse*.",
+    "s": "People believe beautiful things."
+   },
+   {
+    "t": "Read your own website *as a customer*.",
+    "s": "Fix the first line that isn't true any more."
+   }
+  ]
+ },
+ {
+  "date": "2027-01-28",
+  "title": "Day 10: show it",
+  "label": "BUILD LOG 10 · 14 OCT 2026",
+  "li": "If you wait for perfect, nobody sees it.\n\nOn 14 October 2026, build day ten of Klærus, we made something people could try. A demo that says clearly it uses play money, and a short guided tour.\n\nIt was not perfect. I could show you a list of the things I wanted to change that same evening.\n\nBut play money solves a real problem. You can press every button, make a terrible decision, and lose nothing except a little pride. That's a much better way to learn how something works than reading about it.\n\nIt also protects us from our own imagination. As long as nobody touches your product, it's wonderful. The first person who gets confused is the beginning of the real one.\n\nSo whatever you're making, build the play money version. The sample chapter. The one day menu. The class with four people.\n\nWould you rather try a rough product early, or a polished one late?",
+  "x": "If you wait for perfect, nobody sees it.\n\n14 October: we made a demo with play money and a short tour. It wasn't perfect.\n\nWhatever you're making, build the play money version first.\n\nThe sample chapter. The one day menu. The class of four.",
+  "ig": "If you wait for perfect, nobody sees it. So we made a demo with play money.\n\nBuild day ten, 14 October 2026.\n\nWould you rather try a rough product early, or a polished one late?",
+  "slides": [
+   {
+    "t": "If you wait for perfect, *nobody sees it*.",
+    "s": "Build day ten of Klærus"
+   },
+   {
+    "t": "So we made a demo with *play money*.",
+    "s": "Press everything. Make a terrible decision. Lose nothing but a little pride."
+   },
+   {
+    "t": "Ready to show people",
+    "img": [
+     [
+      "badges.png",
+      ""
+     ]
+    ],
+    "s": null
+   },
+   {
+    "t": "Build *your* play money version.",
+    "s": "The sample chapter. The one day menu. The class of four."
+   },
+   {
+    "t": "Rough and early, or *polished and late*?",
+    "s": null
+   }
+  ],
+  "xi": [
+   1,
+   3
+  ]
+ },
+ {
+  "date": "2027-01-29",
+  "title": "Day 11: prepare for a crowd",
+  "label": "BUILD LOG 11 · 29 DEC 2026",
+  "li": "One person using your app is easy. A crowd is a different animal.\n\n29 December 2026, build day eleven of Klærus.\n\nWe simulated many traders using it at the same time, found what slowed them down, and fixed it. I'm not going to give you the numbers. The point is that we wanted to meet the crowd before the crowd met us.\n\nWe also gave the profile page a new design. It shows your losses as clearly as your wins. Live numbers now move smoothly instead of jumping. And when you refresh on a phone, your open trades are there at once.\n\nPreparing for people who haven't arrived yet feels strange. It can look like arrogance. I see it as respect. If someone gives you their first visit, you don't want to spend it apologising.\n\nThink about your own work. If ten times more people came on Monday, what would break first?\n\nYou don't have to fix it all. You should know the answer.",
+  "x": "One person using your app is easy. A crowd is different.\n\n29 December: we simulated a crowd, found what slowed it down and fixed it.\n\nIf ten times more people came to you on Monday, what would break first?",
+  "ig": "One person using your app is easy. A crowd is different, so we simulated one.\n\nBuild day eleven, 29 December 2026.\n\nIf ten times more people came on Monday, what would break first?",
+  "slides": [
+   {
+    "t": "Meet the crowd before the crowd *meets you*.",
+    "s": "Build day eleven of Klærus"
+   },
+   {
+    "t": "We simulated many traders *at once*.",
+    "s": "Found what slowed them down. Fixed it."
+   },
+   {
+    "t": "A new profile",
+    "img": [
+     [
+      "profile.png",
+      ""
+     ]
+    ],
+    "s": "Losses as clear as wins. Demo account, play money."
+   },
+   {
+    "t": "Numbers that move *smoothly*",
+    "img": [
+     [
+      "live.png",
+      ""
+     ]
+    ],
+    "s": null
+   },
+   {
+    "t": "10 times more people on Monday.\nWhat would *break first*?",
+    "s": null
+   }
+  ],
+  "xi": [
+   1,
+   3
+  ]
+ },
+ {
+  "date": "2027-01-30",
+  "title": "Eleven days, eleven lessons",
+  "label": "THE STORY SO FAR",
+  "li": "Eleven build days, spread over just under four months. Here is what they taught us, one line each.\n\n1. Fix the small annoying thing first.\n2. Check your own house before you blame the tools.\n3. Use your own product like a stranger.\n4. If nothing changed, do nothing.\n5. Not every idea ships.\n6. Doubt your own numbers.\n7. Give the truth one home.\n8. Show both outcomes before the decision.\n9. If the screen says it, the app has to do it.\n10. Show it before it's perfect.\n11. Prepare for the crowd before it comes.\n\nNone of these are about trading. You could use them for a shop, a school or a wedding.\n\nKlærus is still a demo that uses play money, and we're still building it. I'll share more when there is something real to share.\n\nThank you for following this so closely. The questions you ask change what we work on.\n\nWhich number do you need most right now?",
+  "x": "Eleven build days, a few lessons:\n\nFix the small annoying thing first.\nDoubt your own numbers.\nNot every idea ships.\nGive the truth one home.\nShow it before it's perfect.\n\nWhich one do you need?",
+  "ig": "Eleven build days, eleven lessons, and none of them are only about trading.\n\nSave this one. Which number do you need most right now?",
+  "slides": [
+   {
+    "t": "11 build days.\n*11 lessons.*",
+    "s": "3 September to 29 December 2026"
+   },
+   {
+    "t": "1. Fix the small thing *first*.\n2. Check your own house.\n3. Use it like a stranger.",
+    "s": null
+   },
+   {
+    "t": "4. Nothing changed? Do nothing.\n5. Not every idea *ships*.\n6. Doubt your numbers.",
+    "s": null
+   },
+   {
+    "t": "7. One home for the *truth*.\n8. Show both outcomes.\n9. If it says it, it does it.",
+    "s": null
+   },
+   {
+    "t": "10. Show it before it's *perfect*.\n11. Prepare for the crowd.",
+    "s": "Which number do you need most right now?"
+   }
+  ],
+  "xi": [
+   1,
+   2,
+   3,
+   4
+  ]
+ }
+]

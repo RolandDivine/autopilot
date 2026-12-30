@@ -1,0 +1,32 @@
+{
+ "title": "The complaint that kept coming back",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "Close to 200 people were in my trading community. Different accounts, different styles, one complaint.\n\n\"I was right. Why did I still lose?\"\n\nI had the same problem. I would be right about the direction and wrong about the timing. Too early, too late, or out just before the move.\n\nWhen one person says it, you give advice. When nearly everybody says it, including you, advice isn't the answer. Something in the way we trade is making it hard to see what we are agreeing to.\n\nThat is where the idea for Klærus came from. I kept hearing the same sentence, and I couldn't call it their mistake any more.\n\nI'm not saying the app solves being wrong. Nothing does. It shows you more before you say yes.\n\nIf you lead a class, a team or a family group, keep a list of the questions that keep coming back, and count them. The longest line on that list may be worth more than your best idea.\n\nWhich question have you answered too many times?",
+  "media": "media/klaerus.pdf",
+  "media_title": "\"I was right. Why did I still lose?\""
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "Close to 200 people in my trading community, one complaint: \"I was right. Why did I still lose?\"\n\nI had the same problem. That's where the idea came from.\n\nWhich question have you answered too many times?\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+  "media": [
+   "ig/1300-1.jpg",
+   "ig/1300-2.jpg",
+   "ig/1300-3.jpg",
+   "ig/1300-4.jpg",
+   "ig/1300-5.jpg"
+  ],
+  "alt": [
+   "The complaint that kept coming back, slide 1",
+   "The complaint that kept coming back, slide 2",
+   "The complaint that kept coming back, slide 3",
+   "The complaint that kept coming back, slide 4",
+   "The complaint that kept coming back, slide 5"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "title": "Day 5: the idea that did not ship",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "We put real work into an idea, looked at it honestly, and said no.\n\nThat was 7 September 2026, build day five of Klærus. The version we built that day did not go into the product.\n\nIt hurts a little. You did the work, so you want it to live. There is a voice that says, \"It's already made, just put it in.\"\n\nBut the person using the product doesn't care how long something took. They only feel whether it helps. If it doesn't, it's one more thing in their way.\n\nIt wasn't wasted. We could only say what we really wanted after we had seen what we didn't.\n\nI think saying no to finished work is a skill, and most of us practise it far too rarely. We keep the chapter, the feature, the meeting and the plan, because we already paid for it.\n\nYou paid for the lesson. You don't have to keep the receipt on the wall.\n\nHave you ever finished something and still said no to it?",
+  "media": "media/klaerus.pdf",
+  "media_title": "Not every idea ships."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "We put real work into an idea, looked at it honestly, and said no. Build day five, 7 September 2026.\n\nHave you ever finished something and still said no to it?\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+  "media": [
+   "ig/1300-1.jpg",
+   "ig/1300-2.jpg",
+   "ig/1300-3.jpg",
+   "ig/1300-4.jpg",
+   "ig/1300-5.jpg"
+  ],
+  "alt": [
+   "Day 5: the idea that did not ship, slide 1",
+   "Day 5: the idea that did not ship, slide 2",
+   "Day 5: the idea that did not ship, slide 3",
+   "Day 5: the idea that did not ship, slide 4",
+   "Day 5: the idea that did not ship, slide 5"
+  ]
+ }
+}

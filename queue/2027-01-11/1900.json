@@ -8,5 +8,21 @@
  "linkedin": {
   "enabled": true,
   "text": "You can change your plan without giving up on yourself.\n\nSome people hold on to a dead plan because they told everyone about it. Others drop a good plan because one week was hard. Both are painful to watch.\n\nHere is how I try to tell the difference.\n\nIf the goal is still right but the road is blocked, change the road.\nIf the goal belonged to somebody else, change the goal.\nIf you are only tired, change nothing. Sleep, then look again.\n\nNever make the decision at midnight. Midnight makes everything look finished.\n\nWhich of the three are you in tonight?\n\nSend this to someone who is standing at that door."
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "You can change your plan without giving up on yourself.\n\nSome people hold on to a dead plan because they told everyone about it. Others drop a good plan because one week was hard. Both are painful to watch.\n\nWhich of the three are you in tonight?\n\nLike it, save it and follow @defi_ring_master. Send this to someone who is standing at that door.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+  "media": [
+   "ig/1900-1.jpg",
+   "ig/1900-2.jpg",
+   "ig/1900-3.jpg",
+   "ig/1900-4.jpg"
+  ],
+  "alt": [
+   "You are allowed to change the plan, slide 1",
+   "You are allowed to change the plan, slide 2",
+   "You are allowed to change the plan, slide 3",
+   "You are allowed to change the plan, slide 4"
+  ]
  }
 }

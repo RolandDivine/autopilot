@@ -1,0 +1,30 @@
+{
+ "liclip-one-man-two-jobs": {
+  "video": "studio/cutaway/stories/one-man-two-jobs.mp4",
+  "cover": "assets/covers/one-man-two-jobs.jpg",
+  "title": "How One Man Broke a 233-Year-Old Bank (Barings)",
+  "youtube": true,
+  "playlist": "Build a Business",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "One man broke a 233-year-old bank.\n\nHe made the trades, and he was also in charge of the people who checked them. So when he lost, he could hide it. By February 1995 the hidden loss was £827 million. Barings Bank was sold for £1.\n\nIn your business, who spends the money and who checks the books?\n\nLike it, follow or subscribe for the next true story, and share this with someone who runs a business with friends.\n\nAnimated in code, AI voice.\n\n#BusinessStory #NickLeeson #Barings #Trading #RiskManagement",
+  "li_text": "",
+  "at": "13:00",
+  "approved": true,
+  "x_text": "The trades didn't break Barings Bank. The design did.\n\nOne man traded, and the same man ran the office that checked him.\n\nA loss you hide doesn't get smaller. It gets a deadline. Split the jobs before you need to."
+ },
+ "liclip-the-move-nobody-understood": {
+  "video": "studio/cutaway/stories/the-move-nobody-understood.mp4",
+  "cover": "assets/covers/the-move-nobody-understood.jpg",
+  "title": "Move 37: The AI Move Nobody Understood (AlphaGo)",
+  "youtube": true,
+  "playlist": "AI Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Move 37: the experts thought the AI had made a mistake.\n\nSeoul, 2016. Lee Sedol, one of the greatest Go players alive, loses three games in a row to AlphaGo. Then in game four he plays a move the machine had rated at 1 in 10,000. And he wins.\n\nThe final score was 4-1 to the machine. Who do you remember?\n\nLike it, follow or subscribe for the next one, and share this with someone who thinks it's over for them.\n\nAnimated in code, AI voice.\n\n#AI #AlphaGo #LeeSedol #ArtificialIntelligence #NeverGiveUp",
+  "li_text": "",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "The machine won 4-1. The game people still talk about most warmly is the one the human won.\n\nAI can show you a move you never saw. It can't decide to come back after losing three times."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "title": "Put a number on it",
+ "kind": "klaerus",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "Two people say \"I'm sure it will go up\".\n\nOne of them means nine times out of ten. The other means a bit more than half.\n\nThey use the same word. They will take the same trade. They are carrying completely different risk, and neither of them knows it.\n\nThis is one of the questions behind what I'm building. Not \"will it go up?\", because nobody knows that. The better question is \"how sure am I, and what happens if I'm wrong?\"\n\nYou can practise this without any app and without any money.\n\nNext time you're certain about something, put a number on it. \"I'm 70% sure she'll say yes.\" \"I'm 60% sure we'll finish by Friday.\" Write it down and check later.\n\nMost people find they were speaking with more confidence than they had. I did.\n\nIt changes how you plan, how you argue and how you spend.\n\nEducation, not financial advice.\n\nWhat are you sure about today, and what's the real number?",
+  "media": "media/klaerus.pdf",
+  "media_title": "\"I'm sure it will go up.\""
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "Two people say \"I'm sure\". One means 9 out of 10. The other means a bit more than half. Same word, completely different risk.\n\nWhat are you sure about today, and what's the real number?\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+  "media": [
+   "ig/1300-1.jpg",
+   "ig/1300-2.jpg",
+   "ig/1300-3.jpg",
+   "ig/1300-4.jpg",
+   "ig/1300-5.jpg"
+  ],
+  "alt": [
+   "Put a number on it, slide 1",
+   "Put a number on it, slide 2",
+   "Put a number on it, slide 3",
+   "Put a number on it, slide 4",
+   "Put a number on it, slide 5"
+  ]
+ }
+}

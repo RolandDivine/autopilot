@@ -1,0 +1,16 @@
+{
+ "title": "When you climb up, leave the ladder.  An",
+ "kind": "gen12",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "When you climb up, leave the ladder.\n\nAnd tell people which step is broken."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

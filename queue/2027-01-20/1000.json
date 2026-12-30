@@ -1,0 +1,14 @@
+{
+ "title": "Say the number out loud",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "\"I want to read more.\" How much more?\n\n\"I should call my mother often.\" How often?\n\nVague promises are comfortable because you can never break them. You can't keep them either.\n\nPut a number on it and say it to another person. \"Ten pages a day.\" \"Every Sunday at six.\" \"Two applications by Thursday.\"\n\nNow something strange happens. You can fail. And because you can fail, you can also win, and you will know the exact evening when you did.\n\nPick your number a little lower than your pride wants. If you do ten pages easily for two weeks, move it up. If you started with fifty, you would have stopped by now.\n\nWhat is your sentence, with the number in it?\n\nShare this with someone who has said \"I need to do better\" three times this month.",
+  "media": "media/li-1000.png",
+  "media_title": "Put a number on it."
+ }
+}

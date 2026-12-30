@@ -1,0 +1,16 @@
+{
+ "title": "\"Too expensive\" means one of two things.",
+ "kind": "coaching",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "\"Too expensive\" means one of two things.\n\n\"I don't have it\" or \"I don't see why\".\n\nOnly the second one is yours to fix."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

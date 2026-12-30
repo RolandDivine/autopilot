@@ -1,0 +1,16 @@
+{
+ "title": "Go away for two weeks. If everything sto",
+ "kind": "business",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Go away for two weeks. If everything stops, you built a queue with yourself at the front."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

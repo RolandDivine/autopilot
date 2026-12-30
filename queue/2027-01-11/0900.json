@@ -1,0 +1,16 @@
+{
+ "title": "\"Should I do it today?\" is a meeting wit",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "\"Should I do it today?\" is a meeting with a tired person.\n\nDecide once. Make it a rule. Cancel the meeting."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

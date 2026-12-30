@@ -1,0 +1,16 @@
+{
+ "title": "When you leave a room, people finish you",
+ "kind": "gen12",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "When you leave a room, people finish your sentence for you.\n\nYou can't write it. You can only give them evidence."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

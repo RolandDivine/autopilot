@@ -1,0 +1,16 @@
+{
+ "title": "A task without an hour is a wish.  Put t",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "A task without an hour is a wish.\n\nPut three things into real hours before Monday."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

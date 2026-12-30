@@ -1,0 +1,16 @@
+{
+ "title": "AI drafts, a person sends.  AI reads the",
+ "kind": "ai",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "AI drafts, a person sends.\n\nAI reads the contract, a person signs.\n\nAI works on a copy, never the only original.\n\nGive it the work, not the last word."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

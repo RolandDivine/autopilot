@@ -1,0 +1,16 @@
+{
+ "title": "The call you avoided for two weeks takes",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "The call you avoided for two weeks takes four minutes."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

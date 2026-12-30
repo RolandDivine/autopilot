@@ -1,0 +1,14 @@
+{
+ "title": "Give AI a job description",
+ "kind": "AI for work",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "If AI gives you average work, look at what you gave it.\n\n\"Write me a proposal\" is what you would shout at someone running past. You would never brief a colleague like that.\n\nTry this instead.\n\nRole: who should it act as?\nReader: who will read this, and what do they already believe?\nFacts: paste the real ones. Tell it not to add others.\nExample: show one piece you like, and say why.\nLimits: length, tone, what must not appear.\nCheck: ask it to list what it wasn't sure about.\n\nThat last line is the one people skip, and it saves the most trouble.\n\nYou will spend three more minutes on the request and an hour less on the repair.\n\nTry it on one real task today and compare.\n\nI help teams set this up for their own work: rolanddivine15@gmail.com",
+  "media": "media/brief.pdf",
+  "media_title": "Average AI work starts with an average request"
+ }
+}

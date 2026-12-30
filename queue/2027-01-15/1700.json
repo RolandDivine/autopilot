@@ -1,0 +1,16 @@
+{
+ "title": "If your plan runs to four pages, it's pr",
+ "kind": "building",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "If your plan runs to four pages, it's probably hiding a decision you don't want to make."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

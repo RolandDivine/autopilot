@@ -1,0 +1,16 @@
+{
+ "title": "You can't control the yes. You can contr",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "You can't control the yes. You can control the asking.\n\nCount how many times you asked this week."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

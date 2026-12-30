@@ -1,0 +1,16 @@
+{
+ "title": "You can be right and still lose money.  ",
+ "kind": "money",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "You can be right and still lose money.\n\nIt's called size. If a 50% fall would change your life, the position is too big, however good the idea is."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

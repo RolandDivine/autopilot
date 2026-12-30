@@ -1,0 +1,16 @@
+{
+ "title": "Today is Quitter's Day.  Don't quit. Shr",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Today is Quitter's Day.\n\nDon't quit. Shrink it.\n\nOne page instead of ten. Ten minutes instead of an hour. Still in."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

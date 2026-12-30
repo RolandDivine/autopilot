@@ -1,0 +1,16 @@
+{
+ "title": "My grandfather showed me share prices in",
+ "kind": "money",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "My grandfather showed me share prices in a newspaper when I was a boy.\n\nYears later, crypto made sense to me quickly.\n\nLet the children see what you read."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

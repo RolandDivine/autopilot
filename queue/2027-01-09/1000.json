@@ -1,0 +1,14 @@
+{
+ "title": "The visible scoreboard",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "Put a sheet of paper on your wall and draw one box for every day left in January.\n\nEach day you do the thing, put a cross in the box. Nothing else. No app, no colours, no notes.\n\nIt works because you can't argue with paper. A feeling says \"I've been working so hard lately\". The sheet says four crosses in nine days.\n\nIt also works the other way. On a day you feel useless, the sheet may say eight out of nine, and the feeling loses.\n\nChoose one habit only. If you track six, you will spend your energy on the sheet.\n\nWhich one box would change your month if it was full by the 31st?\n\nShare this with someone who trusts their feelings more than their calendar.",
+  "media": "media/li-1000.png",
+  "media_title": "What you count is what you keep."
+ }
+}

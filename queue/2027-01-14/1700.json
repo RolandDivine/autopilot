@@ -1,0 +1,16 @@
+{
+ "title": "Close three small tasks today. Start not",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Close three small tasks today. Start nothing new.\n\nYou'll sleep better than after a ten hour day."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

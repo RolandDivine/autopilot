@@ -1,0 +1,16 @@
+{
+ "title": "Before you download another app, try pap",
+ "kind": "building",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Before you download another app, try paper for a week.\n\nIf paper fails, the app will too."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

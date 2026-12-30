@@ -1,0 +1,16 @@
+{
+ "title": "\"Would you pay for this?\" gets a polite ",
+ "kind": "building",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "\"Would you pay for this?\" gets a polite answer.\n\n\"It's $5, do you want it?\" gets an honest one."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "title": "The machine made a promise",
+ "kind": "business",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "More companies are letting AI talk to their customers. Before yours does, answer one question.\n\nWho is responsible when it is wrong?\n\nIn 2024 a Canadian tribunal answered it for one airline. Its chatbot had told a grieving passenger he could claim a discount after buying his ticket. The airline said that wasn't its policy, and argued that the chatbot was responsible for its own words. The airline lost.\n\nSo before you switch one on:\n\nWrite down what it may never promise: prices, refunds, legal or medical answers.\nGive it one source of truth, and update that source.\nLet people reach a human in one step.\nRead twenty real conversations every week.\n\nAI can carry the work. It can't carry the blame.\n\nI help teams plan this before it becomes expensive. My email is rolanddivine15@gmail.com",
+  "media": "media/chatbot.pdf",
+  "media_title": "If your bot says it, you said it"
+ }
+}

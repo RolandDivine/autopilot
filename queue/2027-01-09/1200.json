@@ -1,0 +1,16 @@
+{
+ "title": "Don't build a shop first. Borrow a shelf",
+ "kind": "building",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Don't build a shop first. Borrow a shelf.\n\nGo where your customers already are. Your own place can come after the tenth sale."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

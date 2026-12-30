@@ -1,0 +1,16 @@
+{
+ "title": "\"Write me a proposal\" is what you'd shou",
+ "kind": "ai",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "\"Write me a proposal\" is what you'd shout at someone running past.\n\nGive AI a role, a reader, real facts, an example and limits. Then ask what it wasn't sure about."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

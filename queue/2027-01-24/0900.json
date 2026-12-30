@@ -1,0 +1,16 @@
+{
+ "title": "Sunday review in three words.  Keep. Sto",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Sunday review in three words.\n\nKeep. Stop. Try.\n\nOne line each."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

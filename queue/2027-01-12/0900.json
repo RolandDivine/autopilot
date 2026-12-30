@@ -1,0 +1,16 @@
+{
+ "title": "Every loan has two prices. The monthly o",
+ "kind": "money",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Every loan has two prices. The monthly one, and the total on the last day.\n\nSellers say the first. You should ask for the second."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

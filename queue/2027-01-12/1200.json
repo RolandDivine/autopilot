@@ -1,0 +1,16 @@
+{
+ "title": "AI made the pictures. I made the choices",
+ "kind": "ai",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "AI made the pictures. I made the choices.\n\nThe first second, the person we worry about, the turn, the facts, the last line.\n\nWeak choices with better software give you a prettier boring video."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

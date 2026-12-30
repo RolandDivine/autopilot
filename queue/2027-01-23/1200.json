@@ -1,0 +1,16 @@
+{
+ "title": "Read your three worst reviews with a cup",
+ "kind": "business",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Read your three worst reviews with a cup of tea.\n\nIgnore the tone. Write down what happened. Ask if it could happen again tomorrow."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

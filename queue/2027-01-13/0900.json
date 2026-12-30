@@ -1,0 +1,16 @@
+{
+ "title": "Before your company's chatbot goes live,",
+ "kind": "ai",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Before your company's chatbot goes live, write down what it may never promise.\n\nPrices. Refunds. Legal answers.\n\nIf your bot says it, you said it."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

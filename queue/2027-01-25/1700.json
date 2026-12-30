@@ -1,0 +1,16 @@
+{
+ "title": "A person who planted yesterday and a per",
+ "kind": "gen12",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "A person who planted yesterday and a person who did nothing look the same today.\n\nKeep watering."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

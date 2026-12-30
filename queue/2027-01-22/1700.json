@@ -1,0 +1,16 @@
+{
+ "title": "Every month you pay the landlord, the ph",
+ "kind": "money",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Every month you pay the landlord, the phone company and the shop.\n\nPut yourself in ten years on that list too."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

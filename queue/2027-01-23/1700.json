@@ -1,0 +1,16 @@
+{
+ "title": "You don't hate running. You hate looking",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "You don't hate running. You hate looking for the socks.\n\nFix the first five minutes."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

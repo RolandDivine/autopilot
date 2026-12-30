@@ -1,0 +1,16 @@
+{
+ "title": "Don't announce the goal to everyone.  Te",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Don't announce the goal to everyone.\n\nTell one person, and ask them to check on Friday."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

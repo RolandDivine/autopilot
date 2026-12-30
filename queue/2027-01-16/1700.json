@@ -1,0 +1,16 @@
+{
+ "title": "You're not a better builder because you'",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "You're not a better builder because you're exhausted. You're a slower one."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "title": "\"You're good at this. Have you thought a",
+ "kind": "gen12",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "\"You're good at this. Have you thought about charging for it?\"\n\nSomebody's next ten years might start with you saying that today."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "title": "You're not weak. Your phone is just clos",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "You're not weak. Your phone is just closer than your book.\n\nSwap them tonight."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

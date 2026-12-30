@@ -1,0 +1,16 @@
+{
+ "title": "Tell me what you do in one breath.  If y",
+ "kind": "coaching",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Tell me what you do in one breath.\n\nIf you needed a second one, your customer has already left."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

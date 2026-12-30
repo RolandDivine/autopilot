@@ -1,0 +1,14 @@
+{
+ "title": "Invite me to your room",
+ "kind": "invitation",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "If you run an event, a school or a team, this one is for you.\n\nI speak about three things.\n\nBuilding with AI: how one person can now do work that needed a team, and what AI should never be allowed to do alone.\n\nMarkets and risk: why people who are right still lose money, and how to think in chances instead of certainties.\n\nBuilding builders: how to raise people who can work without you.\n\nI use stories, real numbers and very few slides. I say \"I don't know\" when I don't know. My aim is that people leave with one thing they can do the next morning.\n\nIf your audience needs that this year, in Nigeria or anywhere else, write to me and tell me who will be in the room: rolanddivine15@gmail.com\n\nAnd if you know someone who organises events, please share this with them.",
+  "media": "media/li-1900.png",
+  "media_title": "I speak about building, AI and money. In plain words."
+ }
+}

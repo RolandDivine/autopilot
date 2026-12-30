@@ -1,0 +1,16 @@
+{
+ "title": "What do people keep asking you for help ",
+ "kind": "building",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "What do people keep asking you for help with?\n\nIt feels easy because you've practised it for years. To them it's a wall.\n\nThat could be your first product."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

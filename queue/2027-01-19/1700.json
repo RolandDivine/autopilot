@@ -1,0 +1,16 @@
+{
+ "title": "Whoever gets your first hour usually get",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Whoever gets your first hour usually gets your whole day."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

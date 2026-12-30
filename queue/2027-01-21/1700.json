@@ -1,0 +1,16 @@
+{
+ "title": "End the work day on purpose.  What I fin",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "End the work day on purpose.\n\nWhat I finished. Where I stopped. Tomorrow's first move. Then close it."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

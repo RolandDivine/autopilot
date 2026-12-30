@@ -1,0 +1,16 @@
+{
+ "title": "Do the job yourself for one week and wri",
+ "kind": "business",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Do the job yourself for one week and write down every step before you hire.\n\nHalf the steps will disappear."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "title": "Five days, one stuck thing.  Mon: define",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Five days, one stuck thing.\n\nMon: define finished. Tue: the ugly part. Wed: the next ugly part. Thu: remove. Fri: send."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

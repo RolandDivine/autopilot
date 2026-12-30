@@ -1,0 +1,16 @@
+{
+ "title": "Everyone plans the entry. Few plan the e",
+ "kind": "money",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Everyone plans the entry. Few plan the exit.\n\nBefore you buy anything, ask who has to be willing to buy it from you on a bad day."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

@@ -31,17 +31,22 @@ show("audience country", lambda: c._req("get", f"{c.user_id}/insights", params={
 
 def top_reels():
     """Roland, 7 Nov 2026: rank recent Reels by views (to pick what to repost on TikTok)."""
-    media = c._req("get", f"{c.user_id}/media", params={"fields": "id,timestamp,media_product_type,permalink,caption", "limit": 100}).get("data", [])
+    media, after = [], None
+    for _ in range(4):  # every post on the account, 100 a page
+        d = c._req("get", f"{c.user_id}/media", params={"fields": "id,timestamp,media_product_type,permalink,caption", "limit": 100, **({"after": after} if after else {})})
+        media += d.get("data", [])
+        after = ((d.get("paging") or {}).get("cursors") or {}).get("after")
+        if not after or not d.get("data"):
+            break
     rows = []
     for m in media:
-        if m.get("media_product_type") != "REELS":
-            continue
+        reel = m.get("media_product_type") == "REELS"
         try:
-            ins = c._req("get", f"{m['id']}/insights", params={"metric": "views,reach,saved,shares,ig_reels_avg_watch_time"}).get("data", [])
+            ins = c._req("get", f"{m['id']}/insights", params={"metric": "views,reach,saved,shares,likes,comments" + (",ig_reels_avg_watch_time" if reel else "")}).get("data", [])
             v = {i["name"]: i["values"][0]["value"] for i in ins}
         except Exception as e:  # noqa: BLE001
             v = {"err": str(e)[:80]}
-        rows.append((v.get("views", 0), m["timestamp"], (m.get("caption") or "")[:160].replace("\n", " "), v, m["permalink"], m["id"]))
+        rows.append((v.get("views", 0), m["timestamp"], (m.get("caption") or "")[:160].replace("\n", " "), v, m["permalink"], m["id"], "reel" if reel else "post"))
     for r in sorted(rows, key=lambda r: -(r[0] or 0)):
         print("REEL", json.dumps(r, ensure_ascii=False))
 

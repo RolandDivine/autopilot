@@ -1,5 +1,6 @@
 """God Eyes: the most viewed YouTube videos published in the last N hours.
 
+    python3 tools/god_eyes.py own          (our own videos, to avoid repeats)
     python3 tools/god_eyes.py [hours=24] [min_views=1000000] [out_folder=god_eyes_runs]
 
 Run it from a clone of this repo, branch divi-studios, with the gh CLI signed in. It sends one encrypted read-only job
@@ -47,6 +48,9 @@ def job(ops):
     return json.loads(Fernet(key).decrypt(c.encode()))
 
 
+if sys.argv[1:]==['own']:  # titles of our own videos, scheduled ones too, so no story is told twice
+    for v in job([{'op':'videos'}])[0]['ok']: print(v['id'],'|',v['snippet']['title'],'|',v['status'].get('publishAt') or v['status']['privacyStatus'],'|',v['statistics'].get('viewCount','0'))
+    raise SystemExit
 H=float(sys.argv[1]) if len(sys.argv)>1 else 24; M=int(sys.argv[2]) if len(sys.argv)>2 else 1_000_000; OUT=sys.argv[3] if len(sys.argv)>3 else 'god_eyes_runs'
 now=dt.datetime.now(dt.timezone.utc); a=(now-dt.timedelta(hours=H)).strftime('%Y-%m-%dT%H:%M:%SZ')
 Q=['true story','story time animated','heist|scam|FBI|CIA story','motivation','motivational speech','mystery explained','how did this survive','crime story','the man who','why does explained','love story animated','mindset']
@@ -64,8 +68,13 @@ fit=[v for v in r['videos'] if v['views']>=M and 15<=v['sec']<=1500 and v['cat']
 print(f,'| seen',r['seen'],'| published in window',len(r['videos']),'| over',f'{M:,}',sum(v['views']>=M for v in r['videos']),'| short list',len(fit))
 words=lambda t:{w for w in re.findall(r"[a-z']{5,}",t.lower()) if w not in ('shorts','video','short','viral','trending','funny','comedy','youtube','shortsfeed','official','india','indian','motivation','would','every','vertical','youtubeshorts','about','there','their','being','after','could','never','still','people','first','other','these','which','while','where','makes','gameplay','bikin','para','cuando','todos')}
 ct={}
+live={}
 for v in r['videos']:
+    if v['live']!='none' or v['paid'] or v['sec']>1500 or v['cat'] in SKIP:
+        for w in words(v['title']): live[w]=live.get(w,0)+v['views']
+        continue
     for w in words(v['title']): ct.setdefault(w,[]).append(v)
-print('hot words (videos, total views):',', '.join(f"{w} {len(l)}x {sum(x['views'] for x in l)/1e6:.0f}M" for w,l in sorted(ct.items(),key=lambda x:-sum(y['views'] for y in x[1])*(len(x[1])>2))[:14] if len({x['channelId'] for x in l})>2 and sum(x['views'] for x in l)>=5e6))
+print('live-stream crazes (weak proof):',', '.join(f'{w} {n/1e6:.0f}M' for w,n in sorted(live.items(),key=lambda x:-x[1])[:6]))
+print('hot words in short-list type videos (videos, total views):',', '.join(f"{w} {len(l)}x {sum(x['views'] for x in l)/1e6:.0f}M" for w,l in sorted(ct.items(),key=lambda x:-sum(y['views'] for y in x[1])*(len(x[1])>2))[:14] if len({x['channelId'] for x in l})>2 and sum(x['views'] for x in l)>=5e6))
 print('views | per hour | age h | subs | like% | length s | id | title | channel | lang')
 for v in fit: print(f"{v['views']/1e6:.1f}M {v['perHour']/1e3:.0f}k/h {v['hours']}h {v.get('subs',0)/1e3:.0f}k {v['likePct']}% {v['sec']}s {v['id']} | {v['title'][:80]} | {v['channel'][:24]} | {v['lang']}")

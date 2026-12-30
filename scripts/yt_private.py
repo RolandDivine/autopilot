@@ -131,7 +131,16 @@ def run(c, o):
                         "dur": v["contentDetails"].get("duration", ""), "cat": sn.get("categoryId"), "live": sn.get("liveBroadcastContent"),
                         "lang": sn.get("defaultAudioLanguage", ""), "tags": sn.get("tags", [])[:12], "desc": sn.get("description", "")[:300], "via": v["_via"][:4]})
         out.sort(key=lambda x: -x["views"])
-        return {"seen": len(found), "notes": notes, "videos": out[:o.get("top", 150)]}
+        out = out[:o.get("top", 150)]
+        chs = list({v["channelId"] for v in out})
+        subs = {}
+        for i in range(0, len(chs), 50):
+            for x in c.api("GET", "channels", {"part": "statistics", "id": ",".join(chs[i:i + 50])}).get("items", []):
+                subs[x["id"]] = {"subs": int(x["statistics"].get("subscriberCount", 0)), "chViews": int(x["statistics"].get("viewCount", 0)),
+                                 "chVideos": int(x["statistics"].get("videoCount", 0))}
+        for v in out:
+            v.update(subs.get(v["channelId"], {}))
+        return {"seen": len(found), "notes": notes, "videos": out}
     raise ValueError("unknown op")
 
 

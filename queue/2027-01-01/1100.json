@@ -1,0 +1,19 @@
+{
+ "title": "missing",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Everyone is planning day 1. Plan day 8.\n\nSo many people stop in the second week that Strava named it Quitter's Day.\n\nOne missed day makes almost no difference to a habit. Decide today what you'll do when you miss one.",
+    "media": [
+     "../../studio/explainers/the-missing-step/the-missing-step.mp4"
+    ]
+   }
+  ]
+ }
+}

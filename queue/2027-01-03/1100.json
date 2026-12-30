@@ -1,0 +1,19 @@
+{
+ "title": "trend-funding",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "\"Startup funding is up\" can be true while most founders get nothing.\n\nAs of November 2026, five deals had taken 84% of the money African startups raised this year.\n\nA paying customer is a better plan than a famous investor.",
+    "media": [
+     "../../assets/reels/x/trend-funding.mp4"
+    ]
+   }
+  ]
+ }
+}

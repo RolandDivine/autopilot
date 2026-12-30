@@ -1,0 +1,19 @@
+{
+ "title": "trend-adoption",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "People don't adopt crypto because they love technology. They adopt it where the old system fails them.\n\nOver $92 billion of it moved into Nigeria in a single year. Weak currency, slow transfers, global work.\n\nThe need is real. So are the scams.",
+    "media": [
+     "../../assets/reels/trend-adoption.mp4"
+    ]
+   }
+  ]
+ }
+}

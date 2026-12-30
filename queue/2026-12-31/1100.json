@@ -1,0 +1,19 @@
+{
+ "title": "trend-aijobs",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Don't compete with AI. Manage it.\n\nIn May 2026, AI was the top reason US companies gave for layoffs. Repetitive, easy-to-check tasks go first.\n\nLearn one tool deeply, hand it the boring work, and get known for judgement and trust.",
+    "media": [
+     "../../assets/reels/x/trend-aijobs.mp4"
+    ]
+   }
+  ]
+ }
+}

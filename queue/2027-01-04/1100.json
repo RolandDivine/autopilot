@@ -1,0 +1,19 @@
+{
+ "title": "week-hustle",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "The honest AI side hustle sounds boring.\n\nAnswering reviews for a local shop. Cutting long videos into clips. Writing product descriptions.\n\nIt's real work and results vary. If someone wants you to pay first to earn with AI, walk away.",
+    "media": [
+     "../../assets/reels/x/week-hustle.mp4"
+    ]
+   }
+  ]
+ }
+}

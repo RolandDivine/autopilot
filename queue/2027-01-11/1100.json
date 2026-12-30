@@ -1,0 +1,19 @@
+{
+ "title": "kobo15",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "What do the fake romance, the fake support agent and the cloned voice have in common? They all need you to hurry.\n\nSo the best security tool you own is a pause.\n\nHang up. Call back on a number you already know.",
+    "media": [
+     "../../assets/reels/kobo-money-part-15-hook.mp4"
+    ]
+   }
+  ]
+ }
+}

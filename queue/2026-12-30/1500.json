@@ -1,0 +1,19 @@
+{
+ "title": "life-wrapped",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Your most-used excuse of 2026 is worth more than your top 5 wins.\n\nGive any AI chat 10 real moments from your year, wins and losses. Ask for the excuse you repeat and a theme for 2027.\n\nTell it to be honest, not nice.",
+    "media": [
+     "../../assets/reels/x/life-wrapped.mp4"
+    ]
+   }
+  ]
+ }
+}

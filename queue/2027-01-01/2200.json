@@ -1,0 +1,19 @@
+{
+ "title": "week-future",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Even the people building AI call 2027 highly uncertain. Plan for that.\n\nIn December 2026 they predicted big breakthroughs and big risks. Other forecasters are split.\n\nWrite down what only you know, and show your work in public.",
+    "media": [
+     "../../assets/reels/x/week-future.mp4"
+    ]
+   }
+  ]
+ }
+}

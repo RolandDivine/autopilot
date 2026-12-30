@@ -1,0 +1,19 @@
+{
+ "title": "ex15",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "The strongest password is the one that doesn't exist.\n\nA passkey lives on your device and only works on the real site, so a fake page has nothing to steal.\n\nStop blaming people for weak passwords. Give them something better. Follow along.",
+    "media": [
+     "../../assets/reels/ex15-passkeys-cut-hook.mp4"
+    ]
+   }
+  ]
+ }
+}

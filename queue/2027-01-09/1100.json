@@ -1,0 +1,19 @@
+{
+ "title": "trend-hackyear",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Crypto's weakest point is rarely the blockchain. It's the login, the website and the click.\n\nBy early November 2026, $9.2 billion was stolen that year, mostly through stolen keys, hijacked sites and poisoned code.\n\nDon't sign what you can't explain.",
+    "media": [
+     "../../assets/reels/trend-hackyear.mp4"
+    ]
+   }
+  ]
+ }
+}

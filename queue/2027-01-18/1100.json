@@ -1,0 +1,19 @@
+{
+ "title": "ex07",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "A crypto fee is the price of being in a hurry.\n\nBlock space is limited, so people bid to get in first. The same transfer can cost cents or many dollars.\n\nIf it isn't urgent, wait. Impatience is the most expensive setting in your wallet.",
+    "media": [
+     "../../assets/reels/ex07-gasfees-cut-hook.mp4"
+    ]
+   }
+  ]
+ }
+}

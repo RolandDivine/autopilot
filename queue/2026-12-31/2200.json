@@ -1,0 +1,19 @@
+{
+ "title": "fall",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "A 68% fall doesn't need a 68% climb to recover. It needs about 209%.\n\nThat is why professionals plan the loss before the win.\n\nEducation, not financial advice.",
+    "media": [
+     "../../studio/explainers/the-fall-and-the-climb/the-fall-and-the-climb.mp4"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "title": "ten",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "The name says 500. The money says ten.\n\nAbout $38 of every $100 in an S&P 500 fund sits in ten companies. That can help you or hurt you, but you should know it before you call it diversified.\n\nEducation, not financial advice.",
+    "media": [
+     "../../studio/explainers/ten-giants-one-building/ten-giants-one-building.mp4"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "title": "kobo10",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Owning crypto yourself is a responsibility before it's a freedom.\n\nYour wallet holds keys, and 12 or 24 words control everything. Whoever has them has the money. Lose them and it's gone.\n\nPaper, a safe place, never a screenshot.",
+    "media": [
+     "../../assets/reels/kobo-money-part-10-hook.mp4"
+    ]
+   }
+  ]
+ }
+}

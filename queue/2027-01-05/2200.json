@@ -1,0 +1,19 @@
+{
+ "title": "ex19",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "You can lose money without spending any of it.\n\nAt 10% inflation, what cost $1,000 now costs $1,100. The notes in your drawer look the same and buy less.\n\nKnow your country's rate. And distrust anyone using that fear to sell quick riches.",
+    "media": [
+     "../../assets/reels/ex19-inflation-cut-hook.mp4"
+    ]
+   }
+  ]
+ }
+}

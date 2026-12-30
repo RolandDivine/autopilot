@@ -1,0 +1,19 @@
+{
+ "title": "ex06",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "An exchange is a shop. People keep treating it like a vault.\n\nIn 2014, Mt. Gox stopped withdrawals with about 850,000 bitcoin missing. Customers waited a decade for repayments to start.\n\nBig and popular never meant safe.",
+    "media": [
+     "../../assets/reels/ex06-mtgox-cut-hook.mp4"
+    ]
+   }
+  ]
+ }
+}

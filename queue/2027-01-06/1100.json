@@ -1,0 +1,19 @@
+{
+ "title": "ex09",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Every family needs a code word, the way every house needs a lock.\n\nAI can copy a voice from a few seconds of audio. The script is always urgency, secrecy and a strange way to pay.\n\nPick the word tonight, before you need it.",
+    "media": [
+     "../../assets/reels/ex09-voiceclone-hook.mp4"
+    ]
+   }
+  ]
+ }
+}

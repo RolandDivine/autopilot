@@ -1,0 +1,19 @@
+{
+ "title": "ex10",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "\"The boss was on the call\" is no longer proof of anything.\n\nIn 2024, a finance worker at Arup sent about $25 million after a video meeting where everyone else was a deepfake.\n\nBig payments need a second check on a different channel.",
+    "media": [
+     "../../assets/reels/ex10-arup-hook.mp4"
+    ]
+   }
+  ]
+ }
+}

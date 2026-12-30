@@ -1,0 +1,19 @@
+{
+ "title": "trend-aibot",
+ "kind": "video",
+ "approved": true,
+ "linkedin": {
+  "enabled": false
+ },
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Before you trust an AI trading bot, do the maths.\n\n3% a day turns $1,000 into about $48 million in a year. Top hedge funds are happy with 20%.\n\nSo who is paying you? The next person's deposit. That isn't AI. It's a Ponzi.",
+    "media": [
+     "../../assets/reels/x/trend-aibot.mp4"
+    ]
+   }
+  ]
+ }
+}

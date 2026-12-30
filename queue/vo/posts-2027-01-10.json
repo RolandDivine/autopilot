@@ -1,15 +1,30 @@
 {
- "liclip-the-cereal-that-saved-them": {
-  "video": "studio/cutaway/stories/the-cereal-that-saved-them.mp4",
-  "cover": "assets/covers/the-cereal-that-saved-them.jpg",
-  "title": "How $40 Cereal Boxes Kept Airbnb Alive",
+ "liclip-the-king-of-friday": {
+  "video": "studio/cutaway/stories/the-king-of-friday.mp4",
+  "cover": "assets/covers/the-king-of-friday.jpg",
+  "title": "Where Does Your Salary Go? The King of Friday",
+  "youtube": true,
+  "playlist": "Crypto & Money Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Where does your salary go? Ask the king of Friday.\n\nEveryone gets paid before he does. So on payday, a small amount leaves his account first, even $10. Then he spends the rest without guilt.\n\nSome people really do earn too little, and that's a different problem.\n\nWhat gets your money first?\n\nLike it, follow or subscribe for the next one, and share this with whoever always pays for everyone.\n\nAnimated in code, AI voice.\n\n#PayYourselfFirst #MoneyTips #Payday #Saving #PersonalFinance",
+  "li_text": "Where does your salary go? Ask the king of Friday.\n\nEveryone gets paid before he does. So on payday, a small amount leaves his account first, even $10. Then he spends the rest without guilt.\n\nSome people really do earn too little, and that's a different problem.\n\nWhat gets your money first?\n\nFollow for the next one, and send this to whoever always pays for everyone.\n\nAnimated in code, AI voice.\n\n#PayYourselfFirst #MoneyTips #Payday #Saving #PersonalFinance",
+  "at": "13:00",
+  "approved": true,
+  "x_text": "If you save what's left, you've agreed to be paid last.\n\nMove a small amount on payday, even $10, before anyone else gets theirs. Then spend the rest without guilt.\n\nSome incomes really are too low. That needs a different answer."
+ },
+ "liclip-the-first-yes": {
+  "video": "studio/cutaway/stories/the-first-yes.mp4",
+  "cover": "assets/covers/the-first-yes.jpg",
+  "title": "How to Get Your First Customer When Nobody Knows You",
   "youtube": true,
   "playlist": "Build a Business",
   "linkedin": true,
   "facebook": false,
-  "reel_caption": "$40 cereal boxes kept Airbnb alive.\n\nIn 2008 the founders were living on credit cards. They sold election-themed cereal and made about $30,000. It didn't fix the business. It bought them time.\n\nDon't copy the credit cards. Copy the question: what else could we sell by Friday?\n\nWhat could you sell by Friday?\n\nFollow for the next one, and send this to a founder who's nearly out of road.\n\nAnimated in code, AI voice.\n\n#Airbnb #Startup #Founder #Entrepreneur #BusinessStory",
-  "li_text": "$40 cereal boxes kept Airbnb alive.\n\nIn 2008 the founders were living on credit cards. They sold election-themed cereal and made about $30,000. It didn't fix the business. It bought them time.\n\nDon't copy the credit cards. Copy the question: what else could we sell by Friday?\n\nWhat could you sell by Friday?\n\nFollow for the next one, and send this to a founder who's nearly out of road.\n\nAnimated in code, AI voice.\n\n#Airbnb #Startup #Founder #Entrepreneur #BusinessStory",
-  "at": "13:00",
-  "approved": true
+  "reel_caption": "How do you get your first customer when nobody knows you?\n\nStop writing about your product, your launch, your dream. Write about their problem: I saw you're short of staff at weekends. Can I fix that for one Saturday, free, and you tell me the truth?\n\nThen ask: who else has this problem?\n\nHow did you get your first yes?\n\nLike it, follow or subscribe for the next one, and share this with someone waiting for their first yes.\n\nAnimated in code, AI voice.\n\n#FirstCustomer #SmallBusiness #SalesTips #Startup #Entrepreneur",
+  "li_text": "How do you get your first customer when nobody knows you?\n\nStop writing about your product, your launch, your dream. Write about their problem: I saw you're short of staff at weekends. Can I fix that for one Saturday, free, and you tell me the truth?\n\nThen ask: who else has this problem?\n\nHow did you get your first yes?\n\nFollow for the next one, and send this to someone waiting for their first yes.\n\nAnimated in code, AI voice.\n\nThis story first ran on my Instagram (@defi_ring_master) and YouTube (@rolanddivinehq). Follow me there for a new one every day.\n\n#FirstCustomer #SmallBusiness #SalesTips #Startup #Entrepreneur",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "Why do first customers ignore good founders? The message is about the founder.\n\nDrop the product, the launch and the dream. Name their problem, offer to fix it once for free, and ask for the truth.\n\nThen ask who else has it."
  }
 }

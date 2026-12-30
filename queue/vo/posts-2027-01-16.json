@@ -1,15 +1,30 @@
 {
- "liclip-the-man-who-sold-at-the-bottom": {
-  "video": "studio/cutaway/stories/the-man-who-sold-at-the-bottom.mp4",
-  "cover": "assets/covers/the-man-who-sold-at-the-bottom.jpg",
-  "title": "Should You Sell When the Market Crashes? What 2020 Taught Us",
+ "liclip-the-taxi-with-no-address": {
+  "video": "studio/explainers/the-taxi-with-no-address/the-taxi-with-no-address.mp4",
+  "cover": "assets/covers/the-taxi-with-no-address.jpg",
+  "title": "How to Write Better AI Prompts: The 4-Part Address",
   "youtube": true,
-  "playlist": "Crypto & Money Explained",
+  "playlist": "AI Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Getting rubbish answers from AI? You forgot to give it the address.\n\nHow do I write a better AI prompt? Use 4 parts: role, task, context, format. Google's own guide uses the same four and calls the first one persona.\n\nBefore: \"Help my bakery.\" After: \"Act as a copywriter. Write 3 captions for my bakery's Saturday sale on sourdough. Audience: local families. Under 15 words each, friendly tone.\"\n\nHow long should it be? Google says its most successful prompts average about 21 words, while people often type fewer than 9.\n\nA better prompt gives a better draft, not a guaranteed fact. Check names, numbers and claims.\n\nShort prompt or long prompt: what do you use?\n\nLike it, follow or subscribe for the next story, and share this with someone who says AI is useless.\n\nAI-made animation and voice.\n\n#AIPrompts #ChatGPT #PromptEngineering #AITips #Productivity",
+  "li_text": "Getting rubbish answers from AI? You forgot to give it the address.\n\nHow do I write a better AI prompt? Use 4 parts: role, task, context, format. Google's own guide uses the same four and calls the first one persona.\n\nBefore: \"Help my bakery.\" After: \"Act as a copywriter. Write 3 captions for my bakery's Saturday sale on sourdough. Audience: local families. Under 15 words each, friendly tone.\"\n\nHow long should it be? Google says its most successful prompts average about 21 words, while people often type fewer than 9.\n\nA better prompt gives a better draft, not a guaranteed fact. Check names, numbers and claims.\n\nShort prompt or long prompt: what do you use?\n\nFollow for the next story, and send this to someone who says AI is useless.\n\nAI-made animation and voice.\n\n#AIPrompts #ChatGPT #PromptEngineering #AITips #Productivity",
+  "at": "13:00",
+  "approved": true,
+  "x_text": "Why does AI give so many people weak answers? They get in the taxi without an address.\n\nGive it a role, a task, the context and a format. Then check the facts it returns.\n\nClear instructions are a leadership skill, with people and with AI."
+ },
+ "liclip-the-shop-on-the-empty-island": {
+  "video": "studio/explainers/the-shop-on-the-empty-island/the-shop-on-the-empty-island.mp4",
+  "cover": "assets/covers/the-shop-on-the-empty-island.jpg",
+  "title": "Why Startups Fail: The App Nobody Asked For",
+  "youtube": true,
+  "playlist": "Build a Business",
   "linkedin": true,
   "facebook": false,
-  "reel_caption": "Should you sell when the market crashes?\n\nIn 2020 the S&P 500 fell 34% in 33 days and was back at a record by 18 August. Other crashes took years to recover.\n\nDecide on a calm day what you'll do on a terrible one, and write it down. Education only, not financial advice.\n\nHow far could you watch it fall?\n\nFollow for the next one, and send this to someone who checks their account at midnight.\n\nAnimated in code, AI voice.\n\n#Investing #StockMarket #SP500 #MoneyMindset #PersonalFinance",
-  "li_text": "Should you sell when the market crashes?\n\nIn 2020 the S&P 500 fell 34% in 33 days and was back at a record by 18 August. Other crashes took years to recover.\n\nDecide on a calm day what you'll do on a terrible one, and write it down. Education only, not financial advice.\n\nHow far could you watch it fall?\n\nFollow for the next one, and send this to someone who checks their account at midnight.\n\nAnimated in code, AI voice.\n\n#Investing #StockMarket #SP500 #MoneyMindset #PersonalFinance",
-  "at": "13:00",
-  "approved": true
+  "reel_caption": "Building an app right now? Talk to 5 people before you add another feature.\n\nWhy do startups fail? CB Insights studied 431 venture-backed companies that shut down since 2023. 43% had poor product-market fit, meaning too few people wanted it enough.\n\nIsn't money the real reason? 70% ran out of capital. Companies could list more than one reason, so the two overlap.\n\nWhat should I ask users? Not \"would you use this?\" Ask when the problem last hurt, what they did, and what it cost them.\n\n5 chats won't prove a market. They can show you a wrong turn while it's still cheap. Education, not financial advice.\n\nBuild first or ask first: which are you?\n\nLike it, follow or subscribe for the next story, and share this with the friend with a secret app idea.\n\nAI-made animation and voice.\n\n#Startups #StartupTips #Founders #ProductMarketFit #Entrepreneur",
+  "li_text": "Building an app right now? Talk to 5 people before you add another feature.\n\nWhy do startups fail? CB Insights studied 431 venture-backed companies that shut down since 2023. 43% had poor product-market fit, meaning too few people wanted it enough.\n\nIsn't money the real reason? 70% ran out of capital. Companies could list more than one reason, so the two overlap.\n\nWhat should I ask users? Not \"would you use this?\" Ask when the problem last hurt, what they did, and what it cost them.\n\n5 chats won't prove a market. They can show you a wrong turn while it's still cheap. Education, not financial advice.\n\nBuild first or ask first: which are you?\n\nFollow for the next story, and send this to the friend with a secret app idea.\n\nAI-made animation and voice.\n\nThis story first ran on my Instagram (@defi_ring_master) and YouTube (@rolanddivinehq). Follow me there for a new one every day.\n\n#Startups #StartupTips #Founders #ProductMarketFit #Entrepreneur",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "\"Would you use this?\" is the most misleading question in startups.\n\nAsk when the problem last hurt, what they did, and what it cost them.\n\nOf 431 failed startups CB Insights studied, 43% had poor product-market fit. Listen before you build."
  }
 }

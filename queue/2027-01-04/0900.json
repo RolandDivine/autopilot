@@ -1,0 +1,16 @@
+{
+ "title": "First hour",
+ "kind": "discipline",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Give the first hour of your Monday to your own work.\n\nThe inbox will still be there. It has never once run out."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

@@ -1,0 +1,67 @@
+name: x-admin
+
+# X jobs for @RolandDivine2: post videos and posts, list my posts, save mentions, approved replies, approved deletes.
+# See scripts/x_admin.py. Messages are left out on purpose: this repo's logs are public.
+on:
+  workflow_dispatch:
+    inputs:
+      ops:
+        description: "JSON list of ops"
+        required: true
+        type: string
+      dry_run:
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: x-admin
+  cancel-in-progress: false
+
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        timeout-minutes: 6
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/
+            !/studio/
+            !/research/
+            !/archive/
+      - name: Fetch the media these ops need
+        env:
+          OPS: ${{ inputs.ops }}
+        run: |
+          python3 - <<'PY' | while read -r f; do git sparse-checkout add "/$f"; done
+          import json, os, re
+          for o in json.loads(os.environ["OPS"]):
+              for p in [o.get("path")] + (o.get("media") or []):
+                  if p and re.fullmatch(r"[\w./-]+", p) and ".." not in p: print(p)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scripts/x_admin.py
+        env:
+          OPS: ${{ inputs.ops }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+      - name: Save results
+        if: always() && !inputs.dry_run
+        run: |
+          git config user.name autopilot
+          git config user.email autopilot@users.noreply.github.com
+          git add state log
+          git diff --cached --quiet || (git commit -qm "x: results" && git pull -q --rebase && git push -q)

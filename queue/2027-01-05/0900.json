@@ -1,0 +1,16 @@
+{
+ "title": "Score the three",
+ "kind": "gen12",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Invest: know where your money goes.\nBuild: make something a person can use.\nBecome: keep the promises you make to yourself.\n\nScore each from 1 to 5. Work on the lowest one this week."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "title": "Being right is overrated",
+ "kind": "money basics",
+ "approved": true,
+ "x": {
+  "enabled": false
+ },
+ "linkedin": {
+  "enabled": true,
+  "text": "Two traders each make 100 trades.\n\nThe first wins 70 of them. The second wins only 45.\n\nWho made money?\n\nTrader one wins $50 each time and loses $150 each time.\n70 wins x $50 = $3,500\n30 losses x $150 = $4,500\nResult: $1,000 down.\n\nTrader two wins $200 each time and loses $100 each time.\n45 wins x $200 = $9,000\n55 losses x $100 = $5,500\nResult: $3,500 up, before fees.\n\nThe one who was wrong more often did better. These are made-up numbers to show the idea, and real markets are messier. Many people who trade lose money.\n\nThe lesson travels well beyond trading. In my course I call it thinking in probabilities. Stop asking only \"how often am I right?\" Ask also \"what does it cost me when I'm wrong, and what do I gain when I'm right?\"\n\nUse it on a job offer, a new product, a loan to a friend.\n\nEducation, not financial advice.\n\nWhich trader did you pick before you saw the sums?\n\nFollow for more of these, and share it with a friend who loves being right."
+ }
+}

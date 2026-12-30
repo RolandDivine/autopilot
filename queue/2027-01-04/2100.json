@@ -1,0 +1,16 @@
+{
+ "title": "Delete one feature",
+ "kind": "building builders",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Tonight, remove one feature from your plan.\n\nIf nobody would complain, it was never a feature. It was a delay."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

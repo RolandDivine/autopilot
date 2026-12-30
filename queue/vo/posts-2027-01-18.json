@@ -1,15 +1,30 @@
 {
- "liclip-the-new-intern": {
-  "video": "studio/cutaway/stories/the-new-intern.mp4",
-  "cover": "assets/covers/the-new-intern.jpg",
-  "title": "What Is an AI Agent? Give It One Key, Not All of Them",
+ "liclip-the-leaky-bucket": {
+  "video": "studio/explainers/the-leaky-bucket/the-leaky-bucket.mp4",
+  "cover": "assets/covers/the-leaky-bucket.jpg",
+  "title": "How to Study Effectively: Rereading Is a Leaky Bucket",
   "youtube": true,
-  "playlist": "AI Explained",
-  "linkedin": true,
+  "playlist": "Discipline & Growth",
+  "linkedin": false,
   "facebook": false,
-  "reel_caption": "What is an AI agent? A worker you give keys to.\n\nA chatbot talks. An agent does things: it can read your email, move files and spend money. A hidden instruction inside an email can trick it.\n\nStart with one key and one room. Let it write the email, but you press send.\n\nWhich key would you never hand over?\n\nFollow for the next one, and send this to someone who just switched on an agent.\n\nAnimated in code, AI voice.\n\n#AI #AIAgents #CyberSecurity #TechExplained #FutureOfWork",
-  "li_text": "What is an AI agent? A worker you give keys to.\n\nA chatbot talks. An agent does things: it can read your email, move files and spend money. A hidden instruction inside an email can trick it.\n\nStart with one key and one room. Let it write the email, but you press send.\n\nWhich key would you never hand over?\n\nFollow for the next one, and send this to someone who just switched on an agent.\n\nAnimated in code, AI voice.\n\n#AI #AIAgents #CyberSecurity #TechExplained #FutureOfWork",
+  "reel_caption": "Studying for an exam or a new skill? Stop reading page 40 again.\n\nDoes rereading work? For about 5 minutes. In a 2006 study, students who only reread recalled 81% of a passage right away. Those who tested themselves recalled 75%.\n\nWhat happened a week later? It flipped. Self-testers remembered 61%. Rereaders remembered 40%.\n\nHow do I test myself? Read once, close it, write down everything you can. Open it, fix the gaps, and try again in 2 days.\n\nThat study used short passages and college students. You still need one good read before you test.\n\nHighlighter or blank page: how do you study?\n\nLike it, follow or subscribe for the next story, and share this with someone with an exam coming.\n\nAI-made animation and voice.\n\n#StudyTips #ActiveRecall #HowToStudy #ExamTips #Discipline",
+  "li_text": "Studying for an exam or a new skill? Stop reading page 40 again.\n\nDoes rereading work? For about 5 minutes. In a 2006 study, students who only reread recalled 81% of a passage right away. Those who tested themselves recalled 75%.\n\nWhat happened a week later? It flipped. Self-testers remembered 61%. Rereaders remembered 40%.\n\nHow do I test myself? Read once, close it, write down everything you can. Open it, fix the gaps, and try again in 2 days.\n\nThat study used short passages and college students. You still need one good read before you test.\n\nHighlighter or blank page: how do you study?\n\nFollow for the next story, and send this to someone with an exam coming.\n\nAI-made animation and voice.\n\n#StudyTips #ActiveRecall #HowToStudy #ExamTips #Discipline",
   "at": "13:00",
-  "approved": true
+  "approved": true,
+  "x_text": "Rereading feels like learning. That feeling is the problem.\n\nIn a 2006 study, a week later, self-testers remembered 61% and rereaders 40%.\n\nIf you train a team, end with a blank page. I build and teach this in public. Follow along."
+ },
+ "liclip-the-coin-on-the-scales": {
+  "video": "studio/explainers/the-coin-on-the-scales/the-coin-on-the-scales.mp4",
+  "cover": "assets/covers/the-coin-on-the-scales.jpg",
+  "title": "Can Bitcoin Go to Zero? The Honest Case For and Against",
+  "youtube": true,
+  "playlist": "Crypto & Money Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Own Bitcoin, or argue about it? Here's the hardest question, told straight.\n\nCan Bitcoin go to zero? In theory, yes. It pays no income, so its price rests on what the next buyer will pay. A serious code flaw or a future quantum computer could break that trust.\n\nWhat's the case against? Zero means every buyer leaves. On 27 December 2026 it was still valued at about $989 billion, and in June exchange-traded funds held roughly 6% of all coins.\n\nSo what do I do with that? Ask one thing: if it went to $0, could you still pay your bills? If not, the amount is the problem.\n\nNobody can put an exact chance on this. Big value today is not a floor. Education, not financial advice.\n\nBitcoin at zero one day: possible or impossible?\n\nLike it, follow or subscribe for the next story, and share this with the friend who's too sure either way.\n\nAI-made animation and voice.\n\n#Bitcoin #CanBitcoinGoToZero #Crypto #BitcoinDebate #Investing",
+  "li_text": "Own Bitcoin, or argue about it? Here's the hardest question, told straight.\n\nCan Bitcoin go to zero? In theory, yes. It pays no income, so its price rests on what the next buyer will pay. A serious code flaw or a future quantum computer could break that trust.\n\nWhat's the case against? Zero means every buyer leaves. On 27 December 2026 it was still valued at about $989 billion, and in June exchange-traded funds held roughly 6% of all coins.\n\nSo what do I do with that? Ask one thing: if it went to $0, could you still pay your bills? If not, the amount is the problem.\n\nNobody can put an exact chance on this. Big value today is not a floor. Education, not financial advice.\n\nBitcoin at zero one day: possible or impossible?\n\nFollow for the next story, and send this to the friend who's too sure either way.\n\nAI-made animation and voice.\n\n#Bitcoin #CanBitcoinGoToZero #Crypto #BitcoinDebate #Investing",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "Can Bitcoin go to zero? In theory, yes. Anyone who says it's impossible is selling certainty.\n\nThe useful question is whether you could still pay your bills if it did. If not, the amount is the problem.\n\nEducation, not financial advice."
  }
 }

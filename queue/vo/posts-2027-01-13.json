@@ -1,15 +1,30 @@
 {
- "liclip-the-two-sisters": {
-  "video": "studio/cutaway/stories/the-two-sisters.mp4",
-  "cover": "assets/covers/the-two-sisters.jpg",
-  "title": "Start Investing at 25 or 35? Same $100 a Month",
+ "liclip-the-price-she-was-afraid-to-say": {
+  "video": "studio/cutaway/stories/the-price-she-was-afraid-to-say.mp4",
+  "cover": "assets/covers/the-price-she-was-afraid-to-say.jpg",
+  "title": "How Much Should I Charge? Say the Number, Then Stop Talking",
   "youtube": true,
-  "playlist": "Crypto & Money Explained",
+  "playlist": "Build a Business",
   "linkedin": true,
   "facebook": false,
-  "reel_caption": "Same $100 a month. One starts at 25, one at 35.\n\nIf both earned 6% a year, the first would have about $199,000 at 65 and the second about $100,000. She only put in $12,000 less.\n\n6% is just for comparing. Real returns jump around and nobody can promise them. And starting today still counts.\n\nWhat age did you start?\n\nFollow for the next one, and send this to your sister.\n\nAnimated in code, AI voice.\n\n#CompoundInterest #Investing #MoneyTips #PersonalFinance #Saving",
-  "li_text": "Same $100 a month. One starts at 25, one at 35.\n\nIf both earned 6% a year, the first would have about $199,000 at 65 and the second about $100,000. She only put in $12,000 less.\n\n6% is just for comparing. Real returns jump around and nobody can promise them. And starting today still counts.\n\nWhat age did you start?\n\nFollow for the next one, and send this to your sister.\n\nAnimated in code, AI voice.\n\n#CompoundInterest #Investing #MoneyTips #PersonalFinance #Saving",
+  "reel_caption": "How much should you charge? Say the number, then stop talking.\n\nThree sums: what does it cost, how many hours, and what do you need to live?\n\nSome people will leave. The right ones were waiting for you to believe it first.\n\nDo you say sorry after your price?\n\nLike it, follow or subscribe for the next one, and share this with the most talented person you know.\n\nAnimated in code, AI voice.\n\n#Pricing #SmallBusiness #Freelancer #Entrepreneur #KnowYourWorth",
+  "li_text": "How much should you charge? Say the number, then stop talking.\n\nThree sums: what does it cost, how many hours, and what do you need to live?\n\nSome people will leave. The right ones were waiting for you to believe it first.\n\nDo you say sorry after your price?\n\nFollow for the next one, and send this to the most talented person you know.\n\nAnimated in code, AI voice.\n\nThis story first ran on my Instagram (@defi_ring_master) and YouTube (@rolanddivinehq). Follow me there for a new one every day.\n\n#Pricing #SmallBusiness #Freelancer #Entrepreneur #KnowYourWorth",
   "at": "13:00",
-  "approved": true
+  "approved": true,
+  "x_text": "Before you name a price, know three numbers:\n\n1. What it costs you\n2. How many hours it takes\n3. What you need to live\n\nThen say it and stop talking. An apology after a price is a discount nobody asked for."
+ },
+ "liclip-her-handwriting": {
+  "video": "studio/cutaway/stories/her-handwriting.mp4",
+  "cover": "assets/covers/her-handwriting.jpg",
+  "title": "How to Use AI to Save Your Family Recipes Before They Fade",
+  "youtube": true,
+  "playlist": "AI Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "She found her mum's recipe book after the funeral. The ink was almost gone.\n\nAI can read faded handwriting. Take a clear photo of each page and ask it to type out every word and mark what it can't read. Then check it yourself, because it can guess wrong.\n\nIt can't tell you what \"a pinch\" means. Only she can. Call her tonight.\n\nWhose recipe would you save first?\n\nLike it, follow or subscribe for the next one, and share this with your brother or your sister.\n\nAnimated in code, AI voice.\n\n#AI #FamilyRecipes #AITips #Mum #LifeHacks",
+  "li_text": "She found her mum's recipe book after the funeral. The ink was almost gone.\n\nAI can read faded handwriting. Take a clear photo of each page and ask it to type out every word and mark what it can't read. Then check it yourself, because it can guess wrong.\n\nIt can't tell you what \"a pinch\" means. Only she can. Call her tonight.\n\nWhose recipe would you save first?\n\nFollow for the next one, and send this to your brother or your sister.\n\nAnimated in code, AI voice.\n\n#AI #FamilyRecipes #AITips #Mum #LifeHacks",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "The best use of AI may be saving what your family is about to lose.\n\nIt can type out a faded recipe book, and you must check its guesses. It can't tell you what your mother meant by \"a pinch\".\n\nAsk her while you can."
  }
 }

@@ -1,15 +1,30 @@
 {
- "liclip-the-card-that-smiled": {
-  "video": "studio/cutaway/stories/the-card-that-smiled.mp4",
-  "cover": "assets/covers/the-card-that-smiled.jpg",
-  "title": "The Minimum Payment Trap: $3,000 Can Take 15 Years",
+ "liclip-the-last-runner": {
+  "video": "studio/cutaway/stories/the-last-runner.mp4",
+  "cover": "assets/covers/the-last-runner.jpg",
+  "title": "He Finished Last at the Olympics, and We Still Know His Name",
   "youtube": true,
-  "playlist": "Crypto & Money Explained",
-  "linkedin": true,
+  "playlist": "Discipline & Growth",
+  "linkedin": false,
   "facebook": false,
-  "reel_caption": "The minimum payment trap: $3,000 can take 15 years.\n\nAt 22% interest with a typical minimum payment, $3,000 takes about 15 years and costs more than $7,000 in total. Fixed at $150 a month, it's gone in about 26 months.\n\nOur sums use 1% of the balance plus interest, with a $25 floor. Your card may differ, so check the box on your statement.\n\nDo you know your card's interest rate?\n\nFollow for the next one, and send this to someone who's scared to open the envelope.\n\nAnimated in code, AI voice.\n\n#CreditCardDebt #PersonalFinance #MoneyTips #DebtFree #MoneyLessons",
-  "li_text": "The minimum payment trap: $3,000 can take 15 years.\n\nAt 22% interest with a typical minimum payment, $3,000 takes about 15 years and costs more than $7,000 in total. Fixed at $150 a month, it's gone in about 26 months.\n\nOur sums use 1% of the balance plus interest, with a $25 floor. Your card may differ, so check the box on your statement.\n\nDo you know your card's interest rate?\n\nFollow for the next one, and send this to someone who's scared to open the envelope.\n\nAnimated in code, AI voice.\n\n#CreditCardDebt #PersonalFinance #MoneyTips #DebtFree #MoneyLessons",
+  "reel_caption": "He finished last at the Olympics, and we still know his name.\n\nMexico City, 1968. John Stephen Akhwari of Tanzania fell badly in the marathon, and 18 others had already stopped. He finished 57th out of 57, more than an hour after the winner.\n\nIt doesn't have to be fast. But if you're hurt, get help first, then come back.\n\nWhat are you still going to finish?\n\nLike it, follow or subscribe for the next one, and share this with someone who's limping and still going.\n\nAnimated in code, AI voice.\n\n#JohnStephenAkhwari #NeverGiveUp #Olympics #Motivation #Discipline",
+  "li_text": "He finished last at the Olympics, and we still know his name.\n\nMexico City, 1968. John Stephen Akhwari of Tanzania fell badly in the marathon, and 18 others had already stopped. He finished 57th out of 57, more than an hour after the winner.\n\nIt doesn't have to be fast. But if you're hurt, get help first, then come back.\n\nWhat are you still going to finish?\n\nFollow for the next one, and send this to someone who's limping and still going.\n\nAnimated in code, AI voice.\n\n#JohnStephenAkhwari #NeverGiveUp #Olympics #Motivation #Discipline",
   "at": "13:00",
-  "approved": true
+  "approved": true,
+  "x_text": "You can finish last and still be the one people remember.\n\nMexico City, 1968: John Stephen Akhwari fell badly, came 57th out of 57, and we still know his name.\n\nSpeed wins the race. Finishing builds the reputation."
+ },
+ "liclip-the-student-in-the-glass": {
+  "video": "studio/cutaway/stories/the-student-in-the-glass.mp4",
+  "cover": "assets/covers/the-student-in-the-glass.jpg",
+  "title": "Is ChatGPT Making You Stupid? What the MIT Study Really Says",
+  "youtube": true,
+  "playlist": "AI Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Is ChatGPT making you stupid?\n\nMIT researchers put sensors on 54 people while they wrote essays. The ChatGPT group showed the weakest brain activity and struggled to quote their own work. It's a small, early study that hadn't been peer reviewed.\n\nWrite it badly first. Then ask AI to question you, not answer for you.\n\nDo you write first, or ask AI first?\n\nLike it, follow or subscribe for the next one, and share this with a student you love.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #StudyTips #Students #Learning",
+  "li_text": "Is ChatGPT making you stupid?\n\nMIT researchers put sensors on 54 people while they wrote essays. The ChatGPT group showed the weakest brain activity and struggled to quote their own work. It's a small, early study that hadn't been peer reviewed.\n\nWrite it badly first. Then ask AI to question you, not answer for you.\n\nDo you write first, or ask AI first?\n\nFollow for the next one, and send this to a student you love.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #StudyTips #Students #Learning",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "AI can question your thinking or replace it. You choose which by who writes first.\n\nIn a small, early MIT study, people who wrote with ChatGPT struggled to quote their own essays.\n\nDraft it badly yourself. Then invite the machine in."
  }
 }

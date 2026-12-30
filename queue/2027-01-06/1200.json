@@ -1,0 +1,16 @@
+{
+ "title": "The honest calendar",
+ "kind": "coaching",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Tell me your priorities and I'll listen.\n\nShow me your calendar and I'll believe you."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

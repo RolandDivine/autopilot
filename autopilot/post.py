@@ -128,6 +128,11 @@ def run(dry_run=False, now_utc=None):
                         record(s.key, "linkedin", {"status": "posted", "urn": urn, "url": url})
                     notes.append(f"LinkedIn posted: {url}")
             except Exception as e:
+                if platform == "x" and "credits-depleted" in str(e):  # 30 Dec 2026: don't retry every 5 minutes or fail the run
+                    if not dry_run:
+                        record(s.key, "x", {"status": "skipped", "why": "X API credits empty"})
+                    notes.append("X skipped: API credits are empty (top up at console.x.com)")
+                    continue
                 errors += 1
                 traceback.print_exc()
                 notes.append(f"{platform}: **failed**: {str(e)[:400]}")

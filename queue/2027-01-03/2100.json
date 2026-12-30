@@ -1,0 +1,16 @@
+{
+ "title": "Advice or a listener",
+ "kind": "coaching",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Before you give a friend advice, ask:\n\n\"Do you want help with this, or do you want me to listen?\"\n\nIt saves both of you an argument."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

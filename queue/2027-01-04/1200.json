@@ -1,0 +1,16 @@
+{
+ "title": "A little uncomfortable",
+ "kind": "gen12",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Your first version should make you a little uncomfortable.\n\nIf it doesn't, you may have waited too long to show it."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

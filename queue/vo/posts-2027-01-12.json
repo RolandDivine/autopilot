@@ -1,15 +1,30 @@
 {
- "liclip-the-photo-that-lied": {
-  "video": "studio/cutaway/stories/the-photo-that-lied.mp4",
-  "cover": "assets/covers/the-photo-that-lied.jpg",
-  "title": "How to Tell If a Photo Is AI: Stop Counting Fingers",
+ "liclip-the-loan-to-a-friend": {
+  "video": "studio/cutaway/stories/the-loan-to-a-friend.mp4",
+  "cover": "assets/covers/the-loan-to-a-friend.jpg",
+  "title": "Should You Lend Money to a Friend?",
   "youtube": true,
-  "playlist": "AI Explained",
-  "linkedin": true,
+  "playlist": "Crypto & Money Explained",
+  "linkedin": false,
   "facebook": false,
-  "reel_caption": "How do you tell if a photo is AI? Stop counting fingers.\n\nLook around the picture instead. Who posted it first? Is any real newsroom showing it? What does an image search say about its age?\n\nAnd watch for the donate button.\n\nHave you ever been fooled by an AI photo?\n\nFollow for the next one, and send this to whoever shares everything.\n\nAnimated in code, AI voice.\n\n#AI #Deepfake #FakeNews #MediaLiteracy #OnlineSafety",
-  "li_text": "How do you tell if a photo is AI? Stop counting fingers.\n\nLook around the picture instead. Who posted it first? Is any real newsroom showing it? What does an image search say about its age?\n\nAnd watch for the donate button.\n\nHave you ever been fooled by an AI photo?\n\nFollow for the next one, and send this to whoever shares everything.\n\nAnimated in code, AI voice.\n\n#AI #Deepfake #FakeNews #MediaLiteracy #OnlineSafety",
+  "reel_caption": "Should you lend money to a friend?\n\nOnly lend what you could give away and never mention again. If you can't, say so kindly and help another way.\n\nAnd if you owe someone: send $10 and \"I haven't forgotten\". Silence costs more than the loan.\n\nWould you lend a friend $800?\n\nLike it, follow or subscribe for the next one, and share this with nobody. Just call him.\n\nAnimated in code, AI voice.\n\n#Friendship #MoneyTips #MoneyAndFriends #LifeLessons #RealTalk",
+  "li_text": "Should you lend money to a friend?\n\nOnly lend what you could give away and never mention again. If you can't, say so kindly and help another way.\n\nAnd if you owe someone: send $10 and \"I haven't forgotten\". Silence costs more than the loan.\n\nWould you lend a friend $800?\n\nFollow for the next one, and send this to nobody. Just call him.\n\nAnimated in code, AI voice.\n\n#Friendship #MoneyTips #MoneyAndFriends #LifeLessons #RealTalk",
   "at": "13:00",
-  "approved": true
+  "approved": true,
+  "x_text": "Never lend a friend money you couldn't give away.\n\nIf you can't afford to forget it, say no kindly and help another way.\n\nAnd if you're the one who owes, send something small and a message. Silence costs more than the loan."
+ },
+ "liclip-the-boy-at-the-window": {
+  "video": "studio/cutaway/stories/the-boy-at-the-window.mp4",
+  "cover": "assets/covers/the-boy-at-the-window.jpg",
+  "title": "Stop Comparing Yourself to Everyone Online",
+  "youtube": true,
+  "playlist": "Discipline & Growth",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Stop comparing yourself to everyone online.\n\nYou're comparing your whole house with somebody's front window. You can't see the unpaid car or the quiet kitchen.\n\nTurn the phone face down for one hour and look around the room you're in.\n\nWhat do you have that someone else is praying for?\n\nLike it, follow or subscribe for the next one, and share this with someone who thinks they're behind.\n\nAnimated in code, AI voice.\n\n#Comparison #SocialMedia #MentalWellbeing #Gratitude #Discipline",
+  "li_text": "Stop comparing yourself to everyone online.\n\nYou're comparing your whole house with somebody's front window. You can't see the unpaid car or the quiet kitchen.\n\nTurn the phone face down for one hour and look around the room you're in.\n\nWhat do you have that someone else is praying for?\n\nFollow for the next one, and send this to someone who thinks they're behind.\n\nAnimated in code, AI voice.\n\n#Comparison #SocialMedia #MentalWellbeing #Gratitude #Discipline",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "You know your whole house. You only see other people's front window.\n\nThat is why comparison online feels like losing. The unpaid car and the quiet kitchen never get posted.\n\nCompare less. Look around the room you're in."
  }
 }

@@ -1,0 +1,16 @@
+{
+ "title": "A copy, never the original",
+ "kind": "building builders",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Give an AI agent a copy of your work, never the original.\n\n\"Please don't delete anything\" is a request. A permission is a wall."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

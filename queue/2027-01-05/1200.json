@@ -1,0 +1,16 @@
+{
+ "title": "Risk and reward",
+ "kind": "money basics",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Risk $50 to make $200 and one win pays for four losses.\n\nRisk $200 to make $50 and one loss eats four wins.\n\nSame market, different maths. Education, not financial advice."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

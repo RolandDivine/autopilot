@@ -1,15 +1,30 @@
 {
- "liclip-the-empty-chair": {
-  "video": "studio/cutaway/stories/the-empty-chair.mp4",
-  "cover": "assets/covers/the-empty-chair.jpg",
-  "title": "Working Too Hard? Look at the Empty Chair",
+ "liclip-a-hundred-locked-doors": {
+  "video": "studio/explainers/a-hundred-locked-doors/a-hundred-locked-doors.mp4",
+  "cover": "assets/covers/a-hundred-locked-doors.jpg",
+  "title": "What Do Investors Look For First? Why They Say No",
   "youtube": true,
-  "playlist": "Discipline & Growth",
+  "playlist": "Build a Business",
   "linkedin": true,
   "facebook": false,
-  "reel_caption": "He was working for them. They learned to live without him.\n\nHard work is a gift, but somebody has to be there when it's opened.\n\nPut one dinner in the calendar this week and guard it like your biggest client. Phone in another room.\n\nWhich night is theirs?\n\nFollow for the next one, and send this to someone who's always almost home.\n\nAnimated in code, AI voice.\n\n#WorkLifeBalance #Family #Fatherhood #Discipline #Priorities",
-  "li_text": "He was working for them. They learned to live without him.\n\nHard work is a gift, but somebody has to be there when it's opened.\n\nPut one dinner in the calendar this week and guard it like your biggest client. Phone in another room.\n\nWhich night is theirs?\n\nFollow for the next one, and send this to someone who's always almost home.\n\nAnimated in code, AI voice.\n\n#WorkLifeBalance #Family #Fatherhood #Discipline #Priorities",
+  "reel_caption": "Founder, still hearing no from investors? Check what they look at before your product.\n\nWhat do investors look for first? In an NBER survey of 885 venture capitalists, over 55% called the management team the most important factor.\n\nWhy so many no's? The median firm considered 100 deals for each one it closed. A no is the normal result, not a verdict on you.\n\nWhat can I fix this week? Write one sentence on why your team fits this problem. Then list what you shipped, sold or learned in the last 30 days.\n\nThe survey ran in 2015 and 2016, and every investor is different. A strong team line helps, but it can't replace real demand. Education, not financial advice.\n\nBet on: the great idea or the great team?\n\nLike it, follow or subscribe for the next story, and share this with a founder who just got a no.\n\nAI-made animation and voice.\n\n#Fundraising #Startups #VentureCapital #Founders #PitchDeck",
+  "li_text": "Founder, still hearing no from investors? Check what they look at before your product.\n\nWhat do investors look for first? In an NBER survey of 885 venture capitalists, over 55% called the management team the most important factor.\n\nWhy so many no's? The median firm considered 100 deals for each one it closed. A no is the normal result, not a verdict on you.\n\nWhat can I fix this week? Write one sentence on why your team fits this problem. Then list what you shipped, sold or learned in the last 30 days.\n\nThe survey ran in 2015 and 2016, and every investor is different. A strong team line helps, but it can't replace real demand. Education, not financial advice.\n\nBet on: the great idea or the great team?\n\nFollow for the next story, and send this to a founder who just got a no.\n\nAI-made animation and voice.\n\nThis story first ran on my Instagram (@defi_ring_master) and YouTube (@rolanddivinehq). Follow me there for a new one every day.\n\n#Fundraising #Startups #VentureCapital #Founders #PitchDeck",
   "at": "13:00",
-  "approved": true
+  "approved": true,
+  "x_text": "Founders rehearse the product. Many investors are studying the team.\n\nIn a survey of 885 VCs, over 55% ranked management as the top factor.\n\nSay in one sentence why your team fits this problem. Then show what you did in the last 30 days."
+ },
+ "liclip-the-phone-that-ate-the-evening": {
+  "video": "studio/explainers/the-phone-that-ate-the-evening/the-phone-that-ate-the-evening.mp4",
+  "cover": "assets/covers/the-phone-that-ate-the-evening.jpg",
+  "title": "How to Stop Phone Addiction: The Phone That Ate His Evening",
+  "youtube": true,
+  "playlist": "Discipline & Growth",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Sat down at 7, looked up at 11? Your phone ate the evening.\n\nHow often do people check their phones? In a Reviews.org survey of about 1,000 US adults, 186 times a day. Over 16 waking hours, that's about once every 5 minutes.\n\nHow do I stop? Don't fight it in the same room. Put it in another one, shut the door, and set one hour.\n\nWhat about emergencies? Leave calls on loud. A real emergency rings. A scroll doesn't.\n\nThe survey is self-reported and US only, so your number may differ. Your phone's screen-time page will tell you.\n\nPhone in another room: easy or impossible?\n\nLike it, follow or subscribe for the next story, and share this with someone who replies in 3 seconds.\n\nAI-made animation and voice.\n\n#PhoneAddiction #ScreenTime #Focus #Discipline #DigitalDetox",
+  "li_text": "Sat down at 7, looked up at 11? Your phone ate the evening.\n\nHow often do people check their phones? In a Reviews.org survey of about 1,000 US adults, 186 times a day. Over 16 waking hours, that's about once every 5 minutes.\n\nHow do I stop? Don't fight it in the same room. Put it in another one, shut the door, and set one hour.\n\nWhat about emergencies? Leave calls on loud. A real emergency rings. A scroll doesn't.\n\nThe survey is self-reported and US only, so your number may differ. Your phone's screen-time page will tell you.\n\nPhone in another room: easy or impossible?\n\nFollow for the next story, and send this to someone who replies in 3 seconds.\n\nAI-made animation and voice.\n\n#PhoneAddiction #ScreenTime #Focus #Discipline #DigitalDetox",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "Distance beats willpower.\n\nA phone within reach asks for your attention all evening. A phone in another room has to wait. Leave calls on loud, because a real emergency rings.\n\nDesign the room and you won't need to win the fight."
  }
 }

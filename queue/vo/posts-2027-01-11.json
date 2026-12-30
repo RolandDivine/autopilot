@@ -1,15 +1,30 @@
 {
- "liclip-five-thousand-failures": {
-  "video": "studio/cutaway/stories/five-thousand-failures.mp4",
-  "cover": "assets/covers/five-thousand-failures.jpg",
-  "title": "He Failed 5,126 Times. Then It Worked",
+ "liclip-the-empty-chair": {
+  "video": "studio/cutaway/stories/the-empty-chair.mp4",
+  "cover": "assets/covers/the-empty-chair.jpg",
+  "title": "Working Too Hard? Look at the Empty Chair",
   "youtube": true,
-  "playlist": "Build a Business",
-  "linkedin": true,
+  "playlist": "Discipline & Growth",
+  "linkedin": false,
   "facebook": false,
-  "reel_caption": "He failed 5,126 times. Then it worked.\n\nIt took James Dyson about five years and, by his count, 5,127 prototypes to get his vacuum cleaner right. Then the big makers said no.\n\nHe didn't repeat himself 5,000 times. He changed one thing each time and wrote it down.\n\nWhat's the one thing you'll change tomorrow?\n\nFollow for the next one, and send this to someone on version nine.\n\nAnimated in code, AI voice.\n\n#JamesDyson #Startup #Entrepreneur #NeverGiveUp #Business",
-  "li_text": "He failed 5,126 times. Then it worked.\n\nIt took James Dyson about five years and, by his count, 5,127 prototypes to get his vacuum cleaner right. Then the big makers said no.\n\nHe didn't repeat himself 5,000 times. He changed one thing each time and wrote it down.\n\nWhat's the one thing you'll change tomorrow?\n\nFollow for the next one, and send this to someone on version nine.\n\nAnimated in code, AI voice.\n\n#JamesDyson #Startup #Entrepreneur #NeverGiveUp #Business",
+  "reel_caption": "He was working for them. They learned to live without him.\n\nHard work is a gift, but somebody has to be there when it's opened.\n\nPut one dinner in the calendar this week and guard it like your biggest client. Phone in another room.\n\nWhich night is theirs?\n\nLike it, follow or subscribe for the next one, and share this with someone who's always almost home.\n\nAnimated in code, AI voice.\n\n#WorkLifeBalance #Family #Fatherhood #Discipline #Priorities",
+  "li_text": "He was working for them. They learned to live without him.\n\nHard work is a gift, but somebody has to be there when it's opened.\n\nPut one dinner in the calendar this week and guard it like your biggest client. Phone in another room.\n\nWhich night is theirs?\n\nFollow for the next one, and send this to someone who's always almost home.\n\nAnimated in code, AI voice.\n\n#WorkLifeBalance #Family #Fatherhood #Discipline #Priorities",
   "at": "13:00",
-  "approved": true
+  "approved": true,
+  "x_text": "If you work for your family, your family should get to see you.\n\nHard work is a gift, but somebody has to be there when it's opened.\n\nPut one dinner in the calendar and defend it like your biggest client."
+ },
+ "liclip-the-interview-in-the-mirror": {
+  "video": "studio/cutaway/stories/the-interview-in-the-mirror.mp4",
+  "cover": "assets/covers/the-interview-in-the-mirror.jpg",
+  "title": "Practise a Job Interview With AI (Free, 10 Minutes)",
+  "youtube": true,
+  "playlist": "AI Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Eleven interviews. Eleven times no. Then he tried this.\n\nPaste the job advert into AI and say: you're the interviewer. Ask me one question at a time. Be tough. Then tell me what was weak.\n\nIt won't promise you the job. It means tomorrow isn't the first time you hear the question.\n\nWhat question always catches you out?\n\nLike it, follow or subscribe for the next one, and share this with someone still looking.\n\nAnimated in code, AI voice.\n\n#JobInterview #AI #JobSearch #CareerTips #ChatGPT",
+  "li_text": "Eleven interviews. Eleven times no. Then he tried this.\n\nPaste the job advert into AI and say: you're the interviewer. Ask me one question at a time. Be tough. Then tell me what was weak.\n\nIt won't promise you the job. It means tomorrow isn't the first time you hear the question.\n\nWhat question always catches you out?\n\nFollow for the next one, and send this to someone still looking.\n\nAnimated in code, AI voice.\n\n#JobInterview #AI #JobSearch #CareerTips #ChatGPT",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "AI can polish your CV. Its better use is to interview you.\n\nOne question at a time. Tough. Then ask what was weak.\n\nNo tool can promise you the job. Practice means you've already heard the hard question."
  }
 }

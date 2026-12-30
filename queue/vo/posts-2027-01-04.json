@@ -1,15 +1,30 @@
 {
- "liclip-the-sweetest-stranger": {
-  "video": "studio/cutaway/stories/the-sweetest-stranger.mp4",
-  "cover": "assets/covers/the-sweetest-stranger.jpg",
-  "title": "The Romance Crypto Scam: He Never Asked for Money",
+ "liclip-the-cereal-that-saved-them": {
+  "video": "studio/cutaway/stories/the-cereal-that-saved-them.mp4",
+  "cover": "assets/covers/the-cereal-that-saved-them.jpg",
+  "title": "How $40 Cereal Boxes Kept Airbnb Alive",
   "youtube": true,
-  "playlist": "Crypto & Money Explained",
+  "playlist": "Build a Business",
   "linkedin": true,
   "facebook": false,
-  "reel_caption": "The romance crypto scam: he never asked her for money.\n\nHe showed her where he was \"investing\" and let her take a little out, so it felt real. Americans reported $7.2 billion lost to crypto investment fraud in 2025, the FBI says.\n\nIf someone you've never met shows you an investment, stop and tell someone out loud. It isn't stupidity. It's a trap built for lonely moments.\n\nWould you spot it by week one or month three?\n\nFollow for the next one, and send this to someone who lives alone.\n\nAnimated in code, AI voice.\n\n#CryptoScam #RomanceScam #ScamAlert #OnlineSafety #Crypto",
-  "li_text": "The romance crypto scam: he never asked her for money.\n\nHe showed her where he was \"investing\" and let her take a little out, so it felt real. Americans reported $7.2 billion lost to crypto investment fraud in 2025, the FBI says.\n\nIf someone you've never met shows you an investment, stop and tell someone out loud. It isn't stupidity. It's a trap built for lonely moments.\n\nWould you spot it by week one or month three?\n\nFollow for the next one, and send this to someone who lives alone.\n\nAnimated in code, AI voice.\n\n#CryptoScam #RomanceScam #ScamAlert #OnlineSafety #Crypto",
+  "reel_caption": "$40 cereal boxes kept Airbnb alive.\n\nIn 2008 the founders were living on credit cards. They sold election-themed cereal and made about $30,000. It didn't fix the business. It bought them time.\n\nDon't copy the credit cards. Copy the question: what else could we sell by Friday?\n\nWhat could you sell by Friday?\n\nLike it, follow or subscribe for the next one, and share this with a founder who's nearly out of road.\n\nAnimated in code, AI voice.\n\n#Airbnb #Startup #Founder #Entrepreneur #BusinessStory",
+  "li_text": "$40 cereal boxes kept Airbnb alive.\n\nIn 2008 the founders were living on credit cards. They sold election-themed cereal and made about $30,000. It didn't fix the business. It bought them time.\n\nDon't copy the credit cards. Copy the question: what else could we sell by Friday?\n\nWhat could you sell by Friday?\n\nFollow for the next one, and send this to a founder who's nearly out of road.\n\nAnimated in code, AI voice.\n\nThis story first ran on my Instagram (@defi_ring_master) and YouTube (@rolanddivinehq). Follow me there for a new one every day.\n\n#Airbnb #Startup #Founder #Entrepreneur #BusinessStory",
   "at": "13:00",
-  "approved": true
+  "approved": true,
+  "x_text": "Sometimes a founder's best product is time.\n\nAirbnb's founders made about $30,000 selling cereal. It didn't fix the business, but it kept it alive.\n\nWhen money is short, ask: what else could we sell by Friday?"
+ },
+ "liclip-the-card-that-smiled": {
+  "video": "studio/cutaway/stories/the-card-that-smiled.mp4",
+  "cover": "assets/covers/the-card-that-smiled.jpg",
+  "title": "The Minimum Payment Trap: $3,000 Can Take 15 Years",
+  "youtube": true,
+  "playlist": "Crypto & Money Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "The minimum payment trap: $3,000 can take 15 years.\n\nAt 22% interest with a typical minimum payment, $3,000 takes about 15 years and costs more than $7,000 in total. Fixed at $150 a month, it's gone in about 26 months.\n\nOur sums use 1% of the balance plus interest, with a $25 floor. Your card may differ, so check the box on your statement.\n\nDo you know your card's interest rate?\n\nLike it, follow or subscribe for the next one, and share this with someone who's scared to open the envelope.\n\nAnimated in code, AI voice.\n\n#CreditCardDebt #PersonalFinance #MoneyTips #DebtFree #MoneyLessons",
+  "li_text": "The minimum payment trap: $3,000 can take 15 years.\n\nAt 22% interest with a typical minimum payment, $3,000 takes about 15 years and costs more than $7,000 in total. Fixed at $150 a month, it's gone in about 26 months.\n\nOur sums use 1% of the balance plus interest, with a $25 floor. Your card may differ, so check the box on your statement.\n\nDo you know your card's interest rate?\n\nFollow for the next one, and send this to someone who's scared to open the envelope.\n\nAnimated in code, AI voice.\n\n#CreditCardDebt #PersonalFinance #MoneyTips #DebtFree #MoneyLessons",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "The minimum payment looks like help. It works like a trap.\n\n$3,000 at 22% can take about 15 years to clear on minimums. At a fixed $150 a month, about 26 months.\n\nSame debt. The difference is who sets the payment."
  }
 }

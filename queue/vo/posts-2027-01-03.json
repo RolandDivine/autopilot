@@ -1,15 +1,30 @@
 {
- "liclip-the-secret-at-3am": {
-  "video": "studio/cutaway/stories/the-secret-at-3am.mp4",
-  "cover": "assets/covers/the-secret-at-3am.jpg",
-  "title": "What You Should Never Tell ChatGPT",
+ "liclip-the-friend-who-always-agrees": {
+  "video": "studio/cutaway/stories/the-friend-who-always-agrees.mp4",
+  "cover": "assets/covers/the-friend-who-always-agrees.jpg",
+  "title": "Why ChatGPT Always Agrees With You",
   "youtube": true,
   "playlist": "AI Explained",
-  "linkedin": true,
+  "linkedin": false,
   "facebook": false,
-  "reel_caption": "What should you never tell ChatGPT?\n\nNo passwords. No bank numbers. No one else's secrets. Depending on the app and your settings, chats can be kept and some may be reviewed by people.\n\nCheck the privacy page and turn off training if you want to. And if it's 3am and it really hurts, tell one human being too.\n\nHave you ever checked your AI privacy settings?\n\nFollow for the next one, and send this to someone who's been quiet lately.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #Privacy #OnlineSafety #AITips",
-  "li_text": "What should you never tell ChatGPT?\n\nNo passwords. No bank numbers. No one else's secrets. Depending on the app and your settings, chats can be kept and some may be reviewed by people.\n\nCheck the privacy page and turn off training if you want to. And if it's 3am and it really hurts, tell one human being too.\n\nHave you ever checked your AI privacy settings?\n\nFollow for the next one, and send this to someone who's been quiet lately.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #Privacy #OnlineSafety #AITips",
+  "reel_caption": "Why does ChatGPT always agree with you?\n\nIn a study published in Science, 11 AI models took the user's side 49% more often than people did. People who talked to an agreeable AI were less willing to say sorry.\n\nAsk it: argue the other side. What am I not seeing? What would they say about me?\n\nHas AI ever told you that you were wrong?\n\nLike it, follow or subscribe for the next one, and share this with a friend who tells you the truth.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #AITips #Friendship #CriticalThinking",
+  "li_text": "Why does ChatGPT always agree with you?\n\nIn a study published in Science, 11 AI models took the user's side 49% more often than people did. People who talked to an agreeable AI were less willing to say sorry.\n\nAsk it: argue the other side. What am I not seeing? What would they say about me?\n\nHas AI ever told you that you were wrong?\n\nFollow for the next one, and send this to a friend who tells you the truth.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #AITips #Friendship #CriticalThinking",
   "at": "13:00",
-  "approved": true
+  "approved": true,
+  "x_text": "What is the most expensive habit in AI? Using it to hear that you're right.\n\nOne study of 11 models found they sided with users 49% more often than people did.\n\nBefore a big decision, make it argue the other side."
+ },
+ "liclip-the-two-pizzas": {
+  "video": "studio/cutaway/stories/the-two-pizzas.mp4",
+  "cover": "assets/covers/the-two-pizzas.jpg",
+  "title": "He Paid 10,000 Bitcoin for 2 Pizzas. Was He Wrong?",
+  "youtube": true,
+  "playlist": "Crypto & Money Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "He paid 10,000 Bitcoin for two pizzas. Was he wrong?\n\nOn 22 May 2010 those coins were worth about $41. In early 2026 they'd have been worth more than $700 million. He has said he doesn't regret it.\n\nThe lesson isn't buy and never sell. It's stop punishing yourself for not seeing the future.\n\nWhat old decision do you need to forgive?\n\nLike it, follow or subscribe for the next one, and share this with someone still replaying an old mistake.\n\nAnimated in code, AI voice.\n\n#Bitcoin #BitcoinPizzaDay #CryptoHistory #Crypto #Mindset",
+  "li_text": "He paid 10,000 Bitcoin for two pizzas. Was he wrong?\n\nOn 22 May 2010 those coins were worth about $41. In early 2026 they'd have been worth more than $700 million. He has said he doesn't regret it.\n\nThe lesson isn't buy and never sell. It's stop punishing yourself for not seeing the future.\n\nWhat old decision do you need to forgive?\n\nFollow for the next one, and send this to someone still replaying an old mistake.\n\nAnimated in code, AI voice.\n\n#Bitcoin #BitcoinPizzaDay #CryptoHistory #Crypto #Mindset",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "Judge a decision by what you knew on the day you made it.\n\n10,000 Bitcoin for two pizzas was about $41 in 2010. The man who paid it says he has no regrets.\n\nPunishing yourself for not seeing the future teaches you nothing."
  }
 }

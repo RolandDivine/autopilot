@@ -1,0 +1,16 @@
+{
+ "title": "Profit and cash",
+ "kind": "money basics",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "A business can show a profit and still run out of cash.\n\nThe sale is in the books. The customer hasn't paid yet. The rent is due today.\n\nWatch both numbers."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

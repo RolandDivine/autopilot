@@ -1,15 +1,30 @@
 {
- "liclip-the-loan-to-a-friend": {
-  "video": "studio/cutaway/stories/the-loan-to-a-friend.mp4",
-  "cover": "assets/covers/the-loan-to-a-friend.jpg",
-  "title": "Should You Lend Money to a Friend?",
+ "liclip-the-battery-that-lied": {
+  "video": "studio/explainers/the-battery-that-lied/the-battery-that-lied.mp4",
+  "cover": "assets/covers/the-battery-that-lied.jpg",
+  "title": "Sleep Is Not Laziness: What 6 Hours Does to Your Brain",
   "youtube": true,
-  "playlist": "Crypto & Money Explained",
+  "playlist": "Discipline & Growth",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Proud of running on 4 hours of sleep? Your brain may be the last to tell you.\n\nIs 6 hours of sleep enough? In a 2003 lab study, 48 healthy adults spent 14 days with set hours in bed. The groups given 6 hours or less got worse on attention and memory tests.\n\nHow bad did it get? Up to the level of someone kept awake for 2 nights. And they were largely unaware of it.\n\nSo what do I do tonight? Set an alarm for bed, not just for waking. Charge your phone in another room.\n\nIt was a small lab study, and sleep needs vary. If you have a baby, night shifts or a sleep problem, this isn't about blame. A doctor can help if it goes on.\n\nNight owl or early bird: when do you work best?\n\nLike it, follow or subscribe for the next story, and share this with someone who brags about 4 hours.\n\nAI-made animation and voice.\n\n#Sleep #Productivity #Discipline #BrainHealth #Habits",
+  "li_text": "Proud of running on 4 hours of sleep? Your brain may be the last to tell you.\n\nIs 6 hours of sleep enough? In a 2003 lab study, 48 healthy adults spent 14 days with set hours in bed. The groups given 6 hours or less got worse on attention and memory tests.\n\nHow bad did it get? Up to the level of someone kept awake for 2 nights. And they were largely unaware of it.\n\nSo what do I do tonight? Set an alarm for bed, not just for waking. Charge your phone in another room.\n\nIt was a small lab study, and sleep needs vary. If you have a baby, night shifts or a sleep problem, this isn't about blame. A doctor can help if it goes on.\n\nNight owl or early bird: when do you work best?\n\nFollow for the next story, and send this to someone who brags about 4 hours.\n\nAI-made animation and voice.\n\n#Sleep #Productivity #Discipline #BrainHealth #Habits",
+  "at": "13:00",
+  "approved": true,
+  "x_text": "A tired leader is often the last to know.\n\nIn a small 2003 study, people given 6 hours in bed or less for 14 days got worse at attention and memory, and were largely unaware of it.\n\nStop praising the 4-hour night. Protect your judgement."
+ },
+ "liclip-the-rocket-with-no-fuel": {
+  "video": "studio/explainers/the-rocket-with-no-fuel/the-rocket-with-no-fuel.mp4",
+  "cover": "assets/covers/the-rocket-with-no-fuel.jpg",
+  "title": "Profit vs Cash Flow: The Profitable Company That Died",
+  "youtube": true,
+  "playlist": "Build a Business",
   "linkedin": true,
   "facebook": false,
-  "reel_caption": "Should you lend money to a friend?\n\nOnly lend what you could give away and never mention again. If you can't, say so kindly and help another way.\n\nAnd if you owe someone: send $10 and \"I haven't forgotten\". Silence costs more than the loan.\n\nWould you lend a friend $800?\n\nFollow for the next one, and send this to nobody. Just call him.\n\nAnimated in code, AI voice.\n\n#Friendship #MoneyTips #MoneyAndFriends #LifeLessons #RealTalk",
-  "li_text": "Should you lend money to a friend?\n\nOnly lend what you could give away and never mention again. If you can't, say so kindly and help another way.\n\nAnd if you owe someone: send $10 and \"I haven't forgotten\". Silence costs more than the loan.\n\nWould you lend a friend $800?\n\nFollow for the next one, and send this to nobody. Just call him.\n\nAnimated in code, AI voice.\n\n#Friendship #MoneyTips #MoneyAndFriends #LifeLessons #RealTalk",
-  "at": "13:00",
-  "approved": true
+  "reel_caption": "Running a business that's profitable on paper? Check the fuel before you celebrate.\n\nWhat's the difference between profit and cash flow? Profit counts a sale when you make it. Cash counts it when the money lands. A $50,000 sale paid in 60 days can't pay Friday's wages.\n\nHow much cash do small businesses hold? JPMorgan Chase Institute studied 597,000 US small businesses. The median could cover 27 days if money stopped coming in. A quarter had fewer than 13.\n\nWhat can I do this week? Divide your cash by your average daily costs. Ask for a deposit on the next job, and chase your oldest invoice.\n\nThat data is from 2015 and covers US firms, so use it as a yardstick, not a target. The $50,000 is an example. Education, not financial advice.\n\nWhat scares you more: low sales or late payers?\n\nLike it, follow or subscribe for the next story, and share this with a founder who only talks about sales.\n\nAI-made animation and voice.\n\n#CashFlow #SmallBusiness #BusinessTips #Entrepreneur #Startups",
+  "li_text": "Running a business that's profitable on paper? Check the fuel before you celebrate.\n\nWhat's the difference between profit and cash flow? Profit counts a sale when you make it. Cash counts it when the money lands. A $50,000 sale paid in 60 days can't pay Friday's wages.\n\nHow much cash do small businesses hold? JPMorgan Chase Institute studied 597,000 US small businesses. The median could cover 27 days if money stopped coming in. A quarter had fewer than 13.\n\nWhat can I do this week? Divide your cash by your average daily costs. Ask for a deposit on the next job, and chase your oldest invoice.\n\nThat data is from 2015 and covers US firms, so use it as a yardstick, not a target. The $50,000 is an example. Education, not financial advice.\n\nWhat scares you more: low sales or late payers?\n\nFollow for the next story, and send this to a founder who only talks about sales.\n\nAI-made animation and voice.\n\nThis story first ran on my Instagram (@defi_ring_master) and YouTube (@rolanddivinehq). Follow me there for a new one every day.\n\n#CashFlow #SmallBusiness #BusinessTips #Entrepreneur #Startups",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "Profit is an opinion until the customer pays. Wages are due on Friday.\n\nA sale paid in 60 days can't cover this week's costs.\n\nKnow how many days your cash would last. Ask for deposits. Chase the oldest invoice first."
  }
 }

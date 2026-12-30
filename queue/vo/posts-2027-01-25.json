@@ -1,15 +1,30 @@
 {
- "liclip-the-price-she-was-afraid-to-say": {
-  "video": "studio/cutaway/stories/the-price-she-was-afraid-to-say.mp4",
-  "cover": "assets/covers/the-price-she-was-afraid-to-say.jpg",
-  "title": "How Much Should I Charge? Say the Number, Then Stop Talking",
+ "liclip-he-has-been-here-before": {
+  "video": "studio/explainers/he-has-been-here-before/he-has-been-here-before.mp4",
+  "cover": "assets/covers/he-has-been-here-before.jpg",
+  "title": "Bitcoin Crash History: He Has Fallen Off This Cliff Before",
   "youtube": true,
-  "playlist": "Build a Business",
-  "linkedin": true,
+  "playlist": "Crypto & Money Explained",
+  "linkedin": false,
   "facebook": false,
-  "reel_caption": "How much should you charge? Say the number, then stop talking.\n\nThree sums: what does it cost, how many hours, and what do you need to live?\n\nSome people will leave. The right ones were waiting for you to believe it first.\n\nDo you say sorry after your price?\n\nFollow for the next one, and send this to the most talented person you know.\n\nAnimated in code, AI voice.\n\n#Pricing #SmallBusiness #Freelancer #Entrepreneur #KnowYourWorth",
-  "li_text": "How much should you charge? Say the number, then stop talking.\n\nThree sums: what does it cost, how many hours, and what do you need to live?\n\nSome people will leave. The right ones were waiting for you to believe it first.\n\nDo you say sorry after your price?\n\nFollow for the next one, and send this to the most talented person you know.\n\nAnimated in code, AI voice.\n\n#Pricing #SmallBusiness #Freelancer #Entrepreneur #KnowYourWorth",
+  "reel_caption": "Holding Bitcoin through a crash? It has been at the bottom of this cliff before.\n\nHow bad were past Bitcoin crashes? From December 2017 it fell 83% in about a year. From November 2021 it fell 74%.\n\nHow long did it take to come back? After those two bottoms, about 24 months and 16 months to reach a new high.\n\nWhere is it now? By 5 December 2026 it was down about 67% from its October 2025 high.\n\nTwo comebacks are not a rule. A new high may take far longer, or never come. Education, not financial advice.\n\nBig crash: do you freeze or do you plan?\n\nLike it, follow or subscribe for the next story, and share this with the friend who only checks on green days.\n\nAI-made animation and voice.\n\n#Bitcoin #BitcoinCrash #Crypto #Investing #MoneyLessons",
+  "li_text": "Holding Bitcoin through a crash? It has been at the bottom of this cliff before.\n\nHow bad were past Bitcoin crashes? From December 2017 it fell 83% in about a year. From November 2021 it fell 74%.\n\nHow long did it take to come back? After those two bottoms, about 24 months and 16 months to reach a new high.\n\nWhere is it now? By 5 December 2026 it was down about 67% from its October 2025 high.\n\nTwo comebacks are not a rule. A new high may take far longer, or never come. Education, not financial advice.\n\nBig crash: do you freeze or do you plan?\n\nFollow for the next story, and send this to the friend who only checks on green days.\n\nAI-made animation and voice.\n\n#Bitcoin #BitcoinCrash #Crypto #Investing #MoneyLessons",
   "at": "13:00",
-  "approved": true
+  "approved": true,
+  "x_text": "History can prepare you for a crash. It can't promise you a recovery.\n\nBitcoin fell 83% from its 2017 high and 74% from 2021, and came back both times. Two comebacks are not a rule.\n\nPlan for both endings. Education, not financial advice."
+ },
+ "liclip-film-last-minute": {
+  "video": "studio/film/last-minute/last-minute.mp4",
+  "cover": "assets/covers/last-minute.jpg",
+  "title": "This Heart Has 60 Seconds | LAST MINUTE",
+  "youtube": true,
+  "playlist": "60-Second Films",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "This heart has 60 seconds.\n\nOne courier. One bridge. And the storm got there first.\n\nLAST MINUTE is an original one-minute animated film. The car is a 2040 concept: electric, solar roof, and four lift fans that slide out when the road runs out.\n\nWould you have jumped? 👇\n\nShare this with the friend who always arrives at the last minute.\nLike it, and follow or subscribe for the next film.\n\nAI-made animation, music and voice. Nothing here is real, including the traffic laws.\n\n#60SecondFilm #Animation #ShortFilm #FlyingCar #ActionFilm",
+  "li_text": "",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "One minute is enough for a story, if something is at stake.\n\nOne courier. One bridge. A storm that got there first. This film was made with AI, but the tool doesn't make you care.\n\nStart with the stakes. I build in public. Follow along."
  }
 }

@@ -5,11 +5,26 @@
   "title": "You Failed Again. Here's How to Start Again",
   "youtube": true,
   "playlist": "Discipline & Growth",
-  "linkedin": true,
+  "linkedin": false,
   "facebook": false,
-  "reel_caption": "You failed again. Here's how to start again.\n\nEvery line that says stopped has a line above it that says started. Someone who has started eleven times still believes it.\n\nDon't wait for the first of the month. Do the smallest piece today, badly.\n\nWhat are you starting again?\n\nFollow for the next one, and send this to someone who's embarrassed to try again.\n\nAnimated in code, AI voice.\n\n#StartAgain #Discipline #Goals #Habits #Motivation",
+  "reel_caption": "You failed again. Here's how to start again.\n\nEvery line that says stopped has a line above it that says started. Someone who has started eleven times still believes it.\n\nDon't wait for the first of the month. Do the smallest piece today, badly.\n\nWhat are you starting again?\n\nLike it, follow or subscribe for the next one, and share this with someone who's embarrassed to try again.\n\nAnimated in code, AI voice.\n\n#StartAgain #Discipline #Goals #Habits #Motivation",
   "li_text": "You failed again. Here's how to start again.\n\nEvery line that says stopped has a line above it that says started. Someone who has started eleven times still believes it.\n\nDon't wait for the first of the month. Do the smallest piece today, badly.\n\nWhat are you starting again?\n\nFollow for the next one, and send this to someone who's embarrassed to try again.\n\nAnimated in code, AI voice.\n\n#StartAgain #Discipline #Goals #Habits #Motivation",
   "at": "13:00",
-  "approved": true
+  "approved": true,
+  "x_text": "Starting again is a skill, and most people are too embarrassed to practise it.\n\nSomeone on their eleventh start still believes in the goal. Respect that.\n\nThen do the smallest piece today, even badly."
+ },
+ "liclip-the-secret-at-3am": {
+  "video": "studio/cutaway/stories/the-secret-at-3am.mp4",
+  "cover": "assets/covers/the-secret-at-3am.jpg",
+  "title": "What You Should Never Tell ChatGPT",
+  "youtube": true,
+  "playlist": "AI Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "What should you never tell ChatGPT?\n\nNo passwords. No bank numbers. No one else's secrets. Depending on the app and your settings, chats can be kept and some may be reviewed by people.\n\nCheck the privacy page and turn off training if you want to. And if it's 3am and it really hurts, tell one human being too.\n\nHave you ever checked your AI privacy settings?\n\nLike it, follow or subscribe for the next one, and share this with someone who's been quiet lately.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #Privacy #OnlineSafety #AITips",
+  "li_text": "What should you never tell ChatGPT?\n\nNo passwords. No bank numbers. No one else's secrets. Depending on the app and your settings, chats can be kept and some may be reviewed by people.\n\nCheck the privacy page and turn off training if you want to. And if it's 3am and it really hurts, tell one human being too.\n\nHave you ever checked your AI privacy settings?\n\nFollow for the next one, and send this to someone who's been quiet lately.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #Privacy #OnlineSafety #AITips",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "Three things that don't belong in an AI chat:\n\n1. Passwords\n2. Bank numbers\n3. Other people's secrets\n\nSome chats are kept, and some may be reviewed by people. Every team using AI should agree on this list before it picks a tool."
  }
 }

@@ -1,15 +1,30 @@
 {
- "liclip-the-friends-who-laughed": {
-  "video": "studio/cutaway/stories/the-friends-who-laughed.mp4",
-  "cover": "assets/covers/the-friends-who-laughed.jpg",
-  "title": "When Your Friends Laugh at Your Goals",
+ "liclip-the-three-second-voice": {
+  "video": "studio/explainers/the-three-second-voice/the-three-second-voice.mp4",
+  "cover": "assets/covers/the-three-second-voice.jpg",
+  "title": "AI Voice Cloning Scam: 3 Seconds and a Family Safe Word",
   "youtube": true,
-  "playlist": "Discipline & Growth",
-  "linkedin": true,
+  "playlist": "AI Explained",
+  "linkedin": false,
   "facebook": false,
-  "reel_caption": "They laughed at his plan. A year later, one of them called.\n\nPeople don't always laugh because you can't. Sometimes they laugh because if you can, so could they.\n\nKeep the plan small, keep it quiet, and leave the door open behind you.\n\nDid anyone laugh at yours?\n\nFollow for the next one, and send this to the one friend who didn't laugh.\n\nAnimated in code, AI voice.\n\n#Discipline #Goals #SelfImprovement #Motivation #Mindset",
-  "li_text": "They laughed at his plan. A year later, one of them called.\n\nPeople don't always laugh because you can't. Sometimes they laugh because if you can, so could they.\n\nKeep the plan small, keep it quiet, and leave the door open behind you.\n\nDid anyone laugh at yours?\n\nFollow for the next one, and send this to the one friend who didn't laugh.\n\nAnimated in code, AI voice.\n\n#Discipline #Goals #SelfImprovement #Motivation #Mindset",
+  "reel_caption": "If your mom called crying and asked for money, would you know it was her?\n\nHow do AI voice scams work? Someone copies a voice from a clip online, then calls in a panic. As little as 3 seconds of audio can be enough, and one McAfee test got an 85% match.\n\nHow do I protect my family? Hang up. Call the person on the number you already have. Then ask for a safe word only your family knows.\n\nWhat makes a good safe word? Something silly, easy to remember and never posted online.\n\nNo trick stops every scam. If you've already paid, call your bank and report it quickly.\n\nDoes your family have a safe word: yes or no?\n\nLike it, follow or subscribe for the next story, and share this with your family group.\n\nAI-made animation and voice.\n\n#AIScam #VoiceCloning #ScamAlert #OnlineSafety #AI",
+  "li_text": "If your mom called crying and asked for money, would you know it was her?\n\nHow do AI voice scams work? Someone copies a voice from a clip online, then calls in a panic. As little as 3 seconds of audio can be enough, and one McAfee test got an 85% match.\n\nHow do I protect my family? Hang up. Call the person on the number you already have. Then ask for a safe word only your family knows.\n\nWhat makes a good safe word? Something silly, easy to remember and never posted online.\n\nNo trick stops every scam. If you've already paid, call your bank and report it quickly.\n\nDoes your family have a safe word: yes or no?\n\nFollow for the next story, and send this to your family group.\n\nAI-made animation and voice.\n\n#AIScam #VoiceCloning #ScamAlert #OnlineSafety #AI",
   "at": "13:00",
-  "approved": true
+  "approved": true,
+  "x_text": "A familiar voice is no longer proof of who is calling.\n\nAs little as 3 seconds of audio can be enough to copy one.\n\nHang up. Call back on the number you know. Ask for the family safe word. Companies should do the same for payments."
+ },
+ "liclip-the-melting-hundred": {
+  "video": "studio/explainers/the-melting-hundred/the-melting-hundred.mp4",
+  "cover": "assets/covers/the-melting-hundred.jpg",
+  "title": "What Inflation Did to $100: The Melting Banknote",
+  "youtube": true,
+  "playlist": "Crypto & Money Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Keeping cash at home or in an account that pays nothing? Watch what happened to $100.\n\nWhat did inflation do to $100? Using US consumer prices, it takes about $193 in 2026 to buy what $100 bought in 2000. Flip that round and a $100 bill saved since 2000 buys about $52 worth.\n\nIs it still happening? US prices rose 3.7% in the year to November 2026.\n\nWhat should I check today? Your savings rate. If it's lower than inflation where you live, your money is losing buying power.\n\nThese are US averages, and your own shopping list will differ. You still need easy cash for emergencies. Education, not financial advice.\n\nCash at home or cash in the bank?\n\nLike it, follow or subscribe for the next story, and share this with someone who hides cash at home.\n\nAI-made animation and voice.\n\n#Inflation #MoneyTips #Savings #PersonalFinance #MoneyLessons",
+  "li_text": "Keeping cash at home or in an account that pays nothing? Watch what happened to $100.\n\nWhat did inflation do to $100? Using US consumer prices, it takes about $193 in 2026 to buy what $100 bought in 2000. Flip that round and a $100 bill saved since 2000 buys about $52 worth.\n\nIs it still happening? US prices rose 3.7% in the year to November 2026.\n\nWhat should I check today? Your savings rate. If it's lower than inflation where you live, your money is losing buying power.\n\nThese are US averages, and your own shopping list will differ. You still need easy cash for emergencies. Education, not financial advice.\n\nCash at home or cash in the bank?\n\nFollow for the next story, and send this to someone who hides cash at home.\n\nAI-made animation and voice.\n\n#Inflation #MoneyTips #Savings #PersonalFinance #MoneyLessons",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "Cash feels safe because the number never changes. What it buys does.\n\n$100 kept since 2000 now buys about $52 worth in the US.\n\nKeep cash for emergencies, and know what the rest is losing. Education, not financial advice."
  }
 }

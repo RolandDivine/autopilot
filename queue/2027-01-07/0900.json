@@ -1,0 +1,16 @@
+{
+ "title": "More traffic",
+ "kind": "coaching",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "\"How do I get more customers?\"\n\nFirst check:\n1. Do people understand the offer?\n2. Do they want it?\n3. Do they come back?\n\nIf any answer is no, more traffic won't save you."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

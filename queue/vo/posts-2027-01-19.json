@@ -1,15 +1,30 @@
 {
- "liclip-the-king-of-friday": {
-  "video": "studio/cutaway/stories/the-king-of-friday.mp4",
-  "cover": "assets/covers/the-king-of-friday.jpg",
-  "title": "Where Does Your Salary Go? The King of Friday",
+ "liclip-the-hungry-building": {
+  "video": "studio/explainers/the-hungry-building/the-hungry-building.mp4",
+  "cover": "assets/covers/the-hungry-building.jpg",
+  "title": "Is AI a Bubble? The Building That Eats $400 Billion",
+  "youtube": true,
+  "playlist": "AI Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Use AI every day? Somebody is paying a very big bill for it.\n\nIs AI a bubble? The case for yes: big tech's yearly spending passed $400 billion in 2025 and was expected to rise about 75% in 2026. If income doesn't catch up, someone loses.\n\nWhat's the case for no? The machines aren't sitting idle. Electricity use at AI-focused data centres rose 50% in 2025, and total data centre use is projected to go from 485 to 950 terawatt-hours by 2030.\n\nSo which is it? Possibly both. A technology can last while the prices paid for it fall.\n\nThe 2026 and 2030 figures are estimates. Nobody can tell you the day a bubble pops, or if this is one. Education, not financial advice.\n\nAI in 2027: bubble or just the beginning?\n\nLike it, follow or subscribe for the next story, and share this with the friend who says it's all hype.\n\nAI-made animation and voice.\n\n#AIBubble #AI #Technology #DataCenters #TechNews",
+  "li_text": "Use AI every day? Somebody is paying a very big bill for it.\n\nIs AI a bubble? The case for yes: big tech's yearly spending passed $400 billion in 2025 and was expected to rise about 75% in 2026. If income doesn't catch up, someone loses.\n\nWhat's the case for no? The machines aren't sitting idle. Electricity use at AI-focused data centres rose 50% in 2025, and total data centre use is projected to go from 485 to 950 terawatt-hours by 2030.\n\nSo which is it? Possibly both. A technology can last while the prices paid for it fall.\n\nThe 2026 and 2030 figures are estimates. Nobody can tell you the day a bubble pops, or if this is one. Education, not financial advice.\n\nAI in 2027: bubble or just the beginning?\n\nFollow for the next story, and send this to the friend who says it's all hype.\n\nAI-made animation and voice.\n\n#AIBubble #AI #Technology #DataCenters #TechNews",
+  "at": "13:00",
+  "approved": true,
+  "x_text": "AI can be a real technology and an overpriced one at the same time.\n\nBig tech spent over $400 billion in 2025. The machines are busy, but income still has to catch up.\n\nSerious leaders can hold both ideas. Education, not financial advice."
+ },
+ "liclip-the-borrowed-ladder": {
+  "video": "studio/explainers/the-borrowed-ladder/the-borrowed-ladder.mp4",
+  "cover": "assets/covers/the-borrowed-ladder.jpg",
+  "title": "What Is 10x Leverage in Crypto? The Borrowed Ladder",
   "youtube": true,
   "playlist": "Crypto & Money Explained",
-  "linkedin": true,
+  "linkedin": false,
   "facebook": false,
-  "reel_caption": "Where does your salary go? Ask the king of Friday.\n\nEveryone gets paid before he does. So on payday, a small amount leaves his account first, even $10. Then he spends the rest without guilt.\n\nSome people really do earn too little, and that's a different problem.\n\nWhat gets your money first?\n\nFollow for the next one, and send this to whoever always pays for everyone.\n\nAnimated in code, AI voice.\n\n#PayYourselfFirst #MoneyTips #Payday #Saving #PersonalFinance",
-  "li_text": "Where does your salary go? Ask the king of Friday.\n\nEveryone gets paid before he does. So on payday, a small amount leaves his account first, even $10. Then he spends the rest without guilt.\n\nSome people really do earn too little, and that's a different problem.\n\nWhat gets your money first?\n\nFollow for the next one, and send this to whoever always pays for everyone.\n\nAnimated in code, AI voice.\n\n#PayYourselfFirst #MoneyTips #Payday #Saving #PersonalFinance",
-  "at": "13:00",
-  "approved": true
+  "reel_caption": "Trading crypto with leverage? See how a small dip takes everything.\n\nWhat is 10x leverage? You put in $100 and control $1,000. Every 1% price move becomes about 10% of your money.\n\nHow does a 10% drop wipe me out? 10% of $1,000 is $100, and that was all you had. Without the loan, a 10% drop on $100 leaves you $90.\n\nCan I just wait for the bounce? Usually not. The platform can close your position by force, often before the full 10%, once your margin runs too low.\n\nThe sums here leave out fees and platform rules, and some account types can lose more than the first deposit. Gains are multiplied too, which is why it's tempting. Education, not financial advice.\n\n10x leverage: a tool or a trap?\n\nLike it, follow or subscribe for the next story, and share this with a friend who loves 10x.\n\nAI-made animation and voice.\n\n#CryptoLeverage #CryptoTrading #Bitcoin #RiskManagement #CryptoTips",
+  "li_text": "Trading crypto with leverage? See how a small dip takes everything.\n\nWhat is 10x leverage? You put in $100 and control $1,000. Every 1% price move becomes about 10% of your money.\n\nHow does a 10% drop wipe me out? 10% of $1,000 is $100, and that was all you had. Without the loan, a 10% drop on $100 leaves you $90.\n\nCan I just wait for the bounce? Usually not. The platform can close your position by force, often before the full 10%, once your margin runs too low.\n\nThe sums here leave out fees and platform rules, and some account types can lose more than the first deposit. Gains are multiplied too, which is why it's tempting. Education, not financial advice.\n\n10x leverage: a tool or a trap?\n\nFollow for the next story, and send this to a friend who loves 10x.\n\nAI-made animation and voice.\n\n#CryptoLeverage #CryptoTrading #Bitcoin #RiskManagement #CryptoTips",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "Leverage takes away your right to be early.\n\nAt 10x, a 10% drop can erase your whole deposit, and the platform may close you out before any bounce.\n\nLearn how you lose before you study how you win. Education, not financial advice."
  }
 }

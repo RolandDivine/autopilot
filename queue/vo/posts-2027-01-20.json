@@ -1,15 +1,30 @@
 {
- "liclip-the-first-yes": {
-  "video": "studio/cutaway/stories/the-first-yes.mp4",
-  "cover": "assets/covers/the-first-yes.jpg",
-  "title": "How to Get Your First Customer When Nobody Knows You",
+ "liclip-the-comfortable-chair": {
+  "video": "studio/explainers/the-comfortable-chair/the-comfortable-chair.mp4",
+  "cover": "assets/covers/the-comfortable-chair.jpg",
+  "title": "How to Get Out of Your Comfort Zone: The Sinking Chair",
   "youtube": true,
-  "playlist": "Build a Business",
-  "linkedin": true,
+  "playlist": "Discipline & Growth",
+  "linkedin": false,
   "facebook": false,
-  "reel_caption": "How do you get your first customer when nobody knows you?\n\nStop writing about your product, your launch, your dream. Write about their problem: I saw you're short of staff at weekends. Can I fix that for one Saturday, free, and you tell me the truth?\n\nThen ask: who else has this problem?\n\nHow did you get your first yes?\n\nFollow for the next one, and send this to someone waiting for their first yes.\n\nAnimated in code, AI voice.\n\n#FirstCustomer #SmallBusiness #SalesTips #Startup #Entrepreneur",
-  "li_text": "How do you get your first customer when nobody knows you?\n\nStop writing about your product, your launch, your dream. Write about their problem: I saw you're short of staff at weekends. Can I fix that for one Saturday, free, and you tell me the truth?\n\nThen ask: who else has this problem?\n\nHow did you get your first yes?\n\nFollow for the next one, and send this to someone waiting for their first yes.\n\nAnimated in code, AI voice.\n\n#FirstCustomer #SmallBusiness #SalesTips #Startup #Entrepreneur",
+  "reel_caption": "Life feels comfortable and somehow smaller? Check the chair you're sitting in.\n\nWhy do hard things on purpose? Because skills you stop using start to feel impossible, even when nothing else has changed.\n\nIs there research? In a 2022 paper, more than 550 improv students were split into groups. Those told to feel awkward and uncomfortable took more risks and kept going longer.\n\nHow do I start? Pick one small, safe, hard thing: the call, the class, the first run. Treat the awkward feeling as a sign you've begun.\n\nDiscomfort is not pain or danger. Rest matters too, and so does stopping when something is truly wrong.\n\nComfort or growth: which won your week?\n\nLike it, follow or subscribe for the next story, and share this with a friend who keeps saying one day.\n\nAI-made animation and voice.\n\n#ComfortZone #Discipline #DoHardThings #SelfImprovement #Mindset",
+  "li_text": "Life feels comfortable and somehow smaller? Check the chair you're sitting in.\n\nWhy do hard things on purpose? Because skills you stop using start to feel impossible, even when nothing else has changed.\n\nIs there research? In a 2022 paper, more than 550 improv students were split into groups. Those told to feel awkward and uncomfortable took more risks and kept going longer.\n\nHow do I start? Pick one small, safe, hard thing: the call, the class, the first run. Treat the awkward feeling as a sign you've begun.\n\nDiscomfort is not pain or danger. Rest matters too, and so does stopping when something is truly wrong.\n\nComfort or growth: which won your week?\n\nFollow for the next story, and send this to a friend who keeps saying one day.\n\nAI-made animation and voice.\n\n#ComfortZone #Discipline #DoHardThings #SelfImprovement #Mindset",
   "at": "13:00",
-  "approved": true
+  "approved": true,
+  "x_text": "Comfort has a cost: skills you stop using start to feel impossible.\n\nIn a 2022 study, improv students told to feel awkward took more risks and kept going longer.\n\nFeeling awkward often means you've begun. Pick one small, safe, hard thing."
+ },
+ "liclip-the-umbrella-in-the-drawer": {
+  "video": "studio/explainers/the-umbrella-in-the-drawer/the-umbrella-in-the-drawer.mp4",
+  "cover": "assets/covers/the-umbrella-in-the-drawer.jpg",
+  "title": "Is Cash Dying? What the Payment Data Really Shows",
+  "youtube": true,
+  "playlist": "Crypto & Money Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Never carry cash? One power cut can change your mind.\n\nIs cash dying? For daily payments, it's small. In the US Federal Reserve's 2026 payments diary, about 6 of 47 monthly payments were cash.\n\nSo why keep it? 76% of people still carried some in 2025, $69 on average. 45% kept more at home or elsewhere, about $364.\n\nWhat should I do? Ask if you could buy food and get home for a day with no phone, card or power. If not, a small reserve in a safe place helps.\n\nThis is US data, and it's very different from country to country. Cash can also be stolen, and it loses value to inflation. Education, not financial advice.\n\nCashless world: progress or a trap?\n\nLike it, follow or subscribe for the next story, and share this with the friend who never carries cash.\n\nAI-made animation and voice.\n\n#Cash #Cashless #MoneyTips #PersonalFinance #DigitalPayments",
+  "li_text": "Never carry cash? One power cut can change your mind.\n\nIs cash dying? For daily payments, it's small. In the US Federal Reserve's 2026 payments diary, about 6 of 47 monthly payments were cash.\n\nSo why keep it? 76% of people still carried some in 2025, $69 on average. 45% kept more at home or elsewhere, about $364.\n\nWhat should I do? Ask if you could buy food and get home for a day with no phone, card or power. If not, a small reserve in a safe place helps.\n\nThis is US data, and it's very different from country to country. Cash can also be stolen, and it loses value to inflation. Education, not financial advice.\n\nCashless world: progress or a trap?\n\nFollow for the next story, and send this to the friend who never carries cash.\n\nAI-made animation and voice.\n\n#Cash #Cashless #MoneyTips #PersonalFinance #DigitalPayments",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "Could you buy food and get home today with no phone, card or power?\n\nIf not, your payment system has no backup. Digital money is convenient, and a small cash reserve is how you prepare for the day it stops.\n\nEducation, not financial advice."
  }
 }

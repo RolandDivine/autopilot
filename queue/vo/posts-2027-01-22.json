@@ -1,15 +1,30 @@
 {
- "liclip-the-interview-in-the-mirror": {
-  "video": "studio/cutaway/stories/the-interview-in-the-mirror.mp4",
-  "cover": "assets/covers/the-interview-in-the-mirror.jpg",
-  "title": "Practise a Job Interview With AI (Free, 10 Minutes)",
+ "liclip-who-holds-the-key": {
+  "video": "studio/explainers/who-holds-the-key/who-holds-the-key.mp4",
+  "cover": "assets/covers/who-holds-the-key.jpg",
+  "title": "Crypto Exchange vs Wallet: Who Really Holds Your Coins?",
   "youtube": true,
-  "playlist": "AI Explained",
+  "playlist": "Crypto & Money Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "Own crypto on an app? Find out who really holds the key.\n\nIs it safe to leave crypto on an exchange? It's simple, but the company controls the keys. If it's hacked, shuts down or goes bankrupt, you may lose access.\n\nIs my own wallet safer? Nobody else can lose your coins, but you can. Lose the private key and the backup phrase, and they're gone for good.\n\nWhat should I ask first? Exchange: is there insurance, and are my coins lent out? Wallet: where is my backup, and who could find it?\n\nNeither choice is right for everyone, and some people split between the two. Never share your backup phrase with anyone, including \"support\". Education, not financial advice.\n\nWho do you trust more: an exchange or yourself?\n\nLike it, follow or subscribe for the next story, and share this with someone new to crypto.\n\nAI-made animation and voice.\n\n#CryptoWallet #CryptoSafety #Bitcoin #CryptoForBeginners #SelfCustody",
+  "li_text": "Own crypto on an app? Find out who really holds the key.\n\nIs it safe to leave crypto on an exchange? It's simple, but the company controls the keys. If it's hacked, shuts down or goes bankrupt, you may lose access.\n\nIs my own wallet safer? Nobody else can lose your coins, but you can. Lose the private key and the backup phrase, and they're gone for good.\n\nWhat should I ask first? Exchange: is there insurance, and are my coins lent out? Wallet: where is my backup, and who could find it?\n\nNeither choice is right for everyone, and some people split between the two. Never share your backup phrase with anyone, including \"support\". Education, not financial advice.\n\nWho do you trust more: an exchange or yourself?\n\nFollow for the next story, and send this to someone new to crypto.\n\nAI-made animation and voice.\n\n#CryptoWallet #CryptoSafety #Bitcoin #CryptoForBeginners #SelfCustody",
+  "at": "13:00",
+  "approved": true,
+  "x_text": "On an exchange, you trust a company. In your own wallet, you trust yourself.\n\nBoth can fail. One can be hacked or go bankrupt. The other can lose a backup phrase.\n\nChoose the risk you can manage. Education, not financial advice."
+ },
+ "liclip-three-minutes-on-the-clock": {
+  "video": "studio/explainers/three-minutes-on-the-clock/three-minutes-on-the-clock.mp4",
+  "cover": "assets/covers/three-minutes-on-the-clock.jpg",
+  "title": "How to Make a Pitch Deck: You Get About 3 Minutes",
+  "youtube": true,
+  "playlist": "Build a Business",
   "linkedin": true,
   "facebook": false,
-  "reel_caption": "Eleven interviews. Eleven times no. Then he tried this.\n\nPaste the job advert into AI and say: you're the interviewer. Ask me one question at a time. Be tough. Then tell me what was weak.\n\nIt won't promise you the job. It means tomorrow isn't the first time you hear the question.\n\nWhat question always catches you out?\n\nFollow for the next one, and send this to someone still looking.\n\nAnimated in code, AI voice.\n\n#JobInterview #AI #JobSearch #CareerTips #ChatGPT",
-  "li_text": "Eleven interviews. Eleven times no. Then he tried this.\n\nPaste the job advert into AI and say: you're the interviewer. Ask me one question at a time. Be tough. Then tell me what was weak.\n\nIt won't promise you the job. It means tomorrow isn't the first time you hear the question.\n\nWhat question always catches you out?\n\nFollow for the next one, and send this to someone still looking.\n\nAnimated in code, AI voice.\n\n#JobInterview #AI #JobSearch #CareerTips #ChatGPT",
-  "at": "13:00",
-  "approved": true
+  "reel_caption": "Building a pitch deck? An investor may give it less than 3 minutes.\n\nHow long do investors look at a pitch deck? Less than 3 minutes on average, according to DocSend, which tracks how decks are read.\n\nWhat must a pitch deck answer? What hurts and who has that pain. Why your fix wins and why now. What proves people want it. What you need, and what it will pay for.\n\nHow do I test mine tonight? Give it to a friend for 3 minutes, take it away, and ask for those 4 answers. Fix whatever they couldn't say.\n\nThe 4 questions are our short version, not an official checklist. A clear deck helps people see a good business. It can't create one. Education, not financial advice.\n\nFirst slide: the problem or the team?\n\nLike it, follow or subscribe for the next story, and share this with a founder about to pitch.\n\nAI-made animation and voice.\n\n#PitchDeck #Fundraising #Startups #Founders #VentureCapital",
+  "li_text": "Building a pitch deck? An investor may give it less than 3 minutes.\n\nHow long do investors look at a pitch deck? Less than 3 minutes on average, according to DocSend, which tracks how decks are read.\n\nWhat must a pitch deck answer? What hurts and who has that pain. Why your fix wins and why now. What proves people want it. What you need, and what it will pay for.\n\nHow do I test mine tonight? Give it to a friend for 3 minutes, take it away, and ask for those 4 answers. Fix whatever they couldn't say.\n\nThe 4 questions are our short version, not an official checklist. A clear deck helps people see a good business. It can't create one. Education, not financial advice.\n\nFirst slide: the problem or the team?\n\nFollow for the next story, and send this to a founder about to pitch.\n\nAI-made animation and voice.\n\nThis story first ran on my Instagram (@defi_ring_master) and YouTube (@rolanddivinehq). Follow me there for a new one every day.\n\n#PitchDeck #Fundraising #Startups #Founders #VentureCapital",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "A pitch deck has four jobs:\n\n1. Show who hurts\n2. Show why your fix, why now\n3. Prove people want it\n4. Say what you need and what it pays for\n\nInvestors give it under 3 minutes on average. If a friend can't repeat it, rewrite it."
  }
 }

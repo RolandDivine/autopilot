@@ -1,3 +1,19 @@
+# THE 2027 PLAN (Roland, 30 Dec 2026): replaces "one a day", "X is off" and every older LinkedIn rule below
+Plan doc: https://claude.ai/artifact/9TLGh74UwCtnvDVMyJpgtS. Research and story lists: `studio/plan2027/`.
+- **Goal:** followers and subscribers only. Every video and caption ends with follow or subscribe, like, share.
+- **Videos:** 2 a day, 13:00 and 19:00 UTC, on Instagram, YouTube and Facebook. Queued to 25 Jan. Never miss a day.
+- **Niche 1, storytelling:** business and discipline, applied AI, trading and investing (`curriculum_*.md`). Peak moment first, then the start, who we are, the story, the lesson.
+- **Niche 2, Roland's own voice:** investing and trading from his course, money, Gen 12, themes for 2030, AI video and building with AI, and Klaerus. Finance teaching uses his real voice, never an AI presenter posing as an expert.
+- **Sunday:** one full 10 to 15 minute YouTube story from 10 Jan, cut into 4 or 5 clips that point to it.
+- **LinkedIn:** 6 text posts a day (0730, 1000, 1300, 1430 Klaerus, 1600, 1900 Lagos), Gen 12 first. No AI videos there unless they are about business, and those credit the Instagram and YouTube accounts.
+- **X** (@RolandDivine2): 2 videos (13:00 and 19:00 UTC) and 5 text posts a day (0900, 1200, 1700, 1930 Klaerus, 2100 Lagos) through X's official API: `x-admin.yml` and `scripts/x_admin.py`. Typefully covers the text posts to 3 Jan 1200. If API credits are empty, X is skipped and everything else still posts. No links ($0.20 each), no bulk follow or unfollow. The API can only reply to people who replied to or tagged him, and only with Roland's yes.
+- **Only product to talk about, January to March 2027: Klaerus** (Roland, 30 Dec 2026, final). No other startup by name. Safe facts are in the playbook's "Read this first". Side quests only once Roland describes them.
+- **Purpose of X and LinkedIn: paid work** (speaking, consulting, CTO and developer roles, partnerships, in Nigeria and abroad). Win first: consulting on AI and products, speaking, teaching AI video making. Contact by email (address to come from Roland; until then, messages). Klaerus appears several times a day: LinkedIn 1430 every day plus one more, X 1930 plus one more. Public: why he built it, weekly building updates, a call for early testers; how it works only after his restructured document arrives. Rest of the mix: building companies with AI and AI video most, then markets and money, discipline and Gen 12, proof and invitations. About 1 in 6 invites people to hire him.
+- **Every daily Instagram and YouTube video also goes to X** with its own statement (`x_text` in the queue entry, posted by x-admin.yml). Never to LinkedIn unless it is about business.
+- **Text posts:** `python studio/plan2027/queue_text.py <file>.json` checks and queues them. Playbook: `studio/plan2027/linkedin_x_playbook.md`.
+- Never say publicly: fundraising, Klaerus features, fees, yields or launch dates, or what the 12 in Gen 12 means, until Roland gives the words.
+- Every curriculum number needs a second source before recording. Anything marked UNVERIFIED stays out.
+
 # ONE A DAY (Roland, 29 Dec 2026): this replaces every older note about four a day
 "I don't think posting 4 every day... let one be perfectly good." One video a day at 13:00 UTC (2pm Lagos). Finished videos are lined up one a day in queue/vo to mid-February; a stronger new video takes the next slot and pushes the rest back. Alternate two styles: cutaway (studio/cutaway) and 3D world (studio/world3d). Do not refill to four.
 
@@ -100,7 +116,7 @@ Supersedes earlier LinkedIn cadence lines. Why: 4-6 LinkedIn posts a day split e
 - **1 post a day, Monday to Friday only, at 0800 Lagos (07:00 UTC)** — the 0800 slot. Every other slot has `"linkedin": {"enabled": false}`. No LinkedIn on Sat/Sun.
 - Videos (`post_video.py`) skip LinkedIn unless the entry sets `"linkedin": true` (use it for the Thursday clip). Kobo cartoons and teasers never go to LinkedIn.
 - **Weekly plan:**
-  - **Mon — what I built or broke this week:** Community Square, Autopilot, Klærus, Farm Ledger (farm manager); Gabriel only if it fits. Not Nebula-Q. Klærus posts are builder updates only (no "house edge" terms, no product pitches).
+  - **Mon — what I built or broke this week:** Community Square, Autopilot, Klærus; Gabriel only if it fits. Not Nebula-Q. Klærus posts are builder updates only (no "house edge" terms, no product pitches).
   - **Tue — PDF carousel:** reuse that week's Instagram carousel as a LinkedIn document post.
   - **Wed — AI or crypto explainer with Roland's own take** ("here's what I'd do"), not a neutral summary.
   - **Thu — native video clip** from that week's YouTube long-form (≤90 s, captions on).
@@ -166,10 +182,8 @@ The Instagram API can't attach music to carousels (only to Reels, and only with 
 For every Instagram slot, set `"music"` to one old-school track that fits the mood. Rotate through Sade, Phil Collins and Michael Bolton, plus similar artists (Anita Baker, Luther Vandross, Lionel Richie, Whitney Houston, Tracy Chapman, George Michael). Don't repeat the same song within a week.
 Example: `"music": "Sade – Smooth Operator"`.
 
-## Klærus content: on hold (Roland, 15 Oct 2026)
-Do not post anything about Klærus. The 15 Oct drafts are in archive/klaerus-2026-10-15 and are
-outdated: Klærus was restructured and terms like "house edge" are no longer used. Wait for Roland's
-restructured document before writing any Klærus content.
+## Klærus content: back on (Roland, 30 Dec 2026)
+Builder updates and lessons only. Use the safe facts in studio/plan2027/linkedin_x_playbook.md. The drafts in archive/klaerus-2026-10-15 are outdated.
 
 ## Kobo videos (Roland, 15 Oct 2026)
 Kobo animated videos are strictly for storytelling content: story-led videos like Kobo's Money Story.

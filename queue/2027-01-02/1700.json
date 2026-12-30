@@ -1,0 +1,16 @@
+{
+ "title": "Read your own offer",
+ "kind": "business",
+ "approved": true,
+ "x": {
+  "enabled": false,
+  "posts": [
+   {
+    "text": "Read your offer out loud to a 12-year-old.\n\nWherever they frown, your customers are frowning too. They're just too polite to tell you."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

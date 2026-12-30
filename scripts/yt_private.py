@@ -2,7 +2,7 @@
 and these are unreleased episodes. Video and thumbnail bytes never pass through GitHub; the job only opens an
 upload address, which goes back encrypted.
 
-Ops: start_upload, start_thumbnail, videos, channel, playlist, update_video, comment, update_channel, analytics (read-only).
+Ops: start_upload, start_thumbnail, videos, channel, playlist, update_video, comment, update_channel, analytics (read-only), trending (read-only).
 """
 import os
 import sys
@@ -91,6 +91,47 @@ def run(c, o):
             except Exception as e:
                 res[name] = {"error": str(e)[:300]}
         return res
+    if op == "trending":  # read-only public lookup: videos published since o["after"], most viewed first
+        found, notes = {}, []
+        for reg in o.get("regions", []):
+            for cat in o.get("categories", [""]):
+                tok = ""
+                for _ in range(o.get("pages", 4)):
+                    try:
+                        r = c.api("GET", "videos", {"part": "snippet,statistics,contentDetails", "chart": "mostPopular", "maxResults": 50,
+                                                    "regionCode": reg, **({"videoCategoryId": cat} if cat else {}), **({"pageToken": tok} if tok else {})})
+                    except Exception as e:
+                        notes.append(f"{reg}/{cat}: {str(e)[:120]}")
+                        break
+                    for v in r.get("items", []):
+                        found.setdefault(v["id"], v).setdefault("_via", []).append(f"chart {reg} {cat}".strip())
+                    tok = r.get("nextPageToken", "")
+                    if not tok:
+                        break
+        ids = {}
+        for q in o.get("queries", []):
+            try:
+                r = c.api("GET", "search", {"part": "id", "type": "video", "order": "viewCount", "maxResults": 50,
+                                            "publishedAfter": o["after"], **q})
+                for i in r.get("items", []):
+                    ids.setdefault(i["id"]["videoId"], []).append("search " + q.get("q", "") + " " + q.get("regionCode", ""))
+            except Exception as e:
+                notes.append(f"{q}: {str(e)[:200]}")
+        want = list(ids) + [i for i in o.get("ids", []) if i not in ids]
+        for i in range(0, len(want), 50):
+            for v in c.api("GET", "videos", {"part": "snippet,statistics,contentDetails", "id": ",".join(want[i:i + 50])}).get("items", []):
+                found.setdefault(v["id"], v).setdefault("_via", []).extend(ids.get(v["id"], ["asked"]))
+        out = []
+        for v in found.values():
+            sn, st = v["snippet"], v.get("statistics", {})
+            if sn["publishedAt"] < o["after"] and v["id"] not in o.get("ids", []):
+                continue
+            out.append({"id": v["id"], "title": sn["title"], "channel": sn["channelTitle"], "channelId": sn["channelId"], "at": sn["publishedAt"],
+                        "views": int(st.get("viewCount", 0)), "likes": int(st.get("likeCount", 0)), "comments": int(st.get("commentCount", 0)),
+                        "dur": v["contentDetails"].get("duration", ""), "cat": sn.get("categoryId"), "live": sn.get("liveBroadcastContent"),
+                        "lang": sn.get("defaultAudioLanguage", ""), "tags": sn.get("tags", [])[:12], "desc": sn.get("description", "")[:300], "via": v["_via"][:4]})
+        out.sort(key=lambda x: -x["views"])
+        return {"seen": len(found), "notes": notes, "videos": out[:o.get("top", 150)]}
     raise ValueError("unknown op")
 
 

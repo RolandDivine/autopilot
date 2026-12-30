@@ -3,15 +3,7 @@
  "kind": "gen12",
  "approved": true,
  "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "I made $8,000 in three days from one coin.\n\nMaking money and keeping money are two different skills. I only had one of them.\n\nPart two, how it became $150, comes later today. My true story. Education, not financial advice.",
-    "media": [
-     "../../studio/cutaway/stories/i-made-8000-and-lost-it.mp4"
-    ]
-   }
-  ]
+  "enabled": false
  },
  "linkedin": {
   "enabled": true,

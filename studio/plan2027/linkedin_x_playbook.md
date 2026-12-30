@@ -2,8 +2,7 @@
 Roland Divine | GEN 12. Built 30 Dec 2026.
 
 ## Read this first
-- Product to talk about, January to March 2027: **Klaerus only** (Roland, 30 Dec 2026). No other startup by name.
-- Klaerus, safe to say: a probability-powered trading platform he is building; the "right on direction, wrong on timing" origin (story_bank.md); it hasn't launched and is late. Not until his restructured document arrives: features, fees, yields, dates, "house edge", numbers of users.
+- No startup by name until Roland says go.
 - X and LinkedIn exist to win work: speaking, consulting, CTO and developer roles, partnerships. Every post has a job (see the mix in NIGHTLY.md).
 - Gen 12 has no public definition yet. Don't invent one.
 

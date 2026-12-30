@@ -59,12 +59,13 @@ for v in r['videos']:
     v['sec']=secs(v['dur']); v['hours']=round((now-dt.datetime.fromisoformat(v['at'].replace('Z','+00:00'))).total_seconds()/3600,1)
     v['perHour']=int(v['views']/max(v['hours'],.5)); v['xSubs']=round(v['views']/max(v.get('subs',0),1),1); v['likePct']=round(100*v['likes']/max(v['views'],1),1); v['link']='https://www.youtube.com/watch?v='+v['id']; v['paid']=v['likePct']<.3
 os.makedirs(OUT,exist_ok=True); f=OUT+'/'+now.strftime('%Y%m%d-%H%M')+'.json'; json.dump({**r,'now':now.isoformat(),'after':a},open(f,'w'),indent=1)
-fit=[v for v in r['videos'] if v['views']>=M and 15<=v['sec']<=1500 and v['cat']!='10' and v['live']=='none' and not v['paid']]
+SKIP={'10':'music','17':'sport','25':'news','43':'show','44':'trailer'}  # film and gaming stay: animators often file there
+fit=[v for v in r['videos'] if v['views']>=M and 15<=v['sec']<=1500 and v['cat'] not in SKIP and v['live']=='none' and not v['paid']]
 print(f,'| seen',r['seen'],'| published in window',len(r['videos']),'| over',f'{M:,}',sum(v['views']>=M for v in r['videos']),'| short list',len(fit))
-words=lambda t:{w for w in re.findall(r"[a-z']{5,}",t.lower()) if w not in ('shorts','video','short','viral','trending','funny','comedy','youtube','shortsfeed','official','india','indian','motivation')}
+words=lambda t:{w for w in re.findall(r"[a-z']{5,}",t.lower()) if w not in ('shorts','video','short','viral','trending','funny','comedy','youtube','shortsfeed','official','india','indian','motivation','would','every','vertical','youtubeshorts','about','there','their','being','after','could','never','still','people','first','other','these','which','while','where','makes','gameplay','bikin','para','cuando','todos')}
 ct={}
 for v in r['videos']:
     for w in words(v['title']): ct.setdefault(w,[]).append(v)
-print('hot words (videos, total views):',', '.join(f"{w} {len(l)}x {sum(x['views'] for x in l)/1e6:.0f}M" for w,l in sorted(ct.items(),key=lambda x:-sum(y['views'] for y in x[1])*(len(x[1])>2))[:14] if len(l)>2))
+print('hot words (videos, total views):',', '.join(f"{w} {len(l)}x {sum(x['views'] for x in l)/1e6:.0f}M" for w,l in sorted(ct.items(),key=lambda x:-sum(y['views'] for y in x[1])*(len(x[1])>2))[:14] if len({x['channelId'] for x in l})>2 and sum(x['views'] for x in l)>=5e6))
 print('views | per hour | age h | subs | like% | length s | id | title | channel | lang')
 for v in fit: print(f"{v['views']/1e6:.1f}M {v['perHour']/1e3:.0f}k/h {v['hours']}h {v.get('subs',0)/1e3:.0f}k {v['likePct']}% {v['sec']}s {v['id']} | {v['title'][:80]} | {v['channel'][:24]} | {v['lang']}")

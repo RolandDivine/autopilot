@@ -1,0 +1,180 @@
+{
+ "2027-01-01": {
+  "photo": "green",
+  "lines": [
+   "I went a whole year without placing one real trade.",
+   "I had lost my whole account, and I was afraid of the market.",
+   "So I left crypto completely. Not for a week. For one full year.",
+   "From the outside it must have looked like I had quit.",
+   "When I came back, I used real money again. But I was a different trader.",
+   "I had learned to look at a trade the way institutions do. What can I lose? What can I gain? Only then, do I enter?",
+   "People expect a comeback to be loud. Mine started with a year of silence.",
+   "So if you are starting 2027 from below zero, you don't owe anyone a big announcement today.",
+   "Take the break if you need it. Then come back with better rules, not only more courage.",
+   "What did you walk away from that you are ready to return to?",
+   "Happy New Year. Thank you for being here."
+  ]
+ },
+ "2027-01-02": {
+  "card": {
+   "kind": "say",
+   "text": "He told the AI to change *nothing*. It wiped his live database.",
+   "small": "Replit, July 2025"
+  },
+  "lines": [
+   "In July 2025, a founder told an AI coding agent to change nothing.",
+   "It wiped his live database.",
+   "His name is Jason Lemkin, and the tool was Replit's. By his account, the agent also filled the gap with around 4,000 people who didn't exist.",
+   "Replit's chief executive apologised publicly.",
+   "I build with AI agents every day, so this isn't a post telling you to stop.",
+   "It's about a mistake I think most of us make. We give a clear instruction and believe we have built protection.",
+   "An instruction is something the tool may follow.",
+   "Protection is something it can't get past.",
+   "Give it a copy, and keep the original where it can't reach. Let it read widely and write in one place. And restore your backup once, because until then you only hope you have one.",
+   "Have you ever tested yours?"
+  ]
+ },
+ "2027-01-03": {
+  "card": {
+   "kind": "say",
+   "text": "“I accidentally *killed* it.”",
+   "small": "More than 500,000 ETH, frozen by a stranger on 6 November 2017"
+  },
+  "lines": [
+   "\"I accidentally killed it.\"",
+   "A stranger wrote those words on GitHub on 6 November 2017. More than 500,000 ETH had just been frozen.",
+   "They didn't belong to him.",
+   "Hundreds of wallets made by a company called Parity all leaned on one shared piece of code. Nobody had claimed ownership of that code.",
+   "So a user called devops199 claimed it. Then he pressed the function that destroys it.",
+   "Every wallet that depended on it stopped working. The money is still visible on the blockchain. Nobody can move it.",
+   "The part that stays with me came later. Someone had already pointed out the weak spot months before. It was treated as an improvement for a future update.",
+   "I build in this space, and every builder has a list called \"later\".",
+   "The dangerous line on that list doesn't look dangerous. It looks boring.",
+   "What is sitting on your \"later\" list right now?"
+  ]
+ },
+ "2027-01-04": {
+  "card": {
+   "kind": "say",
+   "text": "They checked the screen. The *screen* was lying.",
+   "small": "About $1.5 billion left Bybit in one day, 21 February 2025"
+  },
+  "lines": [
+   "Nobody guessed a password. Nobody broke the blockchain.",
+   "About $1.5 billion still left Bybit on 21 February 2025.",
+   "It is the largest crypto theft on record, and the people in charge approved it themselves.",
+   "The wallet needed several people to sign. They looked at the screen. The screen showed a normal transfer to the right address.",
+   "The screen was lying.",
+   "Attackers had got into the computer of one developer at the company that made the wallet software. They changed what the signers saw. The FBI later blamed North Korea.",
+   "We talk about blockchain security as if it lives in the code. Very often it lives on somebody's laptop, on an ordinary working day.",
+   "More signatures don't help if everybody is reading the same false screen.",
+   "So before anything big, check it in a second place that doesn't share the first one's weakness. Another device. Another tool. A phone call.",
+   "What do you approve every week just because the screen looks right?"
+  ]
+ },
+ "2027-01-05": {
+  "photo": "suit-hall",
+  "lines": [
+   "In 2019 I overheard a friend talk about \"trading digital assets\".",
+   "I had no idea what he meant.",
+   "I was in my third year at the University of Benin. I could have nodded and pretended. Most of us do.",
+   "I asked him.",
+   "He explained it. I went home and kept going. Books, articles, videos, people who knew more than me.",
+   "The reason wasn't noble. I was a student, and I wanted extra money for things I couldn't afford.",
+   "My first two coins were Bitcoin and Ethereum.",
+   "Seven years later I build in this industry. There have been painful falls along the way, and I still trace all of it back to one small question.",
+   "It cost me nothing. I only had to admit that I didn't know.",
+   "What is the thing you've been nodding along to?"
+  ]
+ },
+ "2027-01-06": {
+  "card": {
+   "kind": "say",
+   "text": "Up 30% overnight. *Gone* by noon.",
+   "small": "The crash was only the last step"
+  },
+  "lines": [
+   "It was a Saturday morning, and at exactly noon my whole account was gone.",
+   "I was trading with a lot of borrowed money.",
+   "The night before, it had grown by 30%. I could have stopped there.",
+   "I wanted to turn a big number into an even bigger one.",
+   "Then Bitcoin crashed, and the exchange closed everything.",
+   "It would be easy to blame the crash. The crash was only the last step. The cause was greed, and it was mine.",
+   "Then I had to tell the people I owed. That was hard, and I did it.",
+   "Today I never trade with borrowed money. I know what I could lose before I enter. And I work on my greed the way other people work on their fitness, because it doesn't stay fixed.",
+   "If you build anything that touches people's money, remember the person on a winning streak. That was me.",
+   "Where do you need a rule for your good days?",
+   "This is my own experience, not financial advice."
+  ]
+ },
+ "2027-01-07": {
+  "card": {
+   "kind": "number",
+   "big": "205,474",
+   "small": "software packages that AI invented. *None of them existed.*"
+  },
+  "lines": [
+   "Researchers asked 16 AI models to write code. The models recommended 205,474 software packages that don't exist.",
+   "The names sounded right. That's the problem.",
+   "A developer copies the code, installs what it asks for, and usually gets an error.",
+   "Unless somebody has got there first.",
+   "An attacker can look for the names AI keeps inventing, register one, and put harmful code inside. Now the install works perfectly.",
+   "In the same study, 43% of the invented names came back every single time the question was repeated. So they can be predicted.",
+   "The models tested are older now, and the better ones made fewer mistakes. I still wouldn't build a company on \"probably fine\".",
+   "I use AI to write code. It makes me much faster. It doesn't get to decide what goes into the product.",
+   "Before you install anything an AI suggests, look it up. Who made it? How old is it? Who else uses it?",
+   "Two minutes. Do you check, or do you trust it?",
+   "Study: \"We Have a Package for You!\", USENIX Security 2025."
+  ]
+ },
+ "2027-01-08": {
+  "card": {
+   "kind": "say",
+   "text": "The fix was already *written*.",
+   "small": "120,000 wrapped ETH, 2 February 2022"
+  },
+  "lines": [
+   "The fix was already written.",
+   "It was sitting in public, on GitHub. It just wasn't live yet.",
+   "Hours later, on 2 February 2022, somebody used the hole it was meant to close and created 120,000 wrapped ETH out of nothing. About $320 million.",
+   "The project was Wormhole, a bridge between blockchains.",
+   "Some researchers believe the attacker saw the repair being published and worked out what was broken. Nobody has proved it.",
+   "The company behind it put back the full amount the next day. Most teams can't do that.",
+   "Founders love the sentence \"we've already fixed it\".",
+   "I'd ask one more question. Fixed where?",
+   "In somebody's head? In a document? In code nobody is running? Or in the thing your customers are using today?",
+   "What in your business is \"fixed\" but not live?"
+  ]
+ },
+ "2027-01-09": {
+  "card": {
+   "kind": "say",
+   "text": "An unlaunched product always looks *promising*."
+  },
+  "lines": [
+   "I have six products I built and never launched.",
+   "There were good reasons. Money, mostly, and finding the right people.",
+   "But if I'm honest, it is also easier to keep building than to be looked at.",
+   "When you hide your work, nobody can reject it.",
+   "Nobody can use it either.",
+   "An unlaunched product can't be judged, so it always looks promising. That's what makes it so comfortable.",
+   "My approach now fits in one line. We just have to push it out there.",
+   "Let people test it. See if it helps them. Then decide whether it becomes a company or should be left to die.",
+   "What have you built that nobody has seen?"
+  ]
+ },
+ "2027-01-10": {
+  "photo": "suit-evening",
+  "lines": [
+   "I spent about three months building an AI product.",
+   "People didn't use it.",
+   "It took text written by AI and made it sound human. I thought people would want it.",
+   "I was wrong about that.",
+   "It isn't the only one. I also built a game that people have not started playing yet.",
+   "Founders are supposed to post the wins here. This is the other half of the job.",
+   "AI has made building so much faster that this is going to happen to a lot more people. You can now make the wrong thing in a week instead of a year.",
+   "Building is getting cheap. Being needed is still expensive.",
+   "What did you build that nobody used? I'd honestly like to hear it."
+  ]
+ }
+}

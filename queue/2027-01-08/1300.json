@@ -7,9 +7,8 @@
  },
  "linkedin": {
   "enabled": true,
-  "text": "Friday is a good day to show unfinished work.\n\nPick one person who would actually use the thing. Give them the rough version and say only this: \"Please try to do X with it. I won't help you.\"\n\nThen keep your mouth closed and watch.\n\nWhere they stop is your next task.\nWhat they ignore is probably not needed.\nWhat they ask for twice is your next feature.\n\nTen minutes of watching will teach you more than ten people saying \"nice idea\".\n\nIt feels uncomfortable because the work is not ready and you know it. That is the point. If you only show finished things, you find the mistakes after you have paid for them.\n\nWho will you show, and what will you ask them to do?\n\nFollow me for simple ways to build, and share this with a builder who has been hiding their work.",
-  "media": "media/li-1300.png",
-  "media_title": "Show it before it is ready."
+  "text": "The fix was already written.\n\nIt was sitting in public, on GitHub. It just wasn't live yet.\n\nHours later, on 2 February 2022, somebody used the hole it was meant to close and created 120,000 wrapped ETH out of nothing. About $320 million.\n\nThe project was Wormhole, a bridge between blockchains.\n\nSome researchers believe the attacker saw the repair being published and worked out what was broken. Nobody has proved it.\n\nThe company behind it put back the full amount the next day. Most teams can't do that.\n\nFounders love the sentence \"we've already fixed it\".\n\nI'd ask one more question. Fixed where?\n\nIn somebody's head? In a document? In code nobody is running? Or in the thing your customers are using today?\n\nWhat in your business is \"fixed\" but not live?",
+  "media": "media/li-day.png"
  },
  "instagram": {
   "enabled": true,

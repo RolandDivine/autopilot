@@ -1,0 +1,16 @@
+{
+ "title": "New Year: Sydney countdown",
+ "kind": "new year",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "How long until 2027 reaches you?\n\nSydney is already there. Open this and it counts down to midnight where you are:\nhttps://claude.ai/artifact/A4Drq2sxHRuoZUDXsSMFwN\n\nReply with your city and your hours left."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

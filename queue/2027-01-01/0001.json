@@ -1,0 +1,16 @@
+{
+ "title": "New Year: Lagos",
+ "kind": "new year",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Happy New Year, Lagos.\n\nIt found you. Whatever 2026 took, you are still here.\n\nOne word for your 2027?"
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

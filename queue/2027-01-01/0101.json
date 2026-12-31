@@ -1,0 +1,16 @@
+{
+ "title": "New Year: London",
+ "kind": "new year",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Happy New Year, London.\n\nSydney got here 11 hours ago. It didn't make their year any longer than yours.\n\nWhat's your first small move?"
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

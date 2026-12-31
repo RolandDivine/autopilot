@@ -1,0 +1,16 @@
+{
+ "title": "New Year: New York",
+ "kind": "new year",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Happy New Year, New York.\n\n16 hours after Sydney, and the year still waited for you.\n\nYou were never late. What will you do with it?"
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

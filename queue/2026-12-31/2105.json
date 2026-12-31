@@ -1,0 +1,16 @@
+{
+ "title": "New Year: Dubai",
+ "kind": "new year",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Dubai is in 2027.\n\nIf you're in Lagos, you have 3 hours. That is enough time to make one phone call you've been avoiding.\n\nWho are you calling?"
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

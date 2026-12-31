@@ -1,0 +1,16 @@
+{
+ "title": "New Year: Tokyo",
+ "kind": "new year",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "It just became 2027 in Tokyo.\n\nLagos has 8 hours left. London has 9. New York has 14.\n\nWhat will you finish before yours arrives?"
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

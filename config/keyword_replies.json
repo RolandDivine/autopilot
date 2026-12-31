@@ -181,6 +181,14 @@
         "In your DMs now 📬",
         "Sent, check your inbox 📩"
       ]
+    },
+    "MIDNIGHT": {
+      "video": "Who gets the New Year first? (live countdown)",
+      "dm": "Hey {name}! Here is your own countdown ⏳\nhttps://claude.ai/artifact/A4Drq2sxHRuoZUDXsSMFwN\n\nOpen it and it reads the time on your phone, then counts down to midnight where YOU are. You can also see which cities are already in 2027.\n\nSend it to someone in another country and compare. Happy New Year when it reaches you 🎆",
+      "comment_replies": [
+        "Sent! Check your DMs ⏳",
+        "Your countdown is in your DMs 🎆"
+      ]
     }
   }
 }

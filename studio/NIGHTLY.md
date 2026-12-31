@@ -13,7 +13,7 @@ Plan doc: https://claude.ai/artifact/9TLGh74UwCtnvDVMyJpgtS. Research and story 
 - **Purpose of X and LinkedIn: paid work** (speaking, consulting, CTO and developer roles, partnerships, in Nigeria and abroad). Win first: consulting on AI and products, speaking, teaching AI video making. Contact by email. Mix: building companies with AI and AI video most, then markets and money, discipline and Gen 12, proof and invitations. About 1 in 6 invites people to hire him.
 - **Every daily Instagram and YouTube video also goes to X** with its own statement (`x_text` in the queue entry, posted by x-admin.yml). Never to LinkedIn unless it is about business.
 - **Text posts:** `python studio/plan2027/queue_text.py <file>.json` checks and queues them. Playbook: `studio/plan2027/linkedin_x_playbook.md`.
-- Never say publicly: fundraising, Klærus launch dates, earnings or yields, or what the 12 in Gen 12 means, until Roland gives the words.
+- Never say publicly: fundraising, Klærus launch dates, earnings or yields, or what the 12 in Gen 12 means, until Roland gives the words. He has now described who Gen 12 is for (31 Dec 2026, `studio/story_bank.md`): that part may be used.
 - Every curriculum number needs a second source before recording. Anything marked UNVERIFIED stays out.
 
 # ONE A DAY (Roland, 29 Dec 2026): this replaces every older note about four a day

@@ -1,10 +1,12 @@
 [
  {
   "at": "0000",
-  "media": "stories/lagos.jpg"
+  "media": "stories/lagos.jpg",
+  "approved": true
  },
  {
   "at": "0600",
-  "media": "stories/newyork.jpg"
+  "media": "stories/newyork.jpg",
+  "approved": true
  }
 ]

@@ -7,13 +7,13 @@
  },
  "linkedin": {
   "enabled": true,
-  "text": "Most apps are very good at showing you your wins.\n\nThere's confetti. There's a badge. There's a button to share it with your friends.\n\nThe losses are somewhere in a menu, in small grey letters.\n\nI understand why. A happy person comes back. But if an app hides the losses, it's lying to you with good design.\n\nSo when we redesigned the profile page in Klærus, we put the net result at the top, whatever it is. The picture here is a demo account with play money, and it's down. We chose to show it that way on purpose.\n\nYou can't learn from a number you never see. And you can't make a grown up decision about whether to continue.\n\nYou can do this for yourself, with no app at all. Write down what you gained this month and what you lost, with the same pen and the same size of letters. Money, time, or both.\n\nWhere in your life are the losses written in small grey letters?",
+  "text": "Most apps are very good at showing you your wins.\n\nThere's confetti. There's a badge. There's a button to share it with your friends.\n\nThe losses are somewhere in a menu, in small grey letters.\n\nI understand why. A happy person comes back. But if an app hides the losses, it's lying to you with good design.\n\nSo when we redesigned the profile page in Klærus, we put the net result at the top, whatever it is. The picture here is a testnet account with test money, and it's down. We chose to show it that way on purpose.\n\nYou can't learn from a number you never see. And you can't make a grown up decision about whether to continue.\n\nYou can do this for yourself, with no app at all. Write down what you gained this month and what you lost, with the same pen and the same size of letters. Money, time, or both.\n\nWhere in your life are the losses written in small grey letters?",
   "media": "media/klaerus.pdf",
   "media_title": "Your wins get confetti."
  },
  "instagram": {
   "enabled": true,
-  "caption": "Most apps show your wins with confetti and hide your losses in a menu.\n\nWe put the net result at the top, whatever it is. This is a demo account with play money, and it's down.\n\nWhere are your losses written in small grey letters?\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+  "caption": "Most apps show your wins with confetti and hide your losses in a menu.\n\nWe put the net result at the top, whatever it is. This is a testnet account with test money, and it's down.\n\nWhere are your losses written in small grey letters?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
   "media": [
    "ig/1300-1.jpg",
    "ig/1300-2.jpg",

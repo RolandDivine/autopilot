@@ -6,7 +6,7 @@
   "enabled": true,
   "posts": [
    {
-    "text": "I've been building something with a small team, and we didn't start with code.\n\nWe started by watching how people trade crypto.\n\nMost apps show you a price. We wanted to show you the possible outcomes first.\n\nIt's called Klærus. Today it's a play-money demo.",
+    "text": "I've been building something with a small team, and we didn't start with code.\n\nWe started by watching how people trade crypto.\n\nMost apps show you a price. We wanted to show you the possible outcomes first.\n\nIt's called Klærus. Today it runs on testnet, no real money.",
     "media": [
      "ig/1300-1.jpg",
      "ig/1300-2.jpg"

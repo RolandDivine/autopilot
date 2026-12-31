@@ -14,7 +14,7 @@ def slide(s, lab, i, n):
     if "img" in s:
         g = "".join((f"<span>{R(c)}</span>" if c else "") + f"<img src='img/{x}'>" for x, c in s["img"]); b = f"<div class='m'><div class='t'>{R(s['t'])}</div><div class='g'>{g}</div>" + (f"<div class='s'>{R(s['s'])}</div>" if s.get("s") else "") + "</div>"
     else: b = f"<div class='m'><div class='big'>{R(s['t'])}</div>" + (f"<div class='s'>{R(s['s'])}</div>" if s.get("s") else "") + "</div>"
-    return f"<!doctype html><meta charset=utf-8><style>{CSS}</style><div class='c'><div class='h'>{lab}<b>Klærus</b></div>{b}<div class='f'><img src='../../assets/brand/profile-picture.jpg'><div>Roland Divine<span>Building with a small team. Demo, play money.</span></div><b>{i}/{n}</b></div></div>"
+    return f"<!doctype html><meta charset=utf-8><style>{CSS}</style><div class='c'><div class='h'>{lab}<b>Klærus</b></div>{b}<div class='f'><img src='../../assets/brand/profile-picture.jpg'><div>Roland Divine<span>Building with a small team. Testnet, no real money.</span></div><b>{i}/{n}</b></div></div>"
 def main(src):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
@@ -27,7 +27,7 @@ def main(src):
                 y = d / "ig" / f"1300-{i}.jpg"; pw.screenshot(path=str(y), type="jpeg", quality=92); F.append(y)
             pdf = d / "media" / "klaerus.pdf"; im = [Image.open(x).convert("RGB") for x in F]; im[0].save(pdf, save_all=True, append_images=im[1:], quality=92)
             T = re.sub(r"\*", "", L[0]["t"]).replace("\n", " ")
-            cap = q["ig"] + "\n\nIt's a demo with play money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign"
+            cap = q["ig"] + "\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign"
             json.dump({"title": q["title"], "kind": "klaerus", "approved": True, "x": {"enabled": False}, "linkedin": {"enabled": True, "text": q["li"], "media": "media/klaerus.pdf", "media_title": T}, "instagram": {"enabled": True, "caption": cap, "media": [f"ig/{x.name}" for x in F], "alt": [f"{q['title']}, slide {i}" for i in range(1, len(F) + 1)]}}, open(d / "1300.json", "w"), indent=1, ensure_ascii=False)
             if q.get("x"):
                 assert len(q["x"]) <= 280, (q["date"], len(q["x"])); k = q.get("xi", [1, 2])

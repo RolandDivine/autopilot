@@ -1,0 +1,23 @@
+{
+ "title": "Happy New Year: the year we build",
+ "kind": "new year",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "text": "Happy New Year.\n\n2027 is the year we build. Not plan. Not wait until we feel ready.\n\nOne thing. One hour. One person it can help.\n\nWhat are you building this year?",
+  "media": "media/hny-x.jpg"
+ },
+ "linkedin": {
+  "enabled": false
+ },
+ "instagram": {
+  "enabled": true,
+  "caption": "Happy New Year. 🎉\n\n2027 is the year we build.\n\nNot the year we plan to build. Not the year we wait until we feel ready. The year we make something, show it to people, and learn from what happens.\n\nStart with one thing. One hour. One person it can help.\n\nWhat are you building this year? Tell me in one line, and I'll be cheering for you.\n\nLike, follow @defi_ring_master, and send this to someone you want to build with.\n\n#HappyNewYear2027 #BuildInPublic #Founder #Entrepreneur #Gen12",
+  "media": [
+   "media/hny-ig.jpg"
+  ],
+  "alt": [
+   "Roland in a navy suit beside the words 2027, the year we build"
+  ]
+ }
+}

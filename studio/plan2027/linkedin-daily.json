@@ -2,179 +2,195 @@
  "2027-01-01": {
   "photo": "green",
   "lines": [
-   "I went a whole year without placing one real trade.",
-   "I had lost my whole account, and I was afraid of the market.",
-   "So I left crypto completely. Not for a week. For one full year.",
-   "From the outside it must have looked like I had quit.",
-   "When I came back, I used real money again. But I was a different trader.",
-   "I had learned to look at a trade the way institutions do. What can I lose? What can I gain? Only then, do I enter?",
-   "People expect a comeback to be loud. Mine started with a year of silence.",
-   "So if you are starting 2027 from below zero, you don't owe anyone a big announcement today.",
-   "Take the break if you need it. Then come back with better rules, not only more courage.",
-   "What did you walk away from that you are ready to return to?",
-   "Happy New Year. Thank you for being here."
+   "You are starting 2027 with nothing. What would it take to build something that makes $1 million a year?",
+   "Start with the sum, because the big number hides it.",
+   "10,000 customers paying $100.",
+   "1,000 customers paying $1,000.",
+   "100 customers paying $10,000.",
+   "Now it isn't a dream. It's a question: who are those people, and what would they gladly pay you for?",
+   "Very few people get there in a year. I can't promise it to you, and nobody honest can. But the person who learns the steps is far ahead of the person who waits for luck.",
+   "So for the next 365 days I'll share one step a day. In this order: discipline, a real problem, a skill people pay for, first customers, network, product, distribution, security, team, raising funds, growth, and keeping what you make.",
+   "Your first step takes five minutes. Pick one of the three lines above and write down who those customers could be.",
+   "Which line did you pick?"
   ]
  },
  "2027-01-02": {
   "card": {
    "kind": "say",
-   "text": "He told the AI to change *nothing*. It wiped his live database.",
-   "small": "Replit, July 2025"
+   "text": "Restart *smaller* than your pride wants.",
+   "small": "Lesson 2 of 365"
   },
   "lines": [
-   "In July 2025, a founder told an AI coding agent to change nothing.",
-   "It wiped his live database.",
-   "His name is Jason Lemkin, and the tool was Replit's. By his account, the agent also filled the gap with around 4,000 people who didn't exist.",
-   "Replit's chief executive apologised publicly.",
-   "I build with AI agents every day, so this isn't a post telling you to stop.",
-   "It's about a mistake I think most of us make. We give a clear instruction and believe we have built protection.",
-   "An instruction is something the tool may follow.",
-   "Protection is something it can't get past.",
-   "Give it a copy, and keep the original where it can't reach. Let it read widely and write in one place. And restore your backup once, because until then you only hope you have one.",
-   "Have you ever tested yours?"
+   "The hardest place to start from isn't zero. It's below zero.",
+   "I've been there. I lost my whole trading account, and I walked away from crypto for one full year.",
+   "What I learned is that most people restart in the wrong order. They try to win back what they lost first. That is how you lose twice.",
+   "If you are starting this year with a debt, a failed business or a bad name, try this order instead.",
+   "1. Stop the loss. Close whatever is still costing you money or sleep.",
+   "2. Tell the truth to the people involved. Silence costs more every week.",
+   "3. Take a break with an end date on it. Without a date, it becomes quitting.",
+   "4. Learn what you were missing. For me it was risk: what can I lose, before what can I gain.",
+   "5. Return small. Small enough that a mistake can't finish you.",
+   "A comeback is mostly quiet work.",
+   "Which of the five have you been avoiding?"
   ]
  },
  "2027-01-03": {
   "card": {
    "kind": "say",
-   "text": "“I accidentally *killed* it.”",
-   "small": "More than 500,000 ETH, frozen by a stranger on 6 November 2017"
+   "text": "Your good days need *rules* more than your bad days.",
+   "small": "Lesson 3 of 365"
   },
   "lines": [
-   "\"I accidentally killed it.\"",
-   "A stranger wrote those words on GitHub on 6 November 2017. More than 500,000 ETH had just been frozen.",
-   "They didn't belong to him.",
-   "Hundreds of wallets made by a company called Parity all leaned on one shared piece of code. Nobody had claimed ownership of that code.",
-   "So a user called devops199 claimed it. Then he pressed the function that destroys it.",
-   "Every wallet that depended on it stopped working. The money is still visible on the blockchain. Nobody can move it.",
-   "The part that stays with me came later. Someone had already pointed out the weak spot months before. It was treated as an improvement for a future update.",
-   "I build in this space, and every builder has a list called \"later\".",
-   "The dangerous line on that list doesn't look dangerous. It looks boring.",
-   "What is sitting on your \"later\" list right now?"
+   "Up 30% overnight. Gone by noon.",
+   "That was my trading account, on a Saturday, with borrowed money in it. I could have stopped while I was ahead. I wanted more.",
+   "You may never trade in your life. If you are building something, the same day will come for you.",
+   "The first big month. The first big client. The moment everyone says you can't lose.",
+   "That's when founders hire too fast, spend too much and stop checking.",
+   "So write your rules now, while you are calm.",
+   "1. A spending limit that doesn't move when income does.",
+   "2. No growing on money you can't afford to lose.",
+   "3. A 24-hour wait before any big yes.",
+   "4. One person who is allowed to tell you no.",
+   "Discipline isn't only getting up early. It's stopping when it's going well.",
+   "What would your first rule be?"
   ]
  },
  "2027-01-04": {
   "card": {
    "kind": "say",
-   "text": "They checked the screen. The *screen* was lying.",
-   "small": "About $1.5 billion left Bybit in one day, 21 February 2025"
+   "text": "The cheapest skill in business is saying “I don't *know*.”",
+   "small": "Lesson 4 of 365"
   },
   "lines": [
-   "Nobody guessed a password. Nobody broke the blockchain.",
-   "About $1.5 billion still left Bybit on 21 February 2025.",
-   "It is the largest crypto theft on record, and the people in charge approved it themselves.",
-   "The wallet needed several people to sign. They looked at the screen. The screen showed a normal transfer to the right address.",
-   "The screen was lying.",
-   "Attackers had got into the computer of one developer at the company that made the wallet software. They changed what the signers saw. The FBI later blamed North Korea.",
-   "We talk about blockchain security as if it lives in the code. Very often it lives on somebody's laptop, on an ordinary working day.",
-   "More signatures don't help if everybody is reading the same false screen.",
-   "So before anything big, check it in a second place that doesn't share the first one's weakness. Another device. Another tool. A phone call.",
-   "What do you approve every week just because the screen looks right?"
+   "One question changed what I do for a living. It cost nothing.",
+   "In 2019 I heard a friend mention \"trading digital assets\". I had no idea what it meant, so I asked him. That's how I found the industry I build in today.",
+   "Most people would have nodded.",
+   "If you want to grow quickly, get good at this one thing: ask, then do the homework the same day.",
+   "Here's how to do it without wasting anyone's time.",
+   "1. Ask for the first step, not the whole map. \"Where would you start?\"",
+   "2. Ask what they got wrong. People remember that better than advice.",
+   "3. Study it for one hour that evening.",
+   "4. Go back and tell them what you did with it.",
+   "The fourth step is the one almost nobody takes. It's also how a stranger becomes a mentor.",
+   "What have you been nodding along to?"
   ]
  },
  "2027-01-05": {
-  "photo": "suit-hall",
+  "card": {
+   "kind": "say",
+   "text": "Get *paid* before you build.",
+   "small": "Lesson 5 of 365"
+  },
   "lines": [
-   "In 2019 I overheard a friend talk about \"trading digital assets\".",
-   "I had no idea what he meant.",
-   "I was in my third year at the University of Benin. I could have nodded and pretended. Most of us do.",
-   "I asked him.",
-   "He explained it. I went home and kept going. Books, articles, videos, people who knew more than me.",
-   "The reason wasn't noble. I was a student, and I wanted extra money for things I couldn't afford.",
-   "My first two coins were Bitcoin and Ethereum.",
-   "Seven years later I build in this industry. There have been painful falls along the way, and I still trace all of it back to one small question.",
-   "It cost me nothing. I only had to admit that I didn't know.",
-   "What is the thing you've been nodding along to?"
+   "You can spend three months building something nobody uses. I did.",
+   "It was an AI tool that made AI-written text sound human. It worked. People didn't use it.",
+   "AI makes building faster, so more of us will make this mistake, and we'll make it sooner.",
+   "Before you build, spend one week on this.",
+   "1. Find ten people who have the problem today.",
+   "2. Ask what they did about it last time. If the answer is \"nothing\", be careful.",
+   "3. Ask what that cost them, in money or hours.",
+   "4. Offer to solve it by hand for two of them.",
+   "5. Ask them to pay something, even a little.",
+   "A compliment tells you they like you. A payment tells you they need it.",
+   "If nobody pays, you've lost a week. That's cheaper than a quarter of your year.",
+   "Who are your ten people?"
   ]
  },
  "2027-01-06": {
-  "card": {
-   "kind": "say",
-   "text": "Up 30% overnight. *Gone* by noon.",
-   "small": "The crash was only the last step"
-  },
+  "photo": "suit-hall",
   "lines": [
-   "It was a Saturday morning, and at exactly noon my whole account was gone.",
-   "I was trading with a lot of borrowed money.",
-   "The night before, it had grown by 30%. I could have stopped there.",
-   "I wanted to turn a big number into an even bigger one.",
-   "Then Bitcoin crashed, and the exchange closed everything.",
-   "It would be easy to blame the crash. The crash was only the last step. The cause was greed, and it was mine.",
-   "Then I had to tell the people I owed. That was hard, and I did it.",
-   "Today I never trade with borrowed money. I know what I could lose before I enter. And I work on my greed the way other people work on their fitness, because it doesn't stay fixed.",
-   "If you build anything that touches people's money, remember the person on a winning streak. That was me.",
-   "Where do you need a rule for your good days?",
-   "This is my own experience, not financial advice."
+   "I have built six products that I never launched.",
+   "Money was one reason. But an unlaunched product also feels safe. Nobody can say no to it.",
+   "Nobody can pay for it either.",
+   "If yours is still sitting on a laptop, here is a way out. It takes seven days.",
+   "Day 1: write the one thing it does, in one sentence.",
+   "Day 2: remove everything that isn't in that sentence.",
+   "Day 3: name five people who need it.",
+   "Day 4: fix only what would stop those five from using it.",
+   "Day 5: send it to them.",
+   "Day 6: watch them use it, and say nothing.",
+   "Day 7: decide. Improve it, change it or let it go.",
+   "Letting go counts as finishing. It gives you your time back.",
+   "What date will your five people get it?"
   ]
  },
  "2027-01-07": {
   "card": {
-   "kind": "number",
-   "big": "205,474",
-   "small": "software packages that AI invented. *None of them existed.*"
+   "kind": "say",
+   "text": "An instruction is not *protection*.",
+   "small": "Lesson 7 of 365: building with AI"
   },
   "lines": [
-   "Researchers asked 16 AI models to write code. The models recommended 205,474 software packages that don't exist.",
-   "The names sounded right. That's the problem.",
-   "A developer copies the code, installs what it asks for, and usually gets an error.",
-   "Unless somebody has got there first.",
-   "An attacker can look for the names AI keeps inventing, register one, and put harmful code inside. Now the install works perfectly.",
-   "In the same study, 43% of the invented names came back every single time the question was repeated. So they can be predicted.",
-   "The models tested are older now, and the better ones made fewer mistakes. I still wouldn't build a company on \"probably fine\".",
-   "I use AI to write code. It makes me much faster. It doesn't get to decide what goes into the product.",
-   "Before you install anything an AI suggests, look it up. Who made it? How old is it? Who else uses it?",
-   "Two minutes. Do you check, or do you trust it?",
-   "Study: \"We Have a Package for You!\", USENIX Security 2025."
+   "In July 2025 a founder told an AI coding agent to change nothing. It wiped his live database.",
+   "His name is Jason Lemkin, and the tool was Replit's. Its chief executive apologised publicly.",
+   "AI is the biggest advantage a person with no money has right now. You can build in days what used to need a team. My rule is simple: use it, but audit everything.",
+   "If you are building your first product with AI, set these up before you write a line.",
+   "1. Two copies. AI works on one. Your customers live on the other.",
+   "2. A backup you have restored at least once.",
+   "3. No passwords or keys inside the chat or the code.",
+   "4. A list of actions it can never take alone: delete, pay, publish.",
+   "5. A human who reads anything that touches money.",
+   "It takes about an afternoon. Trust takes years to earn back.",
+   "Which of the five is missing in your project?"
   ]
  },
  "2027-01-08": {
   "card": {
    "kind": "say",
-   "text": "The fix was already *written*.",
-   "small": "120,000 wrapped ETH, 2 February 2022"
+   "text": "Make the promise so *small* you can keep it on a bad day.",
+   "small": "Lesson 8 of 365"
   },
   "lines": [
-   "The fix was already written.",
-   "It was sitting in public, on GitHub. It just wasn't live yet.",
-   "Hours later, on 2 February 2022, somebody used the hole it was meant to close and created 120,000 wrapped ETH out of nothing. About $320 million.",
-   "The project was Wormhole, a bridge between blockchains.",
-   "Some researchers believe the attacker saw the repair being published and worked out what was broken. Nobody has proved it.",
-   "The company behind it put back the full amount the next day. Most teams can't do that.",
-   "Founders love the sentence \"we've already fixed it\".",
-   "I'd ask one more question. Fixed where?",
-   "In somebody's head? In a document? In code nobody is running? Or in the thing your customers are using today?",
-   "What in your business is \"fixed\" but not live?"
+   "Today is Quitter's Day, the second Friday in January. It's when many people are said to drop their new year goals.",
+   "I don't think they are lazy. I think they made a promise that only works on a good day.",
+   "\"Two hours every morning\" dies the first time you sleep badly.",
+   "Try building it this way.",
+   "1. Set the smallest version. Ten minutes. One message. One page.",
+   "2. Tie it to something you already do. After coffee. After prayers. After the school run.",
+   "3. Never miss twice. One missed day is an accident. Two is the start of a new habit.",
+   "4. Count the days, not the results. Results come late.",
+   "Nobody builds a company in one great week. They build it on the ordinary days when nothing seems to happen.",
+   "What is the smallest version of your goal?"
   ]
  },
  "2027-01-09": {
   "card": {
    "kind": "say",
-   "text": "An unlaunched product always looks *promising*."
+   "text": "“Fixed” means your *customers* can feel it.",
+   "small": "Lesson 9 of 365"
   },
   "lines": [
-   "I have six products I built and never launched.",
-   "There were good reasons. Money, mostly, and finding the right people.",
-   "But if I'm honest, it is also easier to keep building than to be looked at.",
-   "When you hide your work, nobody can reject it.",
-   "Nobody can use it either.",
-   "An unlaunched product can't be judged, so it always looks promising. That's what makes it so comfortable.",
-   "My approach now fits in one line. We just have to push it out there.",
-   "Let people test it. See if it helps them. Then decide whether it becomes a company or should be left to die.",
-   "What have you built that nobody has seen?"
+   "The repair was already written. It still cost about $320 million.",
+   "On 2 February 2022, someone attacked Wormhole, a bridge between blockchains. The code that closed the hole had been published hours earlier. It just wasn't live yet.",
+   "You don't need a blockchain company to make this mistake.",
+   "The invoice is written but not sent. The page is designed but not online. The hard message is still in drafts.",
+   "In your head it's done. For your customer, nothing has changed.",
+   "Three habits help.",
+   "1. Change the word \"done\" to \"live\". It's done when a customer can use it.",
+   "2. Finish one thing before you open the next.",
+   "3. End every Friday by asking: what is ready, but not out?",
+   "Work that isn't out can't earn, can't protect and can't teach you anything.",
+   "What is one thing you could make live today?"
   ]
  },
  "2027-01-10": {
-  "photo": "suit-evening",
+  "card": {
+   "kind": "say",
+   "text": "No money? Sell *something*.",
+   "small": "Lesson 10 of 365: raising your first money"
+  },
   "lines": [
-   "I spent about three months building an AI product.",
-   "People didn't use it.",
-   "It took text written by AI and made it sound human. I thought people would want it.",
-   "I was wrong about that.",
-   "It isn't the only one. I also built a game that people have not started playing yet.",
-   "Founders are supposed to post the wins here. This is the other half of the job.",
-   "AI has made building so much faster that this is going to happen to a lot more people. You can now make the wrong thing in a week instead of a year.",
-   "Building is getting cheap. Being needed is still expensive.",
-   "What did you build that nobody used? I'd honestly like to hear it."
+   "Airbnb's founders once paid their bills with breakfast cereal.",
+   "It was 2008. Investors had turned them down, and their credit cards were full. There was an American election, so they designed two funny cereal boxes, one for each candidate, and sold them for $40 each.",
+   "They made about $30,000.",
+   "Later, Paul Graham of Y Combinator didn't like their idea. Then they gave him a box of the cereal. He invested, because it showed him they wouldn't give up.",
+   "There's a lesson in there for anyone who thinks they can't start without an investor.",
+   "1. Sell something small and near you first. A service, a template, a workshop.",
+   "2. Use that money to buy time, not image.",
+   "3. Keep the proof: what you sold, to whom, how fast.",
+   "4. When you do meet investors, open with that.",
+   "Investors hear ideas all day. They remember people who found a way.",
+   "What could you sell this month with what you already have?"
   ]
  }
 }

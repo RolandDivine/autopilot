@@ -43,7 +43,6 @@ jobs:
             !/studio/cutaway/
             !/studio/scripts/
             !/research/
-      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
       - run: |
           git config user.name "autopilot"
           git config user.email "autopilot@users.noreply.github.com"

@@ -31,7 +31,7 @@ def load_done(log, now):
         try:
             r = json.loads(line)
             # once Instagram has it, never re-post the video (1 Nov: a YouTube failure re-posted a Reel twice)
-            if r.get("ok") or "instagram-publish.yml', 'success'" in r.get("out", ""):
+            if r.get("ok") or r.get("ig") or "instagram-publish.yml', 'success'" in r.get("out", ""):
                 done.add((r["date"], r["key"]))
             elif r.get("claim") and now - dt.datetime.fromisoformat(r["at"]) < dt.timedelta(minutes=45):
                 done.add((r["date"], r["key"]))
@@ -88,12 +88,15 @@ def run_day(day, now):
         if d.get("story") is False:  # Roland, 28 Dec 2026: every video also goes to the Instagram story
             args.append("nostory")
         p = subprocess.run(args, cwd=ROOT, capture_output=True, text=True)
-        out = (p.stdout + p.stderr)[-3000:]
+        full = p.stdout + p.stderr
+        # 31 Dec 2026: a crash after the Reel posted cut the success line out of the log, so the next tick re-posted it 3 times
+        ig = "instagram-publish.yml', 'success'" in full
+        out = full[-3000:]
         ok = p.returncode == 0 and "'failure'" not in out and "timed out" not in out
         print(f"::notice title={key} {'posted' if ok else 'FAILED'}::{out[-900:]}")
         subprocess.run(["git", "pull", "-q", "--rebase"], cwd=ROOT)
         with open(log, "a") as fh:
-            fh.write(json.dumps({"date": day, "key": key, "at": now.isoformat(), "ok": ok, "out": out[-1500:]}) + "\n")
+            fh.write(json.dumps({"date": day, "key": key, "at": now.isoformat(), "ok": ok, "ig": ig, "out": out[-1500:]}) + "\n")
         push_log(log, f"video {day} {key}: {'posted' if ok else 'failed'}")
 
 

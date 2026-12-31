@@ -1,0 +1,16 @@
+{
+ "title": "Before any investment, answer this in one sentence:",
+ "kind": "x text",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Before any investment, answer this in one sentence:\n\nWhat would make me sell?\n\nIf you don't know yet, wait until you do.\n\nEducation, not financial advice."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

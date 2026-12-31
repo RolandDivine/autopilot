@@ -1,0 +1,16 @@
+{
+ "title": "Write two lists tonight:",
+ "kind": "x text",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Write two lists tonight:\n\nWhat I have proved.\nWhat I have only assumed.\n\nThe second list is your plan for the month."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

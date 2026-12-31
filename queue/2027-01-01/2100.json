@@ -1,0 +1,16 @@
+{
+ "title": "The calendar changed last night. Your customer's problem did",
+ "kind": "x text",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "The calendar changed last night. Your customer's problem didn't.\n\nGo back to it in the morning."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

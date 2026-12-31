@@ -3,7 +3,7 @@
  "kind": "money basics",
  "approved": true,
  "x": {
-  "enabled": false,
+  "enabled": true,
   "posts": [
    {
     "text": "Leverage makes a good decision bigger and a bad decision bigger.\n\nIt never makes the decision better.\n\nEducation, not financial advice."

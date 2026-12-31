@@ -3,7 +3,7 @@
  "kind": "building builders",
  "approved": true,
  "x": {
-  "enabled": false,
+  "enabled": true,
   "posts": [
    {
     "text": "Pick a problem small enough to reach by tomorrow.\n\n\"Fix education\" can't be tested this week. \"Help my cousin pass maths\" can."

@@ -1,0 +1,16 @@
+{
+ "title": "You are a builder the day you ask someone about their proble",
+ "kind": "x text",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "You are a builder the day you ask someone about their problem and write down the answer.\n\nThe company can come later."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

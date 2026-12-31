@@ -1,0 +1,16 @@
+{
+ "title": "Finish one small thing before midnight.",
+ "kind": "x text",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Finish one small thing before midnight.\n\nSend the message. Fix the page. Return the book.\n\nWalk into 2027 as a person who finishes."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

@@ -3,7 +3,7 @@
  "kind": "discipline",
  "approved": true,
  "x": {
-  "enabled": false,
+  "enabled": true,
   "posts": [
    {
     "text": "Missed a day? Do the small version tomorrow.\n\nDon't try to pay back what you missed. That debt is why people quit."

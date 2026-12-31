@@ -3,7 +3,7 @@
  "kind": "gen12",
  "approved": true,
  "x": {
-  "enabled": false,
+  "enabled": true,
   "posts": [
    {
     "text": "Learn one thing. Teach one person.\n\nIf every builder did that each week, nobody would have to start alone.\n\nShare this with the person you'd teach."

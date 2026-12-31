@@ -7,7 +7,9 @@
   "posts": [
    {
     "text": "Happy New Year.\n\n2027 is the year we build. Not plan. Not wait until we feel ready.\n\nOne thing. One hour. One person it can help.\n\nWhat are you building this year?",
-    "media": "media/hny-x.jpg"
+    "media": [
+     "media/hny-x.jpg"
+    ]
    }
   ]
  },

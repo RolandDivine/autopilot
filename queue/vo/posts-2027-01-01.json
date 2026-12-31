@@ -1,30 +1,44 @@
 {
-  "liclip-the-second-monday": {
-    "video": "studio/cutaway/stories/the-second-monday.mp4",
-    "cover": "assets/covers/the-second-monday.jpg",
-    "title": "How to Start Again After Failing: New Year's Resolution Reset",
-    "youtube": true,
-    "playlist": "Discipline & Growth",
-    "linkedin": false,
-    "facebook": false,
-    "reel_caption": "How to start again after failing, even on day 1 of 2027.\n\nEvery line that says stopped has a line above it that says started. Someone who has started eleven times still believes it.\n\nDon't wait for the first of the month. Do the smallest piece today, badly.\n\nWhat are you starting again?\n\nLike it, follow or subscribe for the next one, and share this with someone who's embarrassed to try again.\n\nAnimated in code, AI voice.\n\n#NewYearsResolution #StartAgain #Discipline #Habits #Motivation",
-    "li_text": "How to start again after failing, even on day 1 of 2027.\n\nEvery line that says stopped has a line above it that says started. Someone who has started eleven times still believes it.\n\nDon't wait for the first of the month. Do the smallest piece today, badly.\n\nWhat are you starting again?\n\nFollow for the next one, and send this to someone who's embarrassed to try again.\n\nAnimated in code, AI voice.\n\n#NewYearsResolution #StartAgain #Discipline #Habits #Motivation",
-    "at": "13:00",
-    "approved": true,
-    "x_text": "Starting again is a skill, and most people are too embarrassed to practise it.\n\nSomeone on their eleventh start still believes in the goal. Respect that.\n\nThen do the smallest piece today, even badly."
-  },
-  "liclip-the-secret-at-3am": {
-    "video": "studio/cutaway/stories/the-secret-at-3am.mp4",
-    "cover": "assets/covers/the-secret-at-3am.jpg",
-    "title": "What You Should Never Tell ChatGPT",
-    "youtube": true,
-    "playlist": "AI Explained",
-    "linkedin": false,
-    "facebook": false,
-    "reel_caption": "What should you never tell ChatGPT?\n\nNo passwords. No bank numbers. No one else's secrets. Depending on the app and your settings, chats can be kept and some may be reviewed by people.\n\nCheck the privacy page and turn off training if you want to. And if it's 3am and it really hurts, tell one human being too.\n\nHave you ever checked your AI privacy settings?\n\nLike it, follow or subscribe for the next one, and share this with someone who's been quiet lately.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #Privacy #OnlineSafety #AITips",
-    "li_text": "What should you never tell ChatGPT?\n\nNo passwords. No bank numbers. No one else's secrets. Depending on the app and your settings, chats can be kept and some may be reviewed by people.\n\nCheck the privacy page and turn off training if you want to. And if it's 3am and it really hurts, tell one human being too.\n\nHave you ever checked your AI privacy settings?\n\nFollow for the next one, and send this to someone who's been quiet lately.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #Privacy #OnlineSafety #AITips",
-    "at": "19:00",
-    "approved": true,
-    "x_text": "Three things that don't belong in an AI chat:\n\n1. Passwords\n2. Bank numbers\n3. Other people's secrets\n\nSome chats are kept, and some may be reviewed by people. Every team using AI should agree on this list before it picks a tool."
-  }
+ "liclip-the-second-monday": {
+  "video": "studio/cutaway/stories/the-second-monday.mp4",
+  "cover": "assets/covers/the-second-monday.jpg",
+  "title": "How to Start Again After Failing: New Year's Resolution Reset",
+  "youtube": true,
+  "playlist": "Discipline & Growth",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "How to start again after failing, even on day 1 of 2027.\n\nEvery line that says stopped has a line above it that says started. Someone who has started eleven times still believes it.\n\nDon't wait for the first of the month. Do the smallest piece today, badly.\n\nWhat are you starting again?\n\nLike it, follow or subscribe for the next one, and share this with someone who's embarrassed to try again.\n\nAnimated in code, AI voice.\n\n#NewYearsResolution #StartAgain #Discipline #Habits #Motivation",
+  "li_text": "How to start again after failing, even on day 1 of 2027.\n\nEvery line that says stopped has a line above it that says started. Someone who has started eleven times still believes it.\n\nDon't wait for the first of the month. Do the smallest piece today, badly.\n\nWhat are you starting again?\n\nFollow for the next one, and send this to someone who's embarrassed to try again.\n\nAnimated in code, AI voice.\n\n#NewYearsResolution #StartAgain #Discipline #Habits #Motivation",
+  "at": "13:00",
+  "approved": true,
+  "x_text": "Starting again is a skill, and most people are too embarrassed to practise it.\n\nSomeone on their eleventh start still believes in the goal. Respect that.\n\nThen do the smallest piece today, even badly."
+ },
+ "liclip-the-secret-at-3am": {
+  "video": "studio/cutaway/stories/the-secret-at-3am.mp4",
+  "cover": "assets/covers/the-secret-at-3am.jpg",
+  "title": "What You Should Never Tell ChatGPT",
+  "youtube": true,
+  "playlist": "AI Explained",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "What should you never tell ChatGPT?\n\nNo passwords. No bank numbers. No one else's secrets. Depending on the app and your settings, chats can be kept and some may be reviewed by people.\n\nCheck the privacy page and turn off training if you want to. And if it's 3am and it really hurts, tell one human being too.\n\nHave you ever checked your AI privacy settings?\n\nLike it, follow or subscribe for the next one, and share this with someone who's been quiet lately.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #Privacy #OnlineSafety #AITips",
+  "li_text": "What should you never tell ChatGPT?\n\nNo passwords. No bank numbers. No one else's secrets. Depending on the app and your settings, chats can be kept and some may be reviewed by people.\n\nCheck the privacy page and turn off training if you want to. And if it's 3am and it really hurts, tell one human being too.\n\nHave you ever checked your AI privacy settings?\n\nFollow for the next one, and send this to someone who's been quiet lately.\n\nAnimated in code, AI voice.\n\n#AI #ChatGPT #Privacy #OnlineSafety #AITips",
+  "at": "19:00",
+  "approved": true,
+  "x_text": "Three things that don't belong in an AI chat:\n\n1. Passwords\n2. Bank numbers\n3. Other people's secrets\n\nSome chats are kept, and some may be reviewed by people. Every team using AI should agree on this list before it picks a tool."
+ },
+ "liclip-the-boy-at-the-window": {
+  "video": "studio/cutaway/stories/the-boy-at-the-window.mp4",
+  "cover": "assets/covers/the-boy-at-the-window.jpg",
+  "title": "How to Stop Comparing Yourself to Others Online",
+  "youtube": true,
+  "playlist": "Discipline & Growth",
+  "linkedin": false,
+  "facebook": false,
+  "reel_caption": "How to stop comparing yourself to others online: start here.\n\nYou're comparing your whole house with somebody's front window. You can't see the unpaid car or the quiet kitchen.\n\nTurn the phone face down for one hour and look around the room you're in.\n\nWhat do you have that someone else is praying for?\n\nLike it, follow or subscribe for the next one, and share this with someone who thinks they're behind.\n\nAnimated in code, AI voice.\n\n#StopComparing #SocialMedia #MentalHealth #Gratitude #NewYear",
+  "li_text": "How to stop comparing yourself to others online: start here.\n\nYou're comparing your whole house with somebody's front window. You can't see the unpaid car or the quiet kitchen.\n\nTurn the phone face down for one hour and look around the room you're in.\n\nWhat do you have that someone else is praying for?\n\nFollow for the next one, and send this to someone who thinks they're behind.\n\nAnimated in code, AI voice.\n\n#StopComparing #SocialMedia #MentalHealth #Gratitude #NewYear",
+  "at": "08:20",
+  "approved": true,
+  "x_text": "You know your whole house. You only see other people's front window.\n\nThat is why comparison online feels like losing. The unpaid car and the quiet kitchen never get posted.\n\nCompare less. Look around the room you're in."
+ }
 }

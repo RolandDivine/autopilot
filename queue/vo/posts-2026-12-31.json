@@ -32,29 +32,15 @@
   "skip": true,
   "skip_note": "31 Dec 2026 daily check: Reel and X post went out 3 times (16:00, 16:45, 17:30) because the story step crashed (no ffprobe on the runner) and the retry re-posted. Skipped so it stops; Instagram story and YouTube Short were not posted."
  },
- "liclip-the-boy-at-the-window": {
-  "video": "studio/cutaway/stories/the-boy-at-the-window.mp4",
-  "cover": "assets/covers/the-boy-at-the-window.jpg",
-  "title": "How to Stop Comparing Yourself to Others Online",
-  "youtube": true,
-  "playlist": "Discipline & Growth",
-  "linkedin": false,
-  "facebook": false,
-  "reel_caption": "How to stop comparing yourself to others online: start here.\n\nYou're comparing your whole house with somebody's front window. You can't see the unpaid car or the quiet kitchen.\n\nTurn the phone face down for one hour and look around the room you're in.\n\nWhat do you have that someone else is praying for?\n\nLike it, follow or subscribe for the next one, and share this with someone who thinks they're behind.\n\nAnimated in code, AI voice.\n\n#StopComparing #SocialMedia #MentalHealth #Gratitude #NewYearsEve",
-  "li_text": "How to stop comparing yourself to others online: start here.\n\nYou're comparing your whole house with somebody's front window. You can't see the unpaid car or the quiet kitchen.\n\nTurn the phone face down for one hour and look around the room you're in.\n\nWhat do you have that someone else is praying for?\n\nFollow for the next one, and send this to someone who thinks they're behind.\n\nAnimated in code, AI voice.\n\n#StopComparing #SocialMedia #MentalHealth #Gratitude #NewYearsEve",
-  "at": "20:30",
-  "approved": true,
-  "x_text": "You know your whole house. You only see other people's front window.\n\nThat is why comparison online feels like losing. The unpaid car and the quiet kitchen never get posted.\n\nCompare less. Look around the room you're in."
- },
  "liclip-end-of-2026": {
   "video": "studio/endofyear/end-of-2026.mp4",
   "cover": "assets/covers/end-of-2026.jpg",
-  "title": "2026 Recap: We Made It to the End of the Year",
+  "title": "Goodbye 2026, Welcome 2027: We Made It (2026 Recap)",
   "youtube": true,
   "playlist": "Discipline & Growth",
   "linkedin": false,
   "facebook": true,
-  "reel_caption": "We've come to the end of 2026.\n\nFour people flew farther from Earth than anyone in history. Three countries hosted one World Cup, and Spain took it home. There were fires, floods, and wars we begged to stop.\n\nAnd there were ordinary mornings when you got up anyway. Nobody wrote a headline about that.\n\nSo breathe. You made it.\n\nWhich country are you watching from? 🌍\n\nLike, follow, and send this to someone who made it through 2026 with you.\n\nMoon mission footage: NASA. Other scenes are stock footage. AI voice.\n\n#HappyNewYear #Goodbye2026 #Welcome2027 #NewYearsEve #2026Recap",
+  "reel_caption": "Goodbye 2026, welcome 2027. We've come to the end of the year.\n\nFour people flew farther from Earth than anyone in history. Three countries hosted one World Cup, and Spain took it home. There were fires, floods, and wars we begged to stop.\n\nAnd there were ordinary mornings when you got up anyway. Nobody wrote a headline about that.\n\nSo breathe. You made it.\n\nWhich country are you watching from? 🌍\n\nLike, follow, and send this to someone who made it through 2026 with you.\n\nMoon mission footage: NASA. Other scenes are stock footage. AI voice.\n\n#Goodbye2026 #Welcome2027 #2026Recap #HappyNewYear2027 #NewYearsEve",
   "at": "18:40",
   "approved": true,
   "x_text": "We've come to the end of 2026.\n\nPeople flew round the Moon. Spain won the World Cup. There were wars we begged to stop.\n\nAnd you got up on ordinary mornings nobody wrote about.\n\nYou made it. Which country are you in tonight?"
@@ -62,13 +48,13 @@
  "liclip-2026-in-10-seconds": {
   "video": "studio/endofyear/2026-in-10-seconds.mp4",
   "cover": "assets/covers/2026-in-10-seconds.jpg",
-  "title": "2026 in 10 Seconds: New Year Countdown",
+  "title": "10 Second Countdown to New Year 2027: 2026 in 10 Seconds",
   "youtube": true,
   "playlist": "Discipline & Growth",
   "linkedin": false,
   "facebook": true,
-  "reel_caption": "2026 in 10 seconds. ⏳\n\n10. The Winter Games in Italy\n9. Four people fly round the Moon\n8. An eclipse seen from space\n7. 48 teams, one World Cup\n6. Spain wins it\n5. The fires\n4. The floods\n3. The people we lost\n2. The people who stayed\n1. And you. Still here.\n\nOne word for your 2026? 👇\n\nLike, follow, and share it with number 2 on this list.\n\nMoon mission footage: NASA. Other scenes are stock footage.\n\n#HappyNewYear #NewYearCountdown #2026Recap #Welcome2027 #NewYearsEve",
-  "at": "22:00",
+  "reel_caption": "New year countdown 2027: the whole of 2026 in 10 seconds. ⏳\n\n10. The Winter Games in Italy\n9. Four people fly round the Moon\n8. An eclipse seen from space\n7. 48 teams, one World Cup\n6. Spain wins it\n5. The fires\n4. The floods\n3. The people we lost\n2. The people who stayed\n1. And you. Still here.\n\nOne word for your 2026? 👇\n\nLike, follow, and share it with number 2 on this list.\n\nMoon mission footage: NASA. Other scenes are stock footage.\n\n#NewYearCountdown #2027Countdown #HappyNewYear2027 #2026Recap #NewYearsEve",
+  "at": "20:50",
   "approved": true
  }
 }

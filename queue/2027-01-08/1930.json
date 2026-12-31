@@ -1,0 +1,17 @@
+{
+ "title": "Day 1 is easy. Everyone is brave on day 1.",
+ "kind": "x text",
+ "approved": true,
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "Day 1 is easy. Everyone is brave on day 1.\n\nDecide today what you'll do on the first day you don't feel like it."
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ },
+ "note": "moved from 1 Jan 1200 on 31 Dec 2026: 1 Jan had 13 X posts, cap is 9"
+}

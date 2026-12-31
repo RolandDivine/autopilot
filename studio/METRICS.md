@@ -25,3 +25,13 @@ Instagram = instagram-check (per-Reel views, reach, saves, shares, avg watch). Y
 - 2026-12-30 check · 27 Dec bitcoin 68%/209% · IG: 1,201 views, 1,076 reach, 21.8 s avg watch, 1 save, 0 shares, follows not available · YT 01k7FLn8kms: 1,010 views
 - 2026-12-30 check · account IG (since 26 Dec): reach 3,566 (3,560 non-followers, 20 followers), views 4,228, 141 accounts engaged, 158 interactions, followers 133 (132 yesterday), follows not available · LinkedIn and X impressions: not available (Metricool has no networks, Typefully gives no analytics here)
 - 2026-12-30 X spend · 4 posts since 30 Dec (2 video x_text, 2 slot posts) = $0.06 · about $9.94 of $10 left
+- 2026-12-31 check · 31 Dec 16:00 liclip-one-call (3D world, first one) · IG (16:06 copy): 138 views, 109 reach, 12.6 s avg watch, 0 saves, 1 share, follows not available · second IG copy (17:34): 0 so far · posted 2x on Instagram and 3x on X by a retry loop (story step crashed: no ffprobe on the new runner image); story and YouTube not posted
+- 2026-12-31 check · 31 Dec 13:00 liclip-new-year-clock · IG: 1,550 views, 1,309 reach, 14.5 s avg watch, 3 saves, 28 shares (best share count so far), follows not available · YT WxG8g2twcmo: 871 views
+- 2026-12-31 check · 30 Dec 13:00 liclip-how-i-lost-the-8000 (Part 2) · IG: 403 views, 371 reach, 16.7 s avg watch, 1 save, 0 shares, follows not available · YT RHJLO8sH94s: 0 views
+- 2026-12-31 check · 29 Dec 13:00 liclip-i-made-8000-and-lost-it · IG: 171 views, 152 reach, 13.1 s avg watch, 0 saves, 0 shares, follows not available · YT mTHpf3eriDQ: 1 view
+- 2026-12-31 check · 29 Dec 10:00 liclip-the-wall-of-tasks · IG: 119 views, 107 reach, 6.6 s avg watch, 0 saves, 1 share, follows not available · YT COFomgruC3I: 335 views
+- 2026-12-31 check · 28 Dec 21:10 liclip-three-boxes-for-the-robot · IG: 109 views, 103 reach, 4.3 s avg watch, 0 saves, 0 shares, follows not available · YT MgT-9L2k9-Y: 136 views
+- 2026-12-31 check · 28 Dec 20:00 liclip-the-confident-stranger · IG: 121 views, 102 reach, 10.2 s avg watch, 0 saves, 0 shares, follows not available · YT oXhepINW2Zk: 466 views
+- 2026-12-31 check · 28 Dec 19:00 liclip-inside-the-ai-building · IG: 1,234 views, 1,091 reach, 30.3 s avg watch, 1 save, 4 shares, follows not available · YT HtK8Wnjomfw: 1,341 views
+- 2026-12-31 check · account IG followers 133 (133 yesterday) · LinkedIn and X impressions: not available · YouTube pattern: both memecoin Shorts (29-30 Dec) sit at 0-1 views while the others get 136-1,341
+- 2026-12-31 X spend · 16 posts since 30 Dec (incl. 2 duplicate one-call posts) x $0.015 = $0.24 · about $9.76 of $10 left

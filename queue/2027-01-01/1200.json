@@ -3,7 +3,7 @@
  "kind": "x text",
  "approved": true,
  "x": {
-  "enabled": true,
+  "enabled": false,
   "posts": [
    {
     "text": "Day 1 is easy. Everyone is brave on day 1.\n\nDecide today what you'll do on the first day you don't feel like it."
@@ -12,5 +12,6 @@
  },
  "linkedin": {
   "enabled": false
- }
+ },
+ "note": "moved to 2027-01-08 1930 (31 Dec 2026 daily check: X cap 9 a day)"
 }

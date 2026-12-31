@@ -7,9 +7,8 @@
  },
  "linkedin": {
   "enabled": true,
-  "text": "Before I show you what I'm building, you should know we didn't start with code.\n\nWe started by watching how people trade crypto today.\n\nMost apps show you a price and a button. They leave you to work out what the trade could mean for you. How much could you lose? What would a good result look like? You often find out afterwards.\n\nWe wanted to turn that around. Show the possible outcomes first. Then let the person decide.\n\nThat one idea shaped everything that came after it.\n\nThe project is called Klærus. It's a web app I'm building with a small team, and today it runs on testnet, so no real money is involved. The code reached GitHub on 3 September 2026, and it has taken 11 build days since then to get to the version we have now.\n\nOver the next three weeks I'll walk you through those days. What we fixed, what we threw away, and what we got wrong before we got it right.\n\nNo launch date and no big promises. Only the work.\n\nWhat is the most confusing thing about trading apps for you?",
-  "media": "media/klaerus.pdf",
-  "media_title": "We didn't start with code."
+  "text": "Before I ever heard of Bitcoin, my grandpa showed me the stock pages in a newspaper.\n\nThat's how people checked prices then. He had a company, and he pointed to a Nigerian company that had just listed. He said he and his friends would likely get the shares.\n\nI never traded stocks. But years later, when a friend explained crypto to me, it made sense fast. I already knew what a market was.\n\nEvery new field sits on an older one. Crypto sits on markets. AI sits on data and statistics. A startup sits on selling.\n\nIf you're starting from nothing this year, don't only chase the newest thing. Learn what's underneath it.\n\n1. Name the old field under your new one.\n\n2. Ask someone older how it worked before the apps. One conversation is enough to start.\n\n3. Read one basic book or guide on it this month.\n\n4. Write down what hasn't changed in 20 years. That's what you can build on.\n\nThe newest tools change every few months. The basics don't.\n\nWho taught you something years before you needed it?",
+  "media": "media/li-day.png"
  },
  "instagram": {
   "enabled": true,

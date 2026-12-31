@@ -3,7 +3,7 @@
  "kind": "x text",
  "approved": true,
  "x": {
-  "enabled": true,
+  "enabled": false,
   "posts": [
    {
     "text": "Before any investment, answer this in one sentence:\n\nWhat would make me sell?\n\nIf you don't know yet, wait until you do.\n\nEducation, not financial advice."
@@ -12,5 +12,6 @@
  },
  "linkedin": {
   "enabled": false
- }
+ },
+ "note": "moved to 2027-01-10 1930 (31 Dec 2026 daily check: X cap 9 a day)"
 }

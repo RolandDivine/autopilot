@@ -3,7 +3,7 @@
  "kind": "x text",
  "approved": true,
  "x": {
-  "enabled": true,
+  "enabled": false,
   "posts": [
    {
     "text": "The calendar changed last night. Your customer's problem didn't.\n\nGo back to it in the morning."
@@ -12,5 +12,6 @@
  },
  "linkedin": {
   "enabled": false
- }
+ },
+ "note": "held 31 Dec 2026: 1 Jan had 13 X posts, cap is 9; this one only fits 1 Jan"
 }

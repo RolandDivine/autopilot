@@ -192,5 +192,87 @@
    "Investors hear ideas all day. They remember people who found a way.",
    "What could you sell this month with what you already have?"
   ]
+ },
+ "2027-01-11": {
+  "card": {
+   "kind": "say",
+   "text": "New things click faster when you know the *old* basics.",
+   "small": "Lesson 11 of 365"
+  },
+  "lines": [
+   "Before I ever heard of Bitcoin, my grandpa showed me the stock pages in a newspaper.",
+   "That's how people checked prices then. He had a company, and he pointed to a Nigerian company that had just listed. He said he and his friends would likely get the shares.",
+   "I never traded stocks. But years later, when a friend explained crypto to me, it made sense fast. I already knew what a market was.",
+   "Every new field sits on an older one. Crypto sits on markets. AI sits on data and statistics. A startup sits on selling.",
+   "If you're starting from nothing this year, don't only chase the newest thing. Learn what's underneath it.",
+   "1. Name the old field under your new one.",
+   "2. Ask someone older how it worked before the apps. One conversation is enough to start.",
+   "3. Read one basic book or guide on it this month.",
+   "4. Write down what hasn't changed in 20 years. That's what you can build on.",
+   "The newest tools change every few months. The basics don't.",
+   "Who taught you something years before you needed it?"
+  ]
+ },
+ "2027-01-13": {
+  "card": {
+   "kind": "say",
+   "text": "AI is the boat. You still have to *steer*.",
+   "small": "Lesson 13 of 365"
+  },
+  "lines": [
+   "People often tell me you need a lot of money to start with AI. You don't. You need to know where you're going.",
+   "Here's how I explain it. You want to cross an ocean. You can swim. AI gives you a canoe. Better AI gives you a flying boat, or a submarine.",
+   "But you had the idea to cross. And the submarine doesn't move by itself.",
+   "When people let AI do the real work, the result is usually average. Here's how to start the other way round, this week.",
+   "1. Write the destination in one sentence. \"Send 20 proposals by Friday\" is a destination. \"Use AI more\" isn't.",
+   "2. Learn enough of the skill to judge the result. If you can't tell good from bad, AI can't fix that for you.",
+   "3. Give AI the slow parts: first drafts, summaries, lists, research you will check.",
+   "4. Check every fact, number and line of code before it leaves your hands.",
+   "5. Keep the decisions. What to build, who to serve and what to say no to stay with you.",
+   "Many good tools have a free version. The knowledge is the expensive part, and nobody can rent it to you.",
+   "Where are you trying to cross to this year?"
+  ]
+ },
+ "2027-01-15": {
+  "card": {
+   "kind": "say",
+   "text": "Check every money request on a *second* channel.",
+   "small": "Lesson 15 of 365: security"
+  },
+  "lines": [
+   "Everyone else on the video call was fake. The employee still sent about $25 million.",
+   "Early in 2024, a staff member at Arup's Hong Kong office got a message that claimed to be from the company's UK finance chief, about a confidential transaction.",
+   "Then came a video call with the \"CFO\" and other colleagues. Arup later confirmed that fake voices and images were used.",
+   "Over several transfers, HK$200 million left the company. The staff member found out only after checking with head office. Arup said none of its internal systems were compromised.",
+   "Nobody broke into a computer. They broke into trust.",
+   "You don't need to be a big firm for this. The same trick can arrive as a voice note from your \"boss\" or a \"client\" who needs an urgent payment.",
+   "1. Agree a rule now: no payment because of a call, message or video alone.",
+   "2. Confirm on a second channel you already had: a number you saved before, or in person.",
+   "3. Give your team a code word for real urgent requests.",
+   "4. Slow down when someone says \"confidential\" and \"urgent\" in the same breath.",
+   "5. Make sure no single person can move large amounts alone.",
+   "A phone call to check costs nothing.",
+   "Who in your business can move money today without a second person?"
+  ]
+ },
+ "2027-01-17": {
+  "card": {
+   "kind": "say",
+   "text": "Look at what you built *on the way* to the failure.",
+   "small": "Lesson 17 of 365"
+  },
+  "lines": [
+   "The game failed. The chat tool the team made while building it became one of the best-known work apps in the world.",
+   "In September 2011, a company called Tiny Speck launched Glitch, an online game that ran in the web browser. Its founder, Stewart Butterfield, had co-founded Flickr.",
+   "About two months later, Glitch went back into beta. In December 2012 it shut down.",
+   "Butterfield gave the remaining staff severance and told investors he would give back the money that was left. He also said: \"Tiny Speck is not closing, just Glitch.\"",
+   "While building the game, the engineers had made a messaging tool for themselves. Within about a year, that tool went out to other companies as Slack.",
+   "Most people who fail only count what they lost. This team looked at what they had made on the way.",
+   "1. List every tool, template, contact and skill your last attempt left behind.",
+   "2. Mark the ones other people asked about or wanted to borrow.",
+   "3. Close the old project honestly. Pay what you owe and tell people the truth.",
+   "4. Test the leftover piece with five people before you build anything more.",
+   "What did your last failed project leave behind?"
+  ]
  }
 }

@@ -3,7 +3,7 @@
  "kind": "x text",
  "approved": true,
  "x": {
-  "enabled": true,
+  "enabled": false,
   "posts": [
    {
     "text": "You are a builder the day you ask someone about their problem and write down the answer.\n\nThe company can come later."
@@ -12,5 +12,6 @@
  },
  "linkedin": {
   "enabled": false
- }
+ },
+ "note": "moved to 2027-01-09 1930 (31 Dec 2026 daily check: X cap 9 a day)"
 }

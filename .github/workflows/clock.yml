@@ -40,7 +40,8 @@ jobs:
               kw="$h:$m"
               gh api -X POST "repos/$REPO/actions/workflows/ig-keywords.yml/dispatches" -f ref=main || true
             fi
-            if [ "$h" -ge 6 ] && [ "$h" -le 21 ] && [ $((m % 5)) -eq 0 ]; then
+            # 31 Dec 2026: also 23:00, 00:00 and 05:00 UTC, for posts at midnight in Lagos and New York
+            if { { [ "$h" -ge 5 ] && [ "$h" -le 21 ]; } || [ "$h" -eq 23 ] || [ "$h" -eq 0 ]; } && [ $((m % 5)) -eq 0 ]; then
               echo "tick $(date -u +%H:%M)"
               gh api -X POST "repos/$REPO/actions/workflows/post.yml/dispatches" -f ref=main -F "inputs[dry_run]=false" || true
               gh api -X POST "repos/$REPO/actions/workflows/videos.yml/dispatches" -f ref=main || true

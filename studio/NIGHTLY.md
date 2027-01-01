@@ -20,6 +20,8 @@ Plan doc: https://claude.ai/artifact/9TLGh74UwCtnvDVMyJpgtS. Research and story 
 - Never say publicly: fundraising, Klærus launch dates, earnings or yields, or what the 12 in Gen 12 means, until Roland gives the words. He has now described who Gen 12 is for (31 Dec 2026, `studio/story_bank.md`): that part may be used.
 - Every curriculum number needs a second source before recording. Anything marked UNVERIFIED stays out.
 
+## STATUS (1 Jan 2027, daily check): no failures or missed slots; no stuck runs. 2 Jan: S&P 500 top-10 share in the 1100 X post updated from 38% to 39% (Oct 2026, Slickcharts via cryptodaily/Motley Fool); the-bridge-before-the-hole retitled for "how to keep New Year's resolutions" searches. LinkedIn lessons already in for 11/13/15/17 Jan. X credit about $9.57 of $10. Stock: videos, LinkedIn and X text to 30 Jan.
+
 ## STATUS (31 Dec 2026, daily check): one-call (16:00) went out 2x on Instagram and 3x on X: the new ubuntu-latest image has no ffprobe, so the story step crashed after posting and the cut-off log hid the Instagram success, so each 45-min retry re-posted. Fixed: videos.yml installs ffmpeg when missing, video_runner logs "ig": true from the full output, one-call set skip (its story and YouTube Short never posted). 1 Jan had 13 X posts (cap 9): 0900/1200/1700 moved to 9/8/10 Jan 1930, 2100 held. LinkedIn lessons written for 11, 13, 15, 17 Jan (Klærus covers replaced; Klærus intro now starts Tue 12). Stock: videos and X text to 30 Jan.
 
 # ONE A DAY (Roland, 29 Dec 2026): this replaces every older note about four a day

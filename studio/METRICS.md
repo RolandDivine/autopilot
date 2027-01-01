@@ -37,3 +37,13 @@ Instagram = instagram-check (per-Reel views, reach, saves, shares, avg watch). Y
 - 2026-12-31 X spend · 16 posts since 30 Dec (incl. 2 duplicate one-call posts) x $0.015 = $0.24 · about $9.76 of $10 left
 - 2027-01-01 analysis · 105 Instagram Reels by 3-second skip rate (median views): under 40% 790 (10 Reels) · 40-49% 126 (14) · 50-59% 108 (19) · 60-69% 26 (28) · 70%+ 17 (34)
 - 2027-01-01 analysis · YouTube, last 90 days: stayed past start / % watched / views: inside-the-ai-building 75/54/1,347 · missing-step 78/68/1,214 · bitcoin 68%-209% 74/51/1,012 · dog and drink outfits 48/96/1,323 (8 of 13 new subscribers) · every other video at 62% or less stayed and under 500 views
+- 2027-01-01 check · 1 Jan 13:00 liclip-the-second-monday · IG (~4.5 h old): 117 views, 107 reach, 6.2 s avg watch, skip 43.9%, 0 saves, 0 shares, follows not available · YT wHLtmZgHjcA: 610 views, stayed/% watched not available yet
+- 2027-01-01 check · 1 Jan 08:20 liclip-the-boy-at-the-window · IG: 150 views, 133 reach, 11.3 s avg watch, skip 38.9%, 0 saves, 0 shares, follows not available · YT GVJgCJ5UNQw: 952 views, stayed/% watched not available yet
+- 2027-01-01 check · 31 Dec 20:51 liclip-2026-in-10-seconds · IG: 126 views, 103 reach, 4.9 s avg watch, skip 67.9%, 1 save, 0 shares, follows not available · YT 0XlRCoT43NA: 409 views
+- 2027-01-01 check · 31 Dec 18:45 liclip-end-of-2026 · IG: 7 views, 4 reach, 7.7 s avg watch, skip 60%, 0 saves, 0 shares, follows not available · YT H6cNxgnJchY: 342 views
+- 2027-01-01 check · 31 Dec 16:06 liclip-one-call (first IG copy) · IG: 269 views, 220 reach, 9.3 s avg watch, skip 58.2%, 0 saves, 1 share; second copy (17:34): 126 views, 117 reach, 12.2 s, skip 35.6% · YT _X0VEJczCzE: 1,143 views
+- 2027-01-01 check · 31 Dec 13:00 liclip-new-year-clock · IG: 1,650 views, 1,384 reach, 15.2 s avg watch, skip 31.7%, 4 saves, 33 shares, follows not available · YT WxG8g2twcmo: 1,217 views
+- 2027-01-01 check · 30 Dec 13:00 liclip-how-i-lost-the-8000 · IG: 403 views, 372 reach, 16.7 s avg watch, skip 31.4%, 1 save, 0 shares · YT RHJLO8sH94s: 0 views (both memecoin Shorts still at 0)
+- 2027-01-01 check · 29 Dec 13:00 liclip-i-made-8000-and-lost-it · IG: not in today's pull · YT mTHpf3eriDQ: 0 views
+- 2027-01-01 check · account IG followers 133 (133 yesterday) · YouTube scores only run to 29 Dec (analytics lag) · LinkedIn and X impressions: not available
+- 2027-01-01 X spend · 29 posts since 30 Dec x $0.015 = $0.435 · about $9.57 of $10 left

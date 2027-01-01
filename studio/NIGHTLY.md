@@ -2,6 +2,8 @@
 Plan doc: https://claude.ai/artifact/9TLGh74UwCtnvDVMyJpgtS. Research and story lists: `studio/plan2027/`.
 - **Goal:** followers and subscribers only. Every video and caption ends with follow or subscribe, like, share.
 - **Videos:** 2 a day, 13:00 and 19:00 UTC, on Instagram, YouTube and Facebook. Queued to 25 Jan, two every day. Never miss a day. The car films: Car build Sat 2 Jan 19:00, Last Minute Sat 9 Jan 19:00 (UTC).
+- **The two numbers (Roland, 1 Jan 2027; guide: youtu.be/-TWgV77eiWo).** For every video log (1) who stayed past the start and (2) % watched. YouTube: `{"op":"scores","days":28}` in youtube-admin. Instagram: `skip` in instagram-check. Stay low: fix the first 3 seconds. Watch time low: cut the slow parts. Both good but no views: pick a bigger topic. Change one thing at a time; never blame hashtags or posting time first.
+- **First 3 seconds:** a strange picture that makes people ask why, and a NEW scene before second 3. A headline alone doesn't do it. Our data, 105 Reels: skip under 40% = median 790 views; over 70% = 17.
 - **Niche 1, storytelling:** business and discipline, applied AI, trading and investing (`curriculum_*.md`). Peak moment first, then the start, who we are, the story, the lesson.
 - **Niche 2, Roland's own voice:** investing and trading from his course, money, Gen 12, themes for 2030, AI video and building with AI. Finance teaching uses his real voice, never an AI presenter posing as an expert.
 - **Sunday:** one full 10 to 15 minute YouTube story from 10 Jan, cut into 4 or 5 clips that point to it.

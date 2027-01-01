@@ -35,3 +35,5 @@ Instagram = instagram-check (per-Reel views, reach, saves, shares, avg watch). Y
 - 2026-12-31 check · 28 Dec 19:00 liclip-inside-the-ai-building · IG: 1,234 views, 1,091 reach, 30.3 s avg watch, 1 save, 4 shares, follows not available · YT HtK8Wnjomfw: 1,341 views
 - 2026-12-31 check · account IG followers 133 (133 yesterday) · LinkedIn and X impressions: not available · YouTube pattern: both memecoin Shorts (29-30 Dec) sit at 0-1 views while the others get 136-1,341
 - 2026-12-31 X spend · 16 posts since 30 Dec (incl. 2 duplicate one-call posts) x $0.015 = $0.24 · about $9.76 of $10 left
+- 2027-01-01 analysis · 105 Instagram Reels by 3-second skip rate (median views): under 40% 790 (10 Reels) · 40-49% 126 (14) · 50-59% 108 (19) · 60-69% 26 (28) · 70%+ 17 (34)
+- 2027-01-01 analysis · YouTube, last 90 days: stayed past start / % watched / views: inside-the-ai-building 75/54/1,347 · missing-step 78/68/1,214 · bitcoin 68%-209% 74/51/1,012 · dog and drink outfits 48/96/1,323 (8 of 13 new subscribers) · every other video at 62% or less stayed and under 500 views

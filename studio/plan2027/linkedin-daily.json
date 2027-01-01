@@ -259,5 +259,45 @@
    "4. Test the leftover piece with five people before you build anything more.",
    "What did your last failed project leave behind?"
   ]
+ },
+ "2027-01-18": {
+  "photo": "green",
+  "lines": [
+   "On the days I wanted to stop, I didn't look for motivation. I looked at the outcome.",
+   "I pictured it every day. Every noon. Every night. That's what kept me going.",
+   "This is the third full week of January. If your motivation has already gone, you haven't failed. You just need something that works without it.",
+   "For me that is two things: an outcome you can see, and a task small enough to do today.",
+   "The outcome tells you why. The small task gets you moving. You need both, because a picture on its own doesn't finish any work.",
+   "Try this for the next seven days.",
+   "1. Write the outcome in one sentence. \"Ten paying customers by June\" is something you can see. \"Be successful\" isn't.",
+   "2. Look at it three times a day: morning, noon and night.",
+   "3. Choose one small thing you already started. Finish that before you begin anything new.",
+   "4. If today's task feels too heavy, make it smaller. But do it.",
+   "5. Come back tomorrow and do the next little piece.",
+   "Little by little, over and over again. You don't need to feel ready for that.",
+   "What outcome are you working towards, in one sentence?"
+  ]
+ },
+ "2027-01-20": {
+  "card": {
+   "kind": "say",
+   "text": "You can ask for help with *nothing* to offer.",
+   "small": "Lesson 20 of 365"
+  },
+  "lines": [
+   "You don't need something to trade before you ask for help.",
+   "I always ask people with more experience than me. Some are older than me. Some are younger. Often I have nothing to offer them, and I ask anyway.",
+   "I ask with respect, courtesy and understanding. Teach me something. Show me things. Send me resources.",
+   "Many beginners stay stuck because they think they must earn the right to ask. Or they ask for too much at once: \"Please mentor me.\"",
+   "A busy person can't easily say yes to that. They can say yes to something small.",
+   "1. Choose by experience, not age. The right person may be younger than you.",
+   "2. Say what you have already tried. It shows you respect their time.",
+   "3. Ask for one thing: teach me this, show me how you do it, or send me one resource.",
+   "4. Make it easy to say no. Busy is not the same as rude.",
+   "Here is a message you can copy and change.",
+   "\"Hello [name]. I'm learning [skill] and I've tried [what you did]. I'm stuck on [one thing]. Is there one resource you would send a beginner? If you're busy, I understand. Thank you.\"",
+   "Send it to one person today.",
+   "What is the one thing you need help with right now?"
+  ]
  }
 }

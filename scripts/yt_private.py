@@ -48,7 +48,7 @@ def run(c, o):
                 break
         out = []
         for i in range(0, len(ids), 50):
-            out += c.api("GET", "videos", {"part": "snippet,status,statistics,processingDetails", "id": ",".join(ids[i:i + 50])})["items"]
+            out += c.api("GET", "videos", {"part": "snippet,status,statistics,contentDetails,processingDetails", "id": ",".join(ids[i:i + 50])})["items"]
         return out
     if op == "channel":
         return c.api("GET", "channels", {"part": "id,snippet,statistics,brandingSettings,status", "mine": "true"})["items"][0]

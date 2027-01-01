@@ -44,6 +44,12 @@ def top_reels():
         try:
             ins = c._req("get", f"{m['id']}/insights", params={"metric": "views,reach,saved,shares,likes,comments" + (",ig_reels_avg_watch_time" if reel else "")}).get("data", [])
             v = {i["name"]: i["values"][0]["value"] for i in ins}
+            if reel:  # share who swiped away in the first 3 seconds (Meta added it in Dec 2025); not on every reel
+                try:
+                    sk = c._req("get", f"{m['id']}/insights", params={"metric": "reels_skip_rate"}).get("data", [])
+                    v["skip"] = (sk[0].get("values") or [{}])[0].get("value", (sk[0].get("total_value") or {}).get("value")) if sk else None
+                except Exception as e:  # noqa: BLE001
+                    v["skip_err"] = str(e)[:120]
         except Exception as e:  # noqa: BLE001
             v = {"err": str(e)[:80]}
         rows.append((v.get("views", 0), m["timestamp"], (m.get("caption") or "")[:160].replace("\n", " "), v, m["permalink"], m["id"], "reel" if reel else "post"))

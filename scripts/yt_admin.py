@@ -205,6 +205,27 @@ def run(o):
             except Exception as e:
                 res[k] = f"unavailable: {str(e)[:150]}"
         say("channel_stats", res)
+    elif op == "scores":  # read-only: the two numbers that matter per video: who stayed past the first seconds, and % watched
+        end = dt.date.today(); start = end - dt.timedelta(days=int(o.get("days", 90)))
+        rep = lambda **kw: c.api("GET", "reports", {"ids": "channel==MINE", "startDate": start.isoformat(), "endDate": end.isoformat(), **kw},
+                                 base="https://youtubeanalytics.googleapis.com/v2").get("rows", [])
+        rows = rep(metrics="views,engagedViews,averageViewDuration,averageViewPercentage,subscribersGained,shares",
+                   dimensions="video", sort="-views", maxResults=100)
+        info = {v["id"]: v for v in videos([r[0] for r in rows])}
+        res = []
+        for r in rows:
+            v = info.get(r[0])
+            res.append([r[0], (v["snippet"]["title"][:60] if v else "?"), (v["snippet"]["publishedAt"][:10] if v else ""),
+                        (v["contentDetails"]["duration"] if v else "")] + r[1:])
+        say("scores", res)
+        src = rep(metrics="views", dimensions="insightTrafficSourceType", sort="-views")
+        day = rep(metrics="views,engagedViews,estimatedMinutesWatched,subscribersGained", dimensions="day", sort="day")
+        say("sources and days", {"sources": src, "days": day})
+        for vid in o.get("retention", []):  # share still watching at each 1% of the video
+            try:
+                say("keep " + vid, [round(x[1], 2) for x in rep(metrics="audienceWatchRatio", dimensions="elapsedVideoTimeRatio", filters=f"video=={vid}")][::4])
+            except Exception as e:  # noqa: BLE001
+                say("keep " + vid, str(e)[:120])
     elif op == "list_comments":
         r = c.api("GET", "commentThreads", {"part": "snippet,replies", "allThreadsRelatedToChannelId": CID, "maxResults": o.get("max", 50)})
         say("comments", [{"id": t["snippet"]["topLevelComment"]["id"], "video": t["snippet"]["videoId"],

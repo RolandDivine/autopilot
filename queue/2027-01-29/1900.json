@@ -1,28 +1,29 @@
 {
- "title": "One month older",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "You are one month older than the person who made those promises.\n\nThat person was full of energy and didn't know what January would bring. You do.\n\nYou know what tired you out. You know who showed up. You know which plan was real and which was only a nice sentence.\n\nSo don't measure yourself against their list. They were guessing.\n\nWrite a new one, from here. Shorter. Kinder. With the things you learned in the last four weeks already inside it.\n\nAnd before you do, thank that person. They were brave enough to start, and because of them you know all this.\n\nWhat goes on the new list?\n\nSend this to someone who thinks January was a waste."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "You are one month older than the person who made those promises.\n\nThat person was full of energy and didn't know what January would bring. You do.\n\nWhat goes on the new list?\n\nLike it, save it and follow @defi_ring_master. Send this to someone who thinks January was a waste.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/1900-1.jpg",
-   "ig/1900-2.jpg",
-   "ig/1900-3.jpg",
-   "ig/1900-4.jpg"
-  ],
-  "alt": [
-   "One month older, slide 1",
-   "One month older, slide 2",
-   "One month older, slide 3",
-   "One month older, slide 4"
-  ]
- }
+  "title": "One month older",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "You are one month older than the person who made those promises.\n\nThat person was full of energy and didn't know what January would bring. You do.\n\nYou know what tired you out. You know who showed up. You know which plan was real and which was only a nice sentence.\n\nSo don't measure yourself against their list. They were guessing.\n\nWrite a new one, from here. Shorter. Kinder. With the things you learned in the last four weeks already inside it.\n\nAnd before you do, thank that person. They were brave enough to start, and because of them you know all this.\n\nWhat goes on the new list?\n\nSend this to someone who thinks January was a waste."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "You are one month older than the person who made those promises.\n\nThat person was full of energy and didn't know what January would bring. You do.\n\nWhat goes on the new list?\n\nLike it, save it and follow @defi_ring_master. Send this to someone who thinks January was a waste.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/1900-1.jpg",
+      "ig/1900-2.jpg",
+      "ig/1900-3.jpg",
+      "ig/1900-4.jpg"
+    ],
+    "alt": [
+      "One month older, slide 1",
+      "One month older, slide 2",
+      "One month older, slide 3",
+      "One month older, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

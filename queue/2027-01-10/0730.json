@@ -1,30 +1,31 @@
 {
- "title": "Ten days, one test",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "We are ten days into the year. Here is a test that takes ten seconds.\n\nPoint at something that exists because of you, and didn't exist on the first of January.\n\nA page of notes counts. So does a phone call that ended a problem, a first customer, a clean kitchen, a line of code, or an apology you were avoiding.\n\nIf you can point at something, good. Make the next one a little bigger.\n\nIf you can't, you haven't failed. You have been preparing, and preparing feels like work. Today you move something from your head into the world, even if it is small and a bit ugly.\n\nThat is the whole idea of a builder. We are judged by what exists.\n\nWhat can you point at?\n\nFollow me for the rest of the year, and share this with someone who should be pointing at something.",
-  "media": "media/li-0730.png",
-  "media_title": "Talk is over. What exists?"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "We are ten days into the year. Here is a test that takes ten seconds.\n\nPoint at something that exists because of you, and didn't exist on the first of January.\n\nWhat can you point at?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who should be pointing at something.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/0730-1.jpg",
-   "ig/0730-2.jpg",
-   "ig/0730-3.jpg",
-   "ig/0730-4.jpg"
-  ],
-  "alt": [
-   "Ten days, one test, slide 1",
-   "Ten days, one test, slide 2",
-   "Ten days, one test, slide 3",
-   "Ten days, one test, slide 4"
-  ]
- }
+  "title": "Ten days, one test",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "We are ten days into the year. Here is a test that takes ten seconds.\n\nPoint at something that exists because of you, and didn't exist on the first of January.\n\nA page of notes counts. So does a phone call that ended a problem, a first customer, a clean kitchen, a line of code, or an apology you were avoiding.\n\nIf you can point at something, good. Make the next one a little bigger.\n\nIf you can't, you haven't failed. You have been preparing, and preparing feels like work. Today you move something from your head into the world, even if it is small and a bit ugly.\n\nThat is the whole idea of a builder. We are judged by what exists.\n\nWhat can you point at?\n\nFollow me for the rest of the year, and share this with someone who should be pointing at something.",
+    "media": "media/li-0730.png",
+    "media_title": "Talk is over. What exists?"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "We are ten days into the year. Here is a test that takes ten seconds.\n\nPoint at something that exists because of you, and didn't exist on the first of January.\n\nWhat can you point at?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who should be pointing at something.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/0730-1.jpg",
+      "ig/0730-2.jpg",
+      "ig/0730-3.jpg",
+      "ig/0730-4.jpg"
+    ],
+    "alt": [
+      "Ten days, one test, slide 1",
+      "Ten days, one test, slide 2",
+      "Ten days, one test, slide 3",
+      "Ten days, one test, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

@@ -1,32 +1,33 @@
 {
- "title": "Day 6: doubt your own numbers",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": true,
-  "text": "The most important day so far had almost nothing to show.\n\n14 September 2026, build day six of Klærus. No new screen. No new button. Nothing you could put in a picture that would impress anyone.\n\nWe went back and checked our own maths.\n\nWe found things to correct, corrected them, and ran everything again. By the end of December, 288 automatic checks were running on the code. They take about 13 seconds, and they don't get tired or polite.\n\nIf your product deals with numbers, somebody has to doubt them. It's better if that somebody is you, on a quiet Monday, than a person who trusted you.\n\nIt's also not a comfortable feeling. You have to walk up to your own work and assume it's wrong.\n\nI'd suggest it for more than software. The budget. The quote you sent. The number you repeat in every meeting because someone once told you.\n\nWho checks your work, and when did they last tell you something you didn't want to hear?",
-  "media": "media/klaerus.pdf",
-  "media_title": "The most important day had nothing to show."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "The most important build day had almost nothing to show. We went back and checked our own maths.\n\nBuild day six, 14 September 2026.\n\nWho checks your work?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
-  "media": [
-   "ig/1300-1.jpg",
-   "ig/1300-2.jpg",
-   "ig/1300-3.jpg",
-   "ig/1300-4.jpg",
-   "ig/1300-5.jpg"
-  ],
-  "alt": [
-   "Day 6: doubt your own numbers, slide 1",
-   "Day 6: doubt your own numbers, slide 2",
-   "Day 6: doubt your own numbers, slide 3",
-   "Day 6: doubt your own numbers, slide 4",
-   "Day 6: doubt your own numbers, slide 5"
-  ]
- }
+  "title": "Day 6: doubt your own numbers",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": true,
+    "text": "The most important day so far had almost nothing to show.\n\n14 September 2026, build day six of Klærus. No new screen. No new button. Nothing you could put in a picture that would impress anyone.\n\nWe went back and checked our own maths.\n\nWe found things to correct, corrected them, and ran everything again. By the end of December, 288 automatic checks were running on the code. They take about 13 seconds, and they don't get tired or polite.\n\nIf your product deals with numbers, somebody has to doubt them. It's better if that somebody is you, on a quiet Monday, than a person who trusted you.\n\nIt's also not a comfortable feeling. You have to walk up to your own work and assume it's wrong.\n\nI'd suggest it for more than software. The budget. The quote you sent. The number you repeat in every meeting because someone once told you.\n\nWho checks your work, and when did they last tell you something you didn't want to hear?",
+    "media": "media/klaerus.pdf",
+    "media_title": "The most important day had nothing to show."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "The most important build day had almost nothing to show. We went back and checked our own maths.\n\nBuild day six, 14 September 2026.\n\nWho checks your work?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+    "media": [
+      "ig/1300-1.jpg",
+      "ig/1300-2.jpg",
+      "ig/1300-3.jpg",
+      "ig/1300-4.jpg",
+      "ig/1300-5.jpg"
+    ],
+    "alt": [
+      "Day 6: doubt your own numbers, slide 1",
+      "Day 6: doubt your own numbers, slide 2",
+      "Day 6: doubt your own numbers, slide 3",
+      "Day 6: doubt your own numbers, slide 4",
+      "Day 6: doubt your own numbers, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

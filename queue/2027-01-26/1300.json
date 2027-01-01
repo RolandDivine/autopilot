@@ -1,32 +1,33 @@
 {
- "title": "The most you can lose",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": true,
-  "text": "\"What is the most I can lose?\" should be the easiest question in finance to answer.\n\nOften it isn't. You have to read, calculate, or ask someone who earns money when you say yes.\n\nIt was one of the first things we wanted to be clear about in Klærus. Before you place a trade, the most you can lose is written there in dollars. Today those are test dollars, because it runs on testnet.\n\nKnowing the number doesn't make a trade a good idea. You can know exactly what you'll lose and still lose it. Short term trading is hard, and most people who do it often should expect to lose money.\n\nBut there's a big difference between choosing a risk and discovering one.\n\nSo borrow the question. Use it on the loan, the business partner, the course, the shop lease. Ask it out loud and wait.\n\nIf the other person can't answer in one sentence, you have your answer.\n\nEducation, not financial advice.\n\nWhat did you once say yes to without knowing the most you could lose?",
-  "media": "media/klaerus.pdf",
-  "media_title": "\"What's the most I can lose?\""
- },
- "instagram": {
-  "enabled": true,
-  "caption": "\"What is the most I can lose?\" should be the easiest question in finance to answer.\n\nThere's a big difference between choosing a risk and discovering one.\n\nWhat did you say yes to without knowing the most you could lose?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
-  "media": [
-   "ig/1300-1.jpg",
-   "ig/1300-2.jpg",
-   "ig/1300-3.jpg",
-   "ig/1300-4.jpg",
-   "ig/1300-5.jpg"
-  ],
-  "alt": [
-   "The most you can lose, slide 1",
-   "The most you can lose, slide 2",
-   "The most you can lose, slide 3",
-   "The most you can lose, slide 4",
-   "The most you can lose, slide 5"
-  ]
- }
+  "title": "The most you can lose",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": true,
+    "text": "\"What is the most I can lose?\" should be the easiest question in finance to answer.\n\nOften it isn't. You have to read, calculate, or ask someone who earns money when you say yes.\n\nIt was one of the first things we wanted to be clear about in Klærus. Before you place a trade, the most you can lose is written there in dollars. Today those are test dollars, because it runs on testnet.\n\nKnowing the number doesn't make a trade a good idea. You can know exactly what you'll lose and still lose it. Short term trading is hard, and most people who do it often should expect to lose money.\n\nBut there's a big difference between choosing a risk and discovering one.\n\nSo borrow the question. Use it on the loan, the business partner, the course, the shop lease. Ask it out loud and wait.\n\nIf the other person can't answer in one sentence, you have your answer.\n\nEducation, not financial advice.\n\nWhat did you once say yes to without knowing the most you could lose?",
+    "media": "media/klaerus.pdf",
+    "media_title": "\"What's the most I can lose?\""
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "\"What is the most I can lose?\" should be the easiest question in finance to answer.\n\nThere's a big difference between choosing a risk and discovering one.\n\nWhat did you say yes to without knowing the most you could lose?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+    "media": [
+      "ig/1300-1.jpg",
+      "ig/1300-2.jpg",
+      "ig/1300-3.jpg",
+      "ig/1300-4.jpg",
+      "ig/1300-5.jpg"
+    ],
+    "alt": [
+      "The most you can lose, slide 1",
+      "The most you can lose, slide 2",
+      "The most you can lose, slide 3",
+      "The most you can lose, slide 4",
+      "The most you can lose, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

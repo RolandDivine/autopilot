@@ -1,30 +1,31 @@
 {
- "title": "Choose tomorrow's first move",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "The best gift you can give yourself tonight is one written line.\n\n\"Tomorrow at 8, I open the document and write the second paragraph.\"\n\nThe line has a time, an action and a place to begin. It is so specific that the morning version of you, half awake, can follow it.\n\nCompare it with \"work on the project\". That is a topic. A tired brain looks at a topic and reaches for the phone.\n\nIt takes thirty seconds. I would rather you skipped the inspirational video and wrote the line.\n\nDo it now. A time, an action, a starting point.\n\nWhat is yours?\n\nShare this with someone who always says they will \"start tomorrow\".",
-  "media": "media/li-1000.png",
-  "media_title": "Night you helps morning you."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "The best gift you can give yourself tonight is one written line.\n\n\"Tomorrow at 8, I open the document and write the second paragraph.\"\n\nWhat is yours?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who always says they will \"start tomorrow\".\n\n#discipline #habits #consistency #productivity #selfimprovement",
-  "media": [
-   "ig/1000-1.jpg",
-   "ig/1000-2.jpg",
-   "ig/1000-3.jpg",
-   "ig/1000-4.jpg"
-  ],
-  "alt": [
-   "Choose tomorrow's first move, slide 1",
-   "Choose tomorrow's first move, slide 2",
-   "Choose tomorrow's first move, slide 3",
-   "Choose tomorrow's first move, slide 4"
-  ]
- }
+  "title": "Choose tomorrow's first move",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "The best gift you can give yourself tonight is one written line.\n\n\"Tomorrow at 8, I open the document and write the second paragraph.\"\n\nThe line has a time, an action and a place to begin. It is so specific that the morning version of you, half awake, can follow it.\n\nCompare it with \"work on the project\". That is a topic. A tired brain looks at a topic and reaches for the phone.\n\nIt takes thirty seconds. I would rather you skipped the inspirational video and wrote the line.\n\nDo it now. A time, an action, a starting point.\n\nWhat is yours?\n\nShare this with someone who always says they will \"start tomorrow\".",
+    "media": "media/li-1000.png",
+    "media_title": "Night you helps morning you."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "The best gift you can give yourself tonight is one written line.\n\n\"Tomorrow at 8, I open the document and write the second paragraph.\"\n\nWhat is yours?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who always says they will \"start tomorrow\".\n\n#discipline #habits #consistency #productivity #selfimprovement",
+    "media": [
+      "ig/1000-1.jpg",
+      "ig/1000-2.jpg",
+      "ig/1000-3.jpg",
+      "ig/1000-4.jpg"
+    ],
+    "alt": [
+      "Choose tomorrow's first move, slide 1",
+      "Choose tomorrow's first move, slide 2",
+      "Choose tomorrow's first move, slide 3",
+      "Choose tomorrow's first move, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

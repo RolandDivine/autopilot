@@ -1,30 +1,31 @@
 {
- "title": "Leave the ladder",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "When you climb up to somewhere good, you can do two things with the ladder.\n\nYou can pull it up behind you, so you stay special.\nYou can leave it, and tell people which step is broken.\n\nThe second one feels risky. What if they get ahead of me?\n\nSome will. That is what it looks like when it works.\n\nThink of what you know now that would have saved you a year. How to write that kind of application. Which course was a waste. Which person really helps. What you should never sign.\n\nIt took you months to learn and it would take you five minutes to tell someone.\n\nThis is a big part of what I want Gen 12 to be: people who leave the ladder.\n\nWhich broken step will you warn someone about today?\n\nFollow me, and pass this to a person one step behind you.",
-  "media": "media/li-0730.png",
-  "media_title": "Leave the ladder where you found it."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "When you climb up to somewhere good, you can do two things with the ladder.\n\nYou can pull it up behind you, so you stay special.\nYou can leave it, and tell people which step is broken.\n\nWhich broken step will you warn someone about today?\n\nLike it, save it and follow @defi_ring_master. Pass this to a person one step behind you.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/0730-1.jpg",
-   "ig/0730-2.jpg",
-   "ig/0730-3.jpg",
-   "ig/0730-4.jpg"
-  ],
-  "alt": [
-   "Leave the ladder, slide 1",
-   "Leave the ladder, slide 2",
-   "Leave the ladder, slide 3",
-   "Leave the ladder, slide 4"
-  ]
- }
+  "title": "Leave the ladder",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "When you climb up to somewhere good, you can do two things with the ladder.\n\nYou can pull it up behind you, so you stay special.\nYou can leave it, and tell people which step is broken.\n\nThe second one feels risky. What if they get ahead of me?\n\nSome will. That is what it looks like when it works.\n\nThink of what you know now that would have saved you a year. How to write that kind of application. Which course was a waste. Which person really helps. What you should never sign.\n\nIt took you months to learn and it would take you five minutes to tell someone.\n\nThis is a big part of what I want Gen 12 to be: people who leave the ladder.\n\nWhich broken step will you warn someone about today?\n\nFollow me, and pass this to a person one step behind you.",
+    "media": "media/li-0730.png",
+    "media_title": "Leave the ladder where you found it."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "When you climb up to somewhere good, you can do two things with the ladder.\n\nYou can pull it up behind you, so you stay special.\nYou can leave it, and tell people which step is broken.\n\nWhich broken step will you warn someone about today?\n\nLike it, save it and follow @defi_ring_master. Pass this to a person one step behind you.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/0730-1.jpg",
+      "ig/0730-2.jpg",
+      "ig/0730-3.jpg",
+      "ig/0730-4.jpg"
+    ],
+    "alt": [
+      "Leave the ladder, slide 1",
+      "Leave the ladder, slide 2",
+      "Leave the ladder, slide 3",
+      "Leave the ladder, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

@@ -1,30 +1,31 @@
 {
- "title": "Finish line Friday",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "It is the last Friday of January. Let's celebrate finished things.\n\nNot the biggest thing. Not the most impressive one. The finished one.\n\nA form you handed in. A room you painted. A chapter. A debt. A first sale. A difficult conversation. Twenty nine days without the thing you wanted to stop.\n\nSay it plainly, without making it smaller. \"I finished this.\"\n\nWe are quick to show plans, because plans are always perfect. Finished things have marks on them. That is how you know they are real.\n\nIf you haven't finished anything yet, you have until tonight, and it can be small. Choose something that takes an hour and close it.\n\nSo tell me. What did you finish this January?\n\nFollow me for February, and share this with someone who deserves to be asked.",
-  "media": "media/li-0730.png",
-  "media_title": "Done is a beautiful word."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "It is the last Friday of January. Let's celebrate finished things.\n\nNot the biggest thing. Not the most impressive one. The finished one.\n\nSo tell me. What did you finish this January?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who deserves to be asked.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/0730-1.jpg",
-   "ig/0730-2.jpg",
-   "ig/0730-3.jpg",
-   "ig/0730-4.jpg"
-  ],
-  "alt": [
-   "Finish line Friday, slide 1",
-   "Finish line Friday, slide 2",
-   "Finish line Friday, slide 3",
-   "Finish line Friday, slide 4"
-  ]
- }
+  "title": "Finish line Friday",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "It is the last Friday of January. Let's celebrate finished things.\n\nNot the biggest thing. Not the most impressive one. The finished one.\n\nA form you handed in. A room you painted. A chapter. A debt. A first sale. A difficult conversation. Twenty nine days without the thing you wanted to stop.\n\nSay it plainly, without making it smaller. \"I finished this.\"\n\nWe are quick to show plans, because plans are always perfect. Finished things have marks on them. That is how you know they are real.\n\nIf you haven't finished anything yet, you have until tonight, and it can be small. Choose something that takes an hour and close it.\n\nSo tell me. What did you finish this January?\n\nFollow me for February, and share this with someone who deserves to be asked.",
+    "media": "media/li-0730.png",
+    "media_title": "Done is a beautiful word."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "It is the last Friday of January. Let's celebrate finished things.\n\nNot the biggest thing. Not the most impressive one. The finished one.\n\nSo tell me. What did you finish this January?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who deserves to be asked.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/0730-1.jpg",
+      "ig/0730-2.jpg",
+      "ig/0730-3.jpg",
+      "ig/0730-4.jpg"
+    ],
+    "alt": [
+      "Finish line Friday, slide 1",
+      "Finish line Friday, slide 2",
+      "Finish line Friday, slide 3",
+      "Finish line Friday, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

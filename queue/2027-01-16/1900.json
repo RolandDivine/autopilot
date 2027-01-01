@@ -1,28 +1,29 @@
 {
- "title": "Slow is not stopped",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "Slow progress feels like failure when you check it every hour.\n\nCheck it every month instead.\n\nLook at where you were in the middle of December. What did you not know then? What were you afraid of that you have now done twice? Who have you met? What did you stop doing that was hurting you?\n\nIt isn't a dramatic list. It is real, though, and it belongs to you.\n\nWe measure ourselves with other people's best days. No one wins that game, not even the people we are comparing ourselves to.\n\nTake five minutes tonight and write three lines that start with \"In December I couldn't...\"\n\nThen close the notebook and enjoy your Saturday.\n\nSend this to a friend who only counts what is missing."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Slow progress feels like failure when you check it every hour.\n\nCheck it every month instead.\n\nLike it, save it and follow @defi_ring_master. Send this to a friend who only counts what is missing.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/1900-1.jpg",
-   "ig/1900-2.jpg",
-   "ig/1900-3.jpg",
-   "ig/1900-4.jpg"
-  ],
-  "alt": [
-   "Slow is not stopped, slide 1",
-   "Slow is not stopped, slide 2",
-   "Slow is not stopped, slide 3",
-   "Slow is not stopped, slide 4"
-  ]
- }
+  "title": "Slow is not stopped",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "Slow progress feels like failure when you check it every hour.\n\nCheck it every month instead.\n\nLook at where you were in the middle of December. What did you not know then? What were you afraid of that you have now done twice? Who have you met? What did you stop doing that was hurting you?\n\nIt isn't a dramatic list. It is real, though, and it belongs to you.\n\nWe measure ourselves with other people's best days. No one wins that game, not even the people we are comparing ourselves to.\n\nTake five minutes tonight and write three lines that start with \"In December I couldn't...\"\n\nThen close the notebook and enjoy your Saturday.\n\nSend this to a friend who only counts what is missing."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Slow progress feels like failure when you check it every hour.\n\nCheck it every month instead.\n\nLike it, save it and follow @defi_ring_master. Send this to a friend who only counts what is missing.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/1900-1.jpg",
+      "ig/1900-2.jpg",
+      "ig/1900-3.jpg",
+      "ig/1900-4.jpg"
+    ],
+    "alt": [
+      "Slow is not stopped, slide 1",
+      "Slow is not stopped, slide 2",
+      "Slow is not stopped, slide 3",
+      "Slow is not stopped, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

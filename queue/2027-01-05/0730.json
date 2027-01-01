@@ -1,30 +1,31 @@
 {
- "title": "One question changed my direction",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "In 2019 I overheard a friend talk about \"trading digital assets\", and I asked him what it was.\n\nI was in my third year at the University of Benin. I could have nodded and pretended I knew. Most of us do that when a conversation moves past us.\n\nHe explained it. I went home and kept going: books, articles, videos, people who knew more than I did. The hook was simple. I was a student and I wanted some extra income for things I couldn't afford.\n\nIt has been seven years now, with some painful falls along the way. I still count that small question as the start of it.\n\nWhat stays with me is how cheap it was. No fee, no form, no plan. I only had to admit that I didn't know.\n\nI want GEN 12 to be a place where that is easy. Where a beginner can ask the basic thing and nobody laughs, because everyone remembers their own first question.\n\nSo here is a small challenge for this week. The next time you hear a word you don't understand, stop the person and ask. Then go home and read for one hour.\n\nWhat is the thing you've been nodding along to?\n\nFollow if you still ask questions, and share this with a student who is curious about everything."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "In 2019 I overheard a friend talk about \"trading digital assets\", and I asked him what it was.\n\nWhat is the thing you've been nodding along to?\n\nLike it, save it and follow @defi_ring_master. Share this with a student who is curious about everything.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/0730-1.jpg",
-   "ig/0730-2.jpg",
-   "ig/0730-3.jpg",
-   "ig/0730-4.jpg",
-   "ig/0730-5.jpg"
-  ],
-  "alt": [
-   "One question changed my direction, slide 1",
-   "One question changed my direction, slide 2",
-   "One question changed my direction, slide 3",
-   "One question changed my direction, slide 4",
-   "One question changed my direction, slide 5"
-  ]
- }
+  "title": "One question changed my direction",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "In 2019 I overheard a friend talk about \"trading digital assets\", and I asked him what it was.\n\nI was in my third year at the University of Benin. I could have nodded and pretended I knew. Most of us do that when a conversation moves past us.\n\nHe explained it. I went home and kept going: books, articles, videos, people who knew more than I did. The hook was simple. I was a student and I wanted some extra income for things I couldn't afford.\n\nIt has been seven years now, with some painful falls along the way. I still count that small question as the start of it.\n\nWhat stays with me is how cheap it was. No fee, no form, no plan. I only had to admit that I didn't know.\n\nI want GEN 12 to be a place where that is easy. Where a beginner can ask the basic thing and nobody laughs, because everyone remembers their own first question.\n\nSo here is a small challenge for this week. The next time you hear a word you don't understand, stop the person and ask. Then go home and read for one hour.\n\nWhat is the thing you've been nodding along to?\n\nFollow if you still ask questions, and share this with a student who is curious about everything."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "In 2019 I overheard a friend talk about \"trading digital assets\", and I asked him what it was.\n\nWhat is the thing you've been nodding along to?\n\nLike it, save it and follow @defi_ring_master. Share this with a student who is curious about everything.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/0730-1.jpg",
+      "ig/0730-2.jpg",
+      "ig/0730-3.jpg",
+      "ig/0730-4.jpg",
+      "ig/0730-5.jpg"
+    ],
+    "alt": [
+      "One question changed my direction, slide 1",
+      "One question changed my direction, slide 2",
+      "One question changed my direction, slide 3",
+      "One question changed my direction, slide 4",
+      "One question changed my direction, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

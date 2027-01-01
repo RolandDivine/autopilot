@@ -1,31 +1,32 @@
 {
- "title": "Seven days in",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "One week gone. How is the promise you made on the first?\n\nIf you kept it, well done, and keep quiet about it a little longer.\n\nIf you broke it on day three, you are in very good company. Please don't wait for February, or for a Monday, to feel clean again.\n\nAsk what broke it. If the plan was too big, cut it in half. If the time was wrong, move it. If you never really wanted it, let it go and choose something you do want.\n\nChanging the plan is part of building. We do it with products all the time. We test, we see what failed, and we ship a smaller version. Your own life deserves the same patience.\n\nGEN 12 has no perfect-attendance award. You're in as long as you come back.\n\nWhat does version two of your promise look like?\n\nFollow and start again from today. Then share this with the friend who has gone silent about their goal.",
-  "media": "media/li-0730.png"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "One week gone. How is the promise you made on the first?\n\nIf you kept it, well done, and keep quiet about it a little longer.\n\nWhat does version two of your promise look like?\n\nLike it, save it and follow @defi_ring_master. Share this with the friend who has gone silent about their goal.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/0730-1.jpg",
-   "ig/0730-2.jpg",
-   "ig/0730-3.jpg",
-   "ig/0730-4.jpg",
-   "ig/0730-5.jpg"
-  ],
-  "alt": [
-   "Seven days in, slide 1",
-   "Seven days in, slide 2",
-   "Seven days in, slide 3",
-   "Seven days in, slide 4",
-   "Seven days in, slide 5"
-  ]
- }
+  "title": "Seven days in",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "One week gone. How is the promise you made on the first?\n\nIf you kept it, well done, and keep quiet about it a little longer.\n\nIf you broke it on day three, you are in very good company. Please don't wait for February, or for a Monday, to feel clean again.\n\nAsk what broke it. If the plan was too big, cut it in half. If the time was wrong, move it. If you never really wanted it, let it go and choose something you do want.\n\nChanging the plan is part of building. We do it with products all the time. We test, we see what failed, and we ship a smaller version. Your own life deserves the same patience.\n\nGEN 12 has no perfect-attendance award. You're in as long as you come back.\n\nWhat does version two of your promise look like?\n\nFollow and start again from today. Then share this with the friend who has gone silent about their goal.",
+    "media": "media/li-0730.png"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "One week gone. How is the promise you made on the first?\n\nIf you kept it, well done, and keep quiet about it a little longer.\n\nWhat does version two of your promise look like?\n\nLike it, save it and follow @defi_ring_master. Share this with the friend who has gone silent about their goal.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/0730-1.jpg",
+      "ig/0730-2.jpg",
+      "ig/0730-3.jpg",
+      "ig/0730-4.jpg",
+      "ig/0730-5.jpg"
+    ],
+    "alt": [
+      "Seven days in, slide 1",
+      "Seven days in, slide 2",
+      "Seven days in, slide 3",
+      "Seven days in, slide 4",
+      "Seven days in, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

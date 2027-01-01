@@ -1,33 +1,34 @@
 {
- "title": "39 posts, one save",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "39 posts. One save. No shares.\n\nThat was my Instagram when we reviewed it in October. We had been posting more and more, and each post was reaching fewer people.\n\nIt would have been easy to call that discipline. We showed up. We kept the schedule. The calendar was full.\n\nBut showing up is only half of it. The other half is looking at the result and letting it correct you.\n\nA few days later, one Reel broke away. It had 1,410 views and people watched for about 16 seconds. The others at that time had between 6 and 34 views, and most people left within 3 to 6 seconds.\n\nThe difference was in how it was built. It opened with a danger the viewer didn't know about, showed the surprise, then gave three steps to stay safe. So we kept that shape and changed the topics.\n\nIf you are working hard and nothing is moving, try this.\n\n1. Put your last ten attempts in a list.\n2. Find the one that did best, even if it is small.\n3. Write down what it did in the first few seconds.\n4. Make the next three with that shape.\n\nHard work deserves honest feedback.\n\nWhat is the best thing you made last year, and do you know why it worked?\n\nIf this helped, follow for the next review. Somebody you know is working hard and feeling stuck, so share it with them.",
-  "media": "media/li-1000.png"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "39 posts. One save. No shares.\n\nThat was my Instagram when we reviewed it in October. We had been posting more and more, and each post was reaching fewer people.\n\nWhat is the best thing you made last year, and do you know why it worked?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\n#discipline #habits #consistency #productivity #selfimprovement",
-  "media": [
-   "ig/1000-1.jpg",
-   "ig/1000-2.jpg",
-   "ig/1000-3.jpg",
-   "ig/1000-4.jpg",
-   "ig/1000-5.jpg",
-   "ig/1000-6.jpg"
-  ],
-  "alt": [
-   "39 posts, one save, slide 1",
-   "39 posts, one save, slide 2",
-   "39 posts, one save, slide 3",
-   "39 posts, one save, slide 4",
-   "39 posts, one save, slide 5",
-   "39 posts, one save, slide 6"
-  ]
- }
+  "title": "39 posts, one save",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "39 posts. One save. No shares.\n\nThat was my Instagram when we reviewed it in October. We had been posting more and more, and each post was reaching fewer people.\n\nIt would have been easy to call that discipline. We showed up. We kept the schedule. The calendar was full.\n\nBut showing up is only half of it. The other half is looking at the result and letting it correct you.\n\nA few days later, one Reel broke away. It had 1,410 views and people watched for about 16 seconds. The others at that time had between 6 and 34 views, and most people left within 3 to 6 seconds.\n\nThe difference was in how it was built. It opened with a danger the viewer didn't know about, showed the surprise, then gave three steps to stay safe. So we kept that shape and changed the topics.\n\nIf you are working hard and nothing is moving, try this.\n\n1. Put your last ten attempts in a list.\n2. Find the one that did best, even if it is small.\n3. Write down what it did in the first few seconds.\n4. Make the next three with that shape.\n\nHard work deserves honest feedback.\n\nWhat is the best thing you made last year, and do you know why it worked?\n\nIf this helped, follow for the next review. Somebody you know is working hard and feeling stuck, so share it with them.",
+    "media": "media/li-1000.png"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "39 posts. One save. No shares.\n\nThat was my Instagram when we reviewed it in October. We had been posting more and more, and each post was reaching fewer people.\n\nWhat is the best thing you made last year, and do you know why it worked?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\n#discipline #habits #consistency #productivity #selfimprovement",
+    "media": [
+      "ig/1000-1.jpg",
+      "ig/1000-2.jpg",
+      "ig/1000-3.jpg",
+      "ig/1000-4.jpg",
+      "ig/1000-5.jpg",
+      "ig/1000-6.jpg"
+    ],
+    "alt": [
+      "39 posts, one save, slide 1",
+      "39 posts, one save, slide 2",
+      "39 posts, one save, slide 3",
+      "39 posts, one save, slide 4",
+      "39 posts, one save, slide 5",
+      "39 posts, one save, slide 6"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

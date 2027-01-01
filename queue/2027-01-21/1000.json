@@ -1,30 +1,31 @@
 {
- "title": "The two-minute landing",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "How do you finish your work day?\n\nMany people just stop. The laptop closes in the middle of a thought, and the thought follows them to dinner.\n\nGive yourself a two-minute landing.\n\nWrite one line on what you finished.\nWrite one line on where you stopped.\nWrite the first move for tomorrow.\nSay out loud, \"Done for today.\" It feels silly and it works.\n\nThe mind keeps circling around things that have no place to sit. When the next step is on paper, it can put them down.\n\nYou will notice it most in your conversations at home. You will actually be in them.\n\nTry it today. Four lines, two minutes.\n\nShare this with someone who is always half at work.",
-  "media": "media/li-1000.png",
-  "media_title": "End the work on purpose."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "How do you finish your work day?\n\nMany people just stop. The laptop closes in the middle of a thought, and the thought follows them to dinner.\n\nLike it, save it and follow @defi_ring_master. Share this with someone who is always half at work.\n\n#discipline #habits #consistency #productivity #selfimprovement",
-  "media": [
-   "ig/1000-1.jpg",
-   "ig/1000-2.jpg",
-   "ig/1000-3.jpg",
-   "ig/1000-4.jpg"
-  ],
-  "alt": [
-   "The two-minute landing, slide 1",
-   "The two-minute landing, slide 2",
-   "The two-minute landing, slide 3",
-   "The two-minute landing, slide 4"
-  ]
- }
+  "title": "The two-minute landing",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "How do you finish your work day?\n\nMany people just stop. The laptop closes in the middle of a thought, and the thought follows them to dinner.\n\nGive yourself a two-minute landing.\n\nWrite one line on what you finished.\nWrite one line on where you stopped.\nWrite the first move for tomorrow.\nSay out loud, \"Done for today.\" It feels silly and it works.\n\nThe mind keeps circling around things that have no place to sit. When the next step is on paper, it can put them down.\n\nYou will notice it most in your conversations at home. You will actually be in them.\n\nTry it today. Four lines, two minutes.\n\nShare this with someone who is always half at work.",
+    "media": "media/li-1000.png",
+    "media_title": "End the work on purpose."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "How do you finish your work day?\n\nMany people just stop. The laptop closes in the middle of a thought, and the thought follows them to dinner.\n\nLike it, save it and follow @defi_ring_master. Share this with someone who is always half at work.\n\n#discipline #habits #consistency #productivity #selfimprovement",
+    "media": [
+      "ig/1000-1.jpg",
+      "ig/1000-2.jpg",
+      "ig/1000-3.jpg",
+      "ig/1000-4.jpg"
+    ],
+    "alt": [
+      "The two-minute landing, slide 1",
+      "The two-minute landing, slide 2",
+      "The two-minute landing, slide 3",
+      "The two-minute landing, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

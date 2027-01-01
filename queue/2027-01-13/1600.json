@@ -1,34 +1,35 @@
 {
- "title": "The machine made a promise",
- "kind": "business",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "More companies are letting AI talk to their customers. Before yours does, answer one question.\n\nWho is responsible when it is wrong?\n\nIn 2024 a Canadian tribunal answered it for one airline. Its chatbot had told a grieving passenger he could claim a discount after buying his ticket. The airline said that wasn't its policy, and argued that the chatbot was responsible for its own words. The airline lost.\n\nSo before you switch one on:\n\nWrite down what it may never promise: prices, refunds, legal or medical answers.\nGive it one source of truth, and update that source.\nLet people reach a human in one step.\nRead twenty real conversations every week.\n\nAI can carry the work. It can't carry the blame.\n\nI help teams plan this before it becomes expensive. My email is rolanddivine15@gmail.com",
-  "media": "media/chatbot.pdf",
-  "media_title": "If your bot says it, you said it"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "More companies are letting AI talk to their customers. Before yours does, answer one question.\n\nWho is responsible when it is wrong?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\n#businessstory #entrepreneur #leadership #smallbusiness #startup",
-  "media": [
-   "ig/1600-1.jpg",
-   "ig/1600-2.jpg",
-   "ig/1600-3.jpg",
-   "ig/1600-4.jpg",
-   "ig/1600-5.jpg",
-   "ig/1600-6.jpg"
-  ],
-  "alt": [
-   "The machine made a promise, slide 1",
-   "The machine made a promise, slide 2",
-   "The machine made a promise, slide 3",
-   "The machine made a promise, slide 4",
-   "The machine made a promise, slide 5",
-   "The machine made a promise, slide 6"
-  ]
- }
+  "title": "The machine made a promise",
+  "kind": "business",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "More companies are letting AI talk to their customers. Before yours does, answer one question.\n\nWho is responsible when it is wrong?\n\nIn 2024 a Canadian tribunal answered it for one airline. Its chatbot had told a grieving passenger he could claim a discount after buying his ticket. The airline said that wasn't its policy, and argued that the chatbot was responsible for its own words. The airline lost.\n\nSo before you switch one on:\n\nWrite down what it may never promise: prices, refunds, legal or medical answers.\nGive it one source of truth, and update that source.\nLet people reach a human in one step.\nRead twenty real conversations every week.\n\nAI can carry the work. It can't carry the blame.\n\nI help teams plan this before it becomes expensive. My email is rolanddivine15@gmail.com",
+    "media": "media/chatbot.pdf",
+    "media_title": "If your bot says it, you said it"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "More companies are letting AI talk to their customers. Before yours does, answer one question.\n\nWho is responsible when it is wrong?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\n#businessstory #entrepreneur #leadership #smallbusiness #startup",
+    "media": [
+      "ig/1600-1.jpg",
+      "ig/1600-2.jpg",
+      "ig/1600-3.jpg",
+      "ig/1600-4.jpg",
+      "ig/1600-5.jpg",
+      "ig/1600-6.jpg"
+    ],
+    "alt": [
+      "The machine made a promise, slide 1",
+      "The machine made a promise, slide 2",
+      "The machine made a promise, slide 3",
+      "The machine made a promise, slide 4",
+      "The machine made a promise, slide 5",
+      "The machine made a promise, slide 6"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

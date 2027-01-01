@@ -1,30 +1,31 @@
 {
- "title": "Seeds and photographs",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "A person who plants looks the same on day three as a person who did nothing. You can't see the difference in a photograph.\n\nThat is why so many people stop on day three.\n\nReading works like that. So does saving, and exercise, and being kind to a difficult child. You put something in, you look, and the ground is flat.\n\nThen one ordinary morning something is there, and people say it happened suddenly.\n\nIt didn't. You remember every quiet day.\n\nSo if January looks flat, ask a better question than \"Where are my results?\" Ask, \"Did I plant this week, and did I water what I planted before?\"\n\nIf yes, leave the ground alone and go to work.\n\nWhat did you plant this month?\n\nFollow me, and share this with someone who keeps digging up the seed to check on it.",
-  "media": "media/li-0730.png",
-  "media_title": "Some work only shows later."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "A person who plants looks the same on day three as a person who did nothing. You can't see the difference in a photograph.\n\nWhat did you plant this month?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who keeps digging up the seed to check on it.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/0730-1.jpg",
-   "ig/0730-2.jpg",
-   "ig/0730-3.jpg",
-   "ig/0730-4.jpg"
-  ],
-  "alt": [
-   "Seeds and photographs, slide 1",
-   "Seeds and photographs, slide 2",
-   "Seeds and photographs, slide 3",
-   "Seeds and photographs, slide 4"
-  ]
- }
+  "title": "Seeds and photographs",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "A person who plants looks the same on day three as a person who did nothing. You can't see the difference in a photograph.\n\nThat is why so many people stop on day three.\n\nReading works like that. So does saving, and exercise, and being kind to a difficult child. You put something in, you look, and the ground is flat.\n\nThen one ordinary morning something is there, and people say it happened suddenly.\n\nIt didn't. You remember every quiet day.\n\nSo if January looks flat, ask a better question than \"Where are my results?\" Ask, \"Did I plant this week, and did I water what I planted before?\"\n\nIf yes, leave the ground alone and go to work.\n\nWhat did you plant this month?\n\nFollow me, and share this with someone who keeps digging up the seed to check on it.",
+    "media": "media/li-0730.png",
+    "media_title": "Some work only shows later."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "A person who plants looks the same on day three as a person who did nothing. You can't see the difference in a photograph.\n\nWhat did you plant this month?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who keeps digging up the seed to check on it.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/0730-1.jpg",
+      "ig/0730-2.jpg",
+      "ig/0730-3.jpg",
+      "ig/0730-4.jpg"
+    ],
+    "alt": [
+      "Seeds and photographs, slide 1",
+      "Seeds and photographs, slide 2",
+      "Seeds and photographs, slide 3",
+      "Seeds and photographs, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

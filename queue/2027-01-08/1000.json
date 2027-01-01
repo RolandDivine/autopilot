@@ -1,30 +1,31 @@
 {
- "title": "Two days in a row",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "One missed day is an accident. Two missed days are the start of a new habit.\n\nThat is why I care less about streaks and more about returns.\n\nA streak is fragile. The moment it breaks, many people feel the whole thing is ruined, so they stop. But nothing was ruined. You still have every day you already did.\n\nA return is different. It asks one question: how fast do I come back?\n\nTry this rule for the rest of January. You are allowed to miss a day. You are not allowed to miss the next one, even if the next one is five minutes long.\n\nYou will still have bad weeks. They will just be shorter.\n\nWhat did you miss this week, and when do you come back to it?\n\nShare this with someone who thinks they have already failed the year.",
-  "media": "media/li-1000.png",
-  "media_title": "Miss once. Never twice."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "One missed day is an accident. Two missed days are the start of a new habit.\n\nThat is why I care less about streaks and more about returns.\n\nWhat did you miss this week, and when do you come back to it?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who thinks they have already failed the year.\n\n#discipline #habits #consistency #productivity #selfimprovement",
-  "media": [
-   "ig/1000-1.jpg",
-   "ig/1000-2.jpg",
-   "ig/1000-3.jpg",
-   "ig/1000-4.jpg"
-  ],
-  "alt": [
-   "Two days in a row, slide 1",
-   "Two days in a row, slide 2",
-   "Two days in a row, slide 3",
-   "Two days in a row, slide 4"
-  ]
- }
+  "title": "Two days in a row",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "One missed day is an accident. Two missed days are the start of a new habit.\n\nThat is why I care less about streaks and more about returns.\n\nA streak is fragile. The moment it breaks, many people feel the whole thing is ruined, so they stop. But nothing was ruined. You still have every day you already did.\n\nA return is different. It asks one question: how fast do I come back?\n\nTry this rule for the rest of January. You are allowed to miss a day. You are not allowed to miss the next one, even if the next one is five minutes long.\n\nYou will still have bad weeks. They will just be shorter.\n\nWhat did you miss this week, and when do you come back to it?\n\nShare this with someone who thinks they have already failed the year.",
+    "media": "media/li-1000.png",
+    "media_title": "Miss once. Never twice."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "One missed day is an accident. Two missed days are the start of a new habit.\n\nThat is why I care less about streaks and more about returns.\n\nWhat did you miss this week, and when do you come back to it?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who thinks they have already failed the year.\n\n#discipline #habits #consistency #productivity #selfimprovement",
+    "media": [
+      "ig/1000-1.jpg",
+      "ig/1000-2.jpg",
+      "ig/1000-3.jpg",
+      "ig/1000-4.jpg"
+    ],
+    "alt": [
+      "Two days in a row, slide 1",
+      "Two days in a row, slide 2",
+      "Two days in a row, slide 3",
+      "Two days in a row, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

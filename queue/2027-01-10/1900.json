@@ -1,28 +1,29 @@
 {
- "title": "Hiding good work",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "I have products I built and never launched. Six of them.\n\nThere were good reasons. Money, mostly, and the right people. But if I'm honest, it is also easier to keep building than to be looked at.\n\nWhen you hide your work, nobody can reject it. Nobody can use it either.\n\nSo this is my own homework as much as yours. Put one thing where people can touch it. Let them tell you if it helps. If it does, keep going. If it doesn't, you can stop with a clear head instead of wondering for years.\n\nWhat have you been hiding because it isn't ready?\n\nFollow me, and share this with someone whose best work is still in a folder."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "I have products I built and never launched. Six of them.\n\nThere were good reasons. Money, mostly, and the right people. But if I'm honest, it is also easier to keep building than to be looked at.\n\nWhat have you been hiding because it isn't ready?\n\nLike it, save it and follow @defi_ring_master. Share this with someone whose best work is still in a folder.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/1900-1.jpg",
-   "ig/1900-2.jpg",
-   "ig/1900-3.jpg",
-   "ig/1900-4.jpg"
-  ],
-  "alt": [
-   "Hiding good work, slide 1",
-   "Hiding good work, slide 2",
-   "Hiding good work, slide 3",
-   "Hiding good work, slide 4"
-  ]
- }
+  "title": "Hiding good work",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "I have products I built and never launched. Six of them.\n\nThere were good reasons. Money, mostly, and the right people. But if I'm honest, it is also easier to keep building than to be looked at.\n\nWhen you hide your work, nobody can reject it. Nobody can use it either.\n\nSo this is my own homework as much as yours. Put one thing where people can touch it. Let them tell you if it helps. If it does, keep going. If it doesn't, you can stop with a clear head instead of wondering for years.\n\nWhat have you been hiding because it isn't ready?\n\nFollow me, and share this with someone whose best work is still in a folder."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "I have products I built and never launched. Six of them.\n\nThere were good reasons. Money, mostly, and the right people. But if I'm honest, it is also easier to keep building than to be looked at.\n\nWhat have you been hiding because it isn't ready?\n\nLike it, save it and follow @defi_ring_master. Share this with someone whose best work is still in a folder.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/1900-1.jpg",
+      "ig/1900-2.jpg",
+      "ig/1900-3.jpg",
+      "ig/1900-4.jpg"
+    ],
+    "alt": [
+      "Hiding good work, slide 1",
+      "Hiding good work, slide 2",
+      "Hiding good work, slide 3",
+      "Hiding good work, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

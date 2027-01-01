@@ -1,31 +1,32 @@
 {
- "title": "Let people decide",
- "kind": "building builders",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": true,
-  "text": "In July 2025 a founder told an AI coding agent to change nothing. It wiped his live database.\n\nHis name is Jason Lemkin, and the tool was Replit's. Its chief executive apologised publicly.\n\nAI is the biggest advantage a person with no money has right now. You can build in days what used to need a team. My rule is simple: use it, but audit everything.\n\nIf you are building your first product with AI, set these up before you write a line.\n\n1. Two copies. AI works on one. Your customers live on the other.\n\n2. A backup you have restored at least once.\n\n3. No passwords or keys inside the chat or the code.\n\n4. A list of actions it can never take alone: delete, pay, publish.\n\n5. A human who reads anything that touches money.\n\nIt takes about an afternoon. Trust takes years to earn back.\n\nWhich of the five is missing in your project?",
-  "media": "media/li-day.png"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "I have products I haven't launched yet.\n\nThat is not a boast. There is always one more thing to put in place first.\n\nWhat is ready enough for five people to try, even if I'd be a little embarrassed?\n\nLike it, save it and follow @defi_ring_master. Share this with a builder who has something good hidden on a laptop.\n\n#entrepreneurship #startup #sidehustle #buildinpublic #founder",
-  "media": [
-   "ig/1300-1.jpg",
-   "ig/1300-2.jpg",
-   "ig/1300-3.jpg",
-   "ig/1300-4.jpg",
-   "ig/1300-5.jpg"
-  ],
-  "alt": [
-   "Let people decide, slide 1",
-   "Let people decide, slide 2",
-   "Let people decide, slide 3",
-   "Let people decide, slide 4",
-   "Let people decide, slide 5"
-  ]
- }
+  "title": "Let people decide",
+  "kind": "building builders",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": true,
+    "text": "In July 2025 a founder told an AI coding agent to change nothing. It wiped his live database.\n\nHis name is Jason Lemkin, and the tool was Replit's. Its chief executive apologised publicly.\n\nAI is the biggest advantage a person with no money has right now. You can build in days what used to need a team. My rule is simple: use it, but audit everything.\n\nIf you are building your first product with AI, set these up before you write a line.\n\n1. Two copies. AI works on one. Your customers live on the other.\n\n2. A backup you have restored at least once.\n\n3. No passwords or keys inside the chat or the code.\n\n4. A list of actions it can never take alone: delete, pay, publish.\n\n5. A human who reads anything that touches money.\n\nIt takes about an afternoon. Trust takes years to earn back.\n\nWhich of the five is missing in your project?",
+    "media": "media/li-day.png"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "I have products I haven't launched yet.\n\nThat is not a boast. There is always one more thing to put in place first.\n\nWhat is ready enough for five people to try, even if I'd be a little embarrassed?\n\nLike it, save it and follow @defi_ring_master. Share this with a builder who has something good hidden on a laptop.\n\n#entrepreneurship #startup #sidehustle #buildinpublic #founder",
+    "media": [
+      "ig/1300-1.jpg",
+      "ig/1300-2.jpg",
+      "ig/1300-3.jpg",
+      "ig/1300-4.jpg",
+      "ig/1300-5.jpg"
+    ],
+    "alt": [
+      "Let people decide, slide 1",
+      "Let people decide, slide 2",
+      "Let people decide, slide 3",
+      "Let people decide, slide 4",
+      "Let people decide, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

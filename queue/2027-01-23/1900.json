@@ -1,28 +1,29 @@
 {
- "title": "A quiet Saturday",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "You are allowed to have a Saturday that produces nothing.\n\nNo lesson. No content. No side project moving forward by an inch.\n\nJust food, somebody you like, a walk, and a silly film.\n\nI say this as a person who builds things all week and has to remind himself. It is easy to turn your whole life into a project and then wonder why it feels like an office.\n\nThe people around you are not a reward for when you finish. You won't finish. There will always be another thing.\n\nSo be there today. Properly. The phone can lie face down for three hours and the world will manage.\n\nWho are you spending it with?\n\nSend this to someone who has forgotten how to do nothing."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "You are allowed to have a Saturday that produces nothing.\n\nNo lesson. No content. No side project moving forward by an inch.\n\nWho are you spending it with?\n\nLike it, save it and follow @defi_ring_master. Send this to someone who has forgotten how to do nothing.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/1900-1.jpg",
-   "ig/1900-2.jpg",
-   "ig/1900-3.jpg",
-   "ig/1900-4.jpg"
-  ],
-  "alt": [
-   "A quiet Saturday, slide 1",
-   "A quiet Saturday, slide 2",
-   "A quiet Saturday, slide 3",
-   "A quiet Saturday, slide 4"
-  ]
- }
+  "title": "A quiet Saturday",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "You are allowed to have a Saturday that produces nothing.\n\nNo lesson. No content. No side project moving forward by an inch.\n\nJust food, somebody you like, a walk, and a silly film.\n\nI say this as a person who builds things all week and has to remind himself. It is easy to turn your whole life into a project and then wonder why it feels like an office.\n\nThe people around you are not a reward for when you finish. You won't finish. There will always be another thing.\n\nSo be there today. Properly. The phone can lie face down for three hours and the world will manage.\n\nWho are you spending it with?\n\nSend this to someone who has forgotten how to do nothing."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "You are allowed to have a Saturday that produces nothing.\n\nNo lesson. No content. No side project moving forward by an inch.\n\nWho are you spending it with?\n\nLike it, save it and follow @defi_ring_master. Send this to someone who has forgotten how to do nothing.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/1900-1.jpg",
+      "ig/1900-2.jpg",
+      "ig/1900-3.jpg",
+      "ig/1900-4.jpg"
+    ],
+    "alt": [
+      "A quiet Saturday, slide 1",
+      "A quiet Saturday, slide 2",
+      "A quiet Saturday, slide 3",
+      "A quiet Saturday, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

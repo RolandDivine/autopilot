@@ -1,36 +1,37 @@
 {
- "title": "If your team is stuck with AI",
- "kind": "invitation",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "Many companies have bought AI tools and are quietly disappointed.\n\nPeople tried it for a month. Some use it to write emails. Nobody knows if it saved any money.\n\nWhen I look at a problem like that, I start away from the software.\n\nWhich ten tasks do your people hate most?\nWhich of those happen every week and look almost the same?\nWhat does a mistake cost in each one?\nWho checks the result?\n\nUsually two or three tasks stand out. We begin there, measure the hours before and after, and write down what AI is never allowed to decide.\n\nThat is less exciting than a big AI strategy. It also works on Monday morning.\n\nIf your team is stuck between \"we have it\" and \"it helps us\", write to me and tell me the task they complain about most: rolanddivine15@gmail.com",
-  "media": "media/stuck.pdf",
-  "media_title": "\"We use AI\" is not a plan"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Many companies have bought AI tools and are quietly disappointed.\n\nPeople tried it for a month. Some use it to write emails. Nobody knows if it saved any money.\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\n#speaker #ai #leadership #events #consulting",
-  "media": [
-   "ig/1900-1.jpg",
-   "ig/1900-2.jpg",
-   "ig/1900-3.jpg",
-   "ig/1900-4.jpg",
-   "ig/1900-5.jpg",
-   "ig/1900-6.jpg",
-   "ig/1900-7.jpg"
-  ],
-  "alt": [
-   "If your team is stuck with AI, slide 1",
-   "If your team is stuck with AI, slide 2",
-   "If your team is stuck with AI, slide 3",
-   "If your team is stuck with AI, slide 4",
-   "If your team is stuck with AI, slide 5",
-   "If your team is stuck with AI, slide 6",
-   "If your team is stuck with AI, slide 7"
-  ]
- }
+  "title": "If your team is stuck with AI",
+  "kind": "invitation",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "Many companies have bought AI tools and are quietly disappointed.\n\nPeople tried it for a month. Some use it to write emails. Nobody knows if it saved any money.\n\nWhen I look at a problem like that, I start away from the software.\n\nWhich ten tasks do your people hate most?\nWhich of those happen every week and look almost the same?\nWhat does a mistake cost in each one?\nWho checks the result?\n\nUsually two or three tasks stand out. We begin there, measure the hours before and after, and write down what AI is never allowed to decide.\n\nThat is less exciting than a big AI strategy. It also works on Monday morning.\n\nIf your team is stuck between \"we have it\" and \"it helps us\", write to me and tell me the task they complain about most: rolanddivine15@gmail.com",
+    "media": "media/stuck.pdf",
+    "media_title": "\"We use AI\" is not a plan"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Many companies have bought AI tools and are quietly disappointed.\n\nPeople tried it for a month. Some use it to write emails. Nobody knows if it saved any money.\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\n#speaker #ai #leadership #events #consulting",
+    "media": [
+      "ig/1900-1.jpg",
+      "ig/1900-2.jpg",
+      "ig/1900-3.jpg",
+      "ig/1900-4.jpg",
+      "ig/1900-5.jpg",
+      "ig/1900-6.jpg",
+      "ig/1900-7.jpg"
+    ],
+    "alt": [
+      "If your team is stuck with AI, slide 1",
+      "If your team is stuck with AI, slide 2",
+      "If your team is stuck with AI, slide 3",
+      "If your team is stuck with AI, slide 4",
+      "If your team is stuck with AI, slide 5",
+      "If your team is stuck with AI, slide 6",
+      "If your team is stuck with AI, slide 7"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

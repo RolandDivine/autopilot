@@ -1,30 +1,31 @@
 {
- "title": "To the person beside a builder",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "A note to whoever lives with, loves or raises a builder.\n\nThey may be difficult this month. They will talk about one thing at dinner. They will be sure on Tuesday and lost on Wednesday.\n\nYou don't have to understand the project. A few things help more than advice.\n\nAsk \"what did you learn today?\" instead of \"has it made money yet?\"\nTry the ugly first version, and tell them where you got confused.\nGuard one quiet hour for them, and let them guard one for you.\nIf you're worried about money, say it plainly and early. Silence turns into resentment.\n\nAnd if you are the builder reading this, look up. Somebody has been carrying part of the weight. Thank them today, using their name.\n\nGEN 12 will be built by people whose names never appear on anything. I'd like us to remember that.\n\nShare this with the one who holds things together while you build. Then follow, both of you."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "A note to whoever lives with, loves or raises a builder.\n\nThey may be difficult this month. They will talk about one thing at dinner. They will be sure on Tuesday and lost on Wednesday.\n\nLike it, save it and follow @defi_ring_master. Share this with the one who holds things together while you build.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/1900-1.jpg",
-   "ig/1900-2.jpg",
-   "ig/1900-3.jpg",
-   "ig/1900-4.jpg",
-   "ig/1900-5.jpg"
-  ],
-  "alt": [
-   "To the person beside a builder, slide 1",
-   "To the person beside a builder, slide 2",
-   "To the person beside a builder, slide 3",
-   "To the person beside a builder, slide 4",
-   "To the person beside a builder, slide 5"
-  ]
- }
+  "title": "To the person beside a builder",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "A note to whoever lives with, loves or raises a builder.\n\nThey may be difficult this month. They will talk about one thing at dinner. They will be sure on Tuesday and lost on Wednesday.\n\nYou don't have to understand the project. A few things help more than advice.\n\nAsk \"what did you learn today?\" instead of \"has it made money yet?\"\nTry the ugly first version, and tell them where you got confused.\nGuard one quiet hour for them, and let them guard one for you.\nIf you're worried about money, say it plainly and early. Silence turns into resentment.\n\nAnd if you are the builder reading this, look up. Somebody has been carrying part of the weight. Thank them today, using their name.\n\nGEN 12 will be built by people whose names never appear on anything. I'd like us to remember that.\n\nShare this with the one who holds things together while you build. Then follow, both of you."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "A note to whoever lives with, loves or raises a builder.\n\nThey may be difficult this month. They will talk about one thing at dinner. They will be sure on Tuesday and lost on Wednesday.\n\nLike it, save it and follow @defi_ring_master. Share this with the one who holds things together while you build.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/1900-1.jpg",
+      "ig/1900-2.jpg",
+      "ig/1900-3.jpg",
+      "ig/1900-4.jpg",
+      "ig/1900-5.jpg"
+    ],
+    "alt": [
+      "To the person beside a builder, slide 1",
+      "To the person beside a builder, slide 2",
+      "To the person beside a builder, slide 3",
+      "To the person beside a builder, slide 4",
+      "To the person beside a builder, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

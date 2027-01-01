@@ -1,30 +1,31 @@
 {
- "title": "Track the attempt",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "You can't control whether they say yes. You can control whether you asked.\n\nSo this week, count the asking.\n\nTen messages sent. Five pages written. Three applications submitted. Four sessions finished.\n\nResults come late and at random. If you use them to decide whether you had a good day, most of your days will feel bad, and you will stop just before the results arrive.\n\nAttempts are honest. They are either done or not done by nine in the evening.\n\nThere is one condition. Every ten attempts, stop and look at them. If nothing worked, change something before the next ten. Repeating a bad message a hundred times is only noise.\n\nWhat will you count this week, and what is the number?\n\nShare this with someone who is waiting for a reply.",
-  "media": "media/li-1000.png",
-  "media_title": "Count attempts, not wins."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "You can't control whether they say yes. You can control whether you asked.\n\nSo this week, count the asking.\n\nWhat will you count this week, and what is the number?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who is waiting for a reply.\n\n#discipline #habits #consistency #productivity #selfimprovement",
-  "media": [
-   "ig/1000-1.jpg",
-   "ig/1000-2.jpg",
-   "ig/1000-3.jpg",
-   "ig/1000-4.jpg"
-  ],
-  "alt": [
-   "Track the attempt, slide 1",
-   "Track the attempt, slide 2",
-   "Track the attempt, slide 3",
-   "Track the attempt, slide 4"
-  ]
- }
+  "title": "Track the attempt",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "You can't control whether they say yes. You can control whether you asked.\n\nSo this week, count the asking.\n\nTen messages sent. Five pages written. Three applications submitted. Four sessions finished.\n\nResults come late and at random. If you use them to decide whether you had a good day, most of your days will feel bad, and you will stop just before the results arrive.\n\nAttempts are honest. They are either done or not done by nine in the evening.\n\nThere is one condition. Every ten attempts, stop and look at them. If nothing worked, change something before the next ten. Repeating a bad message a hundred times is only noise.\n\nWhat will you count this week, and what is the number?\n\nShare this with someone who is waiting for a reply.",
+    "media": "media/li-1000.png",
+    "media_title": "Count attempts, not wins."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "You can't control whether they say yes. You can control whether you asked.\n\nSo this week, count the asking.\n\nWhat will you count this week, and what is the number?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who is waiting for a reply.\n\n#discipline #habits #consistency #productivity #selfimprovement",
+    "media": [
+      "ig/1000-1.jpg",
+      "ig/1000-2.jpg",
+      "ig/1000-3.jpg",
+      "ig/1000-4.jpg"
+    ],
+    "alt": [
+      "Track the attempt, slide 1",
+      "Track the attempt, slide 2",
+      "Track the attempt, slide 3",
+      "Track the attempt, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

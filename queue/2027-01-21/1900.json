@@ -1,28 +1,29 @@
 {
- "title": "You outgrew it",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "There is a kind of sadness nobody warns you about: outgrowing something you used to love.\n\nA group of friends. A job. A version of yourself that got you this far.\n\nNobody did anything wrong. You just notice that you leave the conversation smaller than you entered it.\n\nYou don't have to make a speech, and you don't have to look down on anyone. You can love people and need a different room.\n\nGo slowly. Keep the friendships that stretch with you. Thank the rest, at least in your heart. They held you when you needed holding.\n\nAnd be careful with your new room. Don't become someone who is embarrassed by where they started.\n\nSend this to a friend who is between two versions of themselves."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "There is a kind of sadness nobody warns you about: outgrowing something you used to love.\n\nA group of friends. A job. A version of yourself that got you this far.\n\nLike it, save it and follow @defi_ring_master. Send this to a friend who is between two versions of themselves.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/1900-1.jpg",
-   "ig/1900-2.jpg",
-   "ig/1900-3.jpg",
-   "ig/1900-4.jpg"
-  ],
-  "alt": [
-   "You outgrew it, slide 1",
-   "You outgrew it, slide 2",
-   "You outgrew it, slide 3",
-   "You outgrew it, slide 4"
-  ]
- }
+  "title": "You outgrew it",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "There is a kind of sadness nobody warns you about: outgrowing something you used to love.\n\nA group of friends. A job. A version of yourself that got you this far.\n\nNobody did anything wrong. You just notice that you leave the conversation smaller than you entered it.\n\nYou don't have to make a speech, and you don't have to look down on anyone. You can love people and need a different room.\n\nGo slowly. Keep the friendships that stretch with you. Thank the rest, at least in your heart. They held you when you needed holding.\n\nAnd be careful with your new room. Don't become someone who is embarrassed by where they started.\n\nSend this to a friend who is between two versions of themselves."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "There is a kind of sadness nobody warns you about: outgrowing something you used to love.\n\nA group of friends. A job. A version of yourself that got you this far.\n\nLike it, save it and follow @defi_ring_master. Send this to a friend who is between two versions of themselves.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/1900-1.jpg",
+      "ig/1900-2.jpg",
+      "ig/1900-3.jpg",
+      "ig/1900-4.jpg"
+    ],
+    "alt": [
+      "You outgrew it, slide 1",
+      "You outgrew it, slide 2",
+      "You outgrew it, slide 3",
+      "You outgrew it, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

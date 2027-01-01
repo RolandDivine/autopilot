@@ -1,31 +1,32 @@
 {
- "title": "Day 5: the idea that did not ship",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": true,
-  "text": "You don't need something to trade before you ask for help.\n\nI always ask people with more experience than me. Some are older than me. Some are younger. Often I have nothing to offer them, and I ask anyway.\n\nI ask with respect, courtesy and understanding. Teach me something. Show me things. Send me resources.\n\nMany beginners stay stuck because they think they must earn the right to ask. Or they ask for too much at once: \"Please mentor me.\"\n\nA busy person can't easily say yes to that. They can say yes to something small.\n\n1. Choose by experience, not age. The right person may be younger than you.\n\n2. Say what you have already tried. It shows you respect their time.\n\n3. Ask for one thing: teach me this, show me how you do it, or send me one resource.\n\n4. Make it easy to say no. Busy is not the same as rude.\n\nHere is a message you can copy and change.\n\n\"Hello [name]. I'm learning [skill] and I've tried [what you did]. I'm stuck on [one thing]. Is there one resource you would send a beginner? If you're busy, I understand. Thank you.\"\n\nSend it to one person today.\n\nWhat is the one thing you need help with right now?",
-  "media": "media/li-day.png"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "We put real work into an idea, looked at it honestly, and said no. Build day five, 7 September 2026.\n\nHave you ever finished something and still said no to it?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
-  "media": [
-   "ig/1300-1.jpg",
-   "ig/1300-2.jpg",
-   "ig/1300-3.jpg",
-   "ig/1300-4.jpg",
-   "ig/1300-5.jpg"
-  ],
-  "alt": [
-   "Day 5: the idea that did not ship, slide 1",
-   "Day 5: the idea that did not ship, slide 2",
-   "Day 5: the idea that did not ship, slide 3",
-   "Day 5: the idea that did not ship, slide 4",
-   "Day 5: the idea that did not ship, slide 5"
-  ]
- }
+  "title": "Day 5: the idea that did not ship",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": true,
+    "text": "You don't need something to trade before you ask for help.\n\nI always ask people with more experience than me. Some are older than me. Some are younger. Often I have nothing to offer them, and I ask anyway.\n\nI ask with respect, courtesy and understanding. Teach me something. Show me things. Send me resources.\n\nMany beginners stay stuck because they think they must earn the right to ask. Or they ask for too much at once: \"Please mentor me.\"\n\nA busy person can't easily say yes to that. They can say yes to something small.\n\n1. Choose by experience, not age. The right person may be younger than you.\n\n2. Say what you have already tried. It shows you respect their time.\n\n3. Ask for one thing: teach me this, show me how you do it, or send me one resource.\n\n4. Make it easy to say no. Busy is not the same as rude.\n\nHere is a message you can copy and change.\n\n\"Hello [name]. I'm learning [skill] and I've tried [what you did]. I'm stuck on [one thing]. Is there one resource you would send a beginner? If you're busy, I understand. Thank you.\"\n\nSend it to one person today.\n\nWhat is the one thing you need help with right now?",
+    "media": "media/li-day.png"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "We put real work into an idea, looked at it honestly, and said no. Build day five, 7 September 2026.\n\nHave you ever finished something and still said no to it?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+    "media": [
+      "ig/1300-1.jpg",
+      "ig/1300-2.jpg",
+      "ig/1300-3.jpg",
+      "ig/1300-4.jpg",
+      "ig/1300-5.jpg"
+    ],
+    "alt": [
+      "Day 5: the idea that did not ship, slide 1",
+      "Day 5: the idea that did not ship, slide 2",
+      "Day 5: the idea that did not ship, slide 3",
+      "Day 5: the idea that did not ship, slide 4",
+      "Day 5: the idea that did not ship, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

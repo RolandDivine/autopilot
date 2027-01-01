@@ -1,30 +1,31 @@
 {
- "title": "A leader who can be replaced",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "Here is a test for any leader. Go away for two weeks and see what happens.\n\nIf everything stops, you built a queue with yourself at the front.\nIf everything continues, you built builders.\n\nThe first one feels better. People call you all day. You are important. You are also the reason nobody else grows.\n\nThe second one can hurt your pride a little. They solved it without me. Yes. That was the job.\n\nYou can start small. The next time someone brings you a problem, ask, \"What would you do if you couldn't reach me?\" Then let them do it, unless it could really harm someone.\n\nThey will do it differently from you. Sometimes better.\n\nWhat would still work if you disappeared until February?\n\nFollow me, and share this with a leader who hasn't had a holiday.",
-  "media": "media/li-0730.png",
-  "media_title": "Work until they don't need you."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Here is a test for any leader. Go away for two weeks and see what happens.\n\nIf everything stops, you built a queue with yourself at the front.\nIf everything continues, you built builders.\n\nWhat would still work if you disappeared until February?\n\nLike it, save it and follow @defi_ring_master. Share this with a leader who hasn't had a holiday.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/0730-1.jpg",
-   "ig/0730-2.jpg",
-   "ig/0730-3.jpg",
-   "ig/0730-4.jpg"
-  ],
-  "alt": [
-   "A leader who can be replaced, slide 1",
-   "A leader who can be replaced, slide 2",
-   "A leader who can be replaced, slide 3",
-   "A leader who can be replaced, slide 4"
-  ]
- }
+  "title": "A leader who can be replaced",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "Here is a test for any leader. Go away for two weeks and see what happens.\n\nIf everything stops, you built a queue with yourself at the front.\nIf everything continues, you built builders.\n\nThe first one feels better. People call you all day. You are important. You are also the reason nobody else grows.\n\nThe second one can hurt your pride a little. They solved it without me. Yes. That was the job.\n\nYou can start small. The next time someone brings you a problem, ask, \"What would you do if you couldn't reach me?\" Then let them do it, unless it could really harm someone.\n\nThey will do it differently from you. Sometimes better.\n\nWhat would still work if you disappeared until February?\n\nFollow me, and share this with a leader who hasn't had a holiday.",
+    "media": "media/li-0730.png",
+    "media_title": "Work until they don't need you."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Here is a test for any leader. Go away for two weeks and see what happens.\n\nIf everything stops, you built a queue with yourself at the front.\nIf everything continues, you built builders.\n\nWhat would still work if you disappeared until February?\n\nLike it, save it and follow @defi_ring_master. Share this with a leader who hasn't had a holiday.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/0730-1.jpg",
+      "ig/0730-2.jpg",
+      "ig/0730-3.jpg",
+      "ig/0730-4.jpg"
+    ],
+    "alt": [
+      "A leader who can be replaced, slide 1",
+      "A leader who can be replaced, slide 2",
+      "A leader who can be replaced, slide 3",
+      "A leader who can be replaced, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

@@ -1,30 +1,31 @@
 {
- "title": "The promise to one person",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "Announcing a goal to everyone feels wonderful. That can be the trouble. You get the congratulations before you have done anything, and a part of you relaxes.\n\nTelling nobody has the opposite problem. You can quit in silence.\n\nOne person is about right.\n\nChoose someone who likes you and isn't afraid of you. Tell them what you will do and by when. Then ask for one thing: \"On Friday, ask me if I did it.\"\n\nDon't ask them to push you. Just to ask.\n\nIt is a small question and you will think about it from Wednesday.\n\nWho is your one person, and what will they ask you tomorrow?\n\nShare this with them. That can be how you ask.",
-  "media": "media/li-1000.png",
-  "media_title": "Tell one person. Not everyone."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Announcing a goal to everyone feels wonderful. That can be the trouble. You get the congratulations before you have done anything, and a part of you relaxes.\n\nWho is your one person, and what will they ask you tomorrow?\n\nLike it, save it and follow @defi_ring_master. Share this with them.\n\n#discipline #habits #consistency #productivity #selfimprovement",
-  "media": [
-   "ig/1000-1.jpg",
-   "ig/1000-2.jpg",
-   "ig/1000-3.jpg",
-   "ig/1000-4.jpg"
-  ],
-  "alt": [
-   "The promise to one person, slide 1",
-   "The promise to one person, slide 2",
-   "The promise to one person, slide 3",
-   "The promise to one person, slide 4"
-  ]
- }
+  "title": "The promise to one person",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "Announcing a goal to everyone feels wonderful. That can be the trouble. You get the congratulations before you have done anything, and a part of you relaxes.\n\nTelling nobody has the opposite problem. You can quit in silence.\n\nOne person is about right.\n\nChoose someone who likes you and isn't afraid of you. Tell them what you will do and by when. Then ask for one thing: \"On Friday, ask me if I did it.\"\n\nDon't ask them to push you. Just to ask.\n\nIt is a small question and you will think about it from Wednesday.\n\nWho is your one person, and what will they ask you tomorrow?\n\nShare this with them. That can be how you ask.",
+    "media": "media/li-1000.png",
+    "media_title": "Tell one person. Not everyone."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Announcing a goal to everyone feels wonderful. That can be the trouble. You get the congratulations before you have done anything, and a part of you relaxes.\n\nWho is your one person, and what will they ask you tomorrow?\n\nLike it, save it and follow @defi_ring_master. Share this with them.\n\n#discipline #habits #consistency #productivity #selfimprovement",
+    "media": [
+      "ig/1000-1.jpg",
+      "ig/1000-2.jpg",
+      "ig/1000-3.jpg",
+      "ig/1000-4.jpg"
+    ],
+    "alt": [
+      "The promise to one person, slide 1",
+      "The promise to one person, slide 2",
+      "The promise to one person, slide 3",
+      "The promise to one person, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

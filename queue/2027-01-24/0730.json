@@ -1,30 +1,31 @@
 {
- "title": "What are you known for?",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "When you leave a room, people finish your sentence for you.\n\n\"She always delivers.\"\n\"He has great ideas, but...\"\n\"Call them if it's serious.\"\n\nThat sentence decides a lot. Who gets recommended. Who gets the second chance. Who hears about the job before it is public.\n\nYou can't write it for them. You can only give them evidence.\n\nSo choose the sentence you would like to be true by the end of this year. Keep it short. \"She finishes what she starts.\" Then ask what you did last week that supports it, and what you did that argues against it.\n\nOne week won't change the sentence. Twenty will.\n\nWhat would you like them to say?\n\nFollow me, and share this with someone whose sentence you admire. Tell them what it is.",
-  "media": "media/li-0730.png",
-  "media_title": "They describe you when you're not there."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "When you leave a room, people finish your sentence for you.\n\n\"She always delivers.\"\n\"He has great ideas, but...\"\n\"Call them if it's serious.\"\n\nWhat would you like them to say?\n\nLike it, save it and follow @defi_ring_master. Share this with someone whose sentence you admire.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/0730-1.jpg",
-   "ig/0730-2.jpg",
-   "ig/0730-3.jpg",
-   "ig/0730-4.jpg"
-  ],
-  "alt": [
-   "What are you known for?, slide 1",
-   "What are you known for?, slide 2",
-   "What are you known for?, slide 3",
-   "What are you known for?, slide 4"
-  ]
- }
+  "title": "What are you known for?",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "When you leave a room, people finish your sentence for you.\n\n\"She always delivers.\"\n\"He has great ideas, but...\"\n\"Call them if it's serious.\"\n\nThat sentence decides a lot. Who gets recommended. Who gets the second chance. Who hears about the job before it is public.\n\nYou can't write it for them. You can only give them evidence.\n\nSo choose the sentence you would like to be true by the end of this year. Keep it short. \"She finishes what she starts.\" Then ask what you did last week that supports it, and what you did that argues against it.\n\nOne week won't change the sentence. Twenty will.\n\nWhat would you like them to say?\n\nFollow me, and share this with someone whose sentence you admire. Tell them what it is.",
+    "media": "media/li-0730.png",
+    "media_title": "They describe you when you're not there."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "When you leave a room, people finish your sentence for you.\n\n\"She always delivers.\"\n\"He has great ideas, but...\"\n\"Call them if it's serious.\"\n\nWhat would you like them to say?\n\nLike it, save it and follow @defi_ring_master. Share this with someone whose sentence you admire.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/0730-1.jpg",
+      "ig/0730-2.jpg",
+      "ig/0730-3.jpg",
+      "ig/0730-4.jpg"
+    ],
+    "alt": [
+      "What are you known for?, slide 1",
+      "What are you known for?, slide 2",
+      "What are you known for?, slide 3",
+      "What are you known for?, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

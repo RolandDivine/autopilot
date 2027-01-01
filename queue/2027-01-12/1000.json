@@ -1,30 +1,31 @@
 {
- "title": "The hard thing at 9",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "There is a task you have moved to tomorrow at least three times.\n\nYou know which one it is. You thought of it before you finished reading that sentence.\n\nDo it at nine. Before the messages, before the easy ones, before the coffee becomes a second coffee.\n\nSet a timer for 25 minutes. You don't have to finish. You only have to stay with it until the bell.\n\nThe task is usually smaller than the feeling around it. A call you avoided for two weeks takes four minutes. The email needs six lines.\n\nAnd the rest of the day gets lighter, because you are no longer carrying it from room to room.\n\nWhat is yours? You don't have to tell me. Just start it.\n\nShare this with somebody who has forty tabs open.",
-  "media": "media/li-1000.png",
-  "media_title": "Eat the hard thing first."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "There is a task you have moved to tomorrow at least three times.\n\nYou know which one it is. You thought of it before you finished reading that sentence.\n\nWhat is yours? You don't have to tell me. Just start it.\n\nLike it, save it and follow @defi_ring_master. Share this with somebody who has forty tabs open.\n\n#discipline #habits #consistency #productivity #selfimprovement",
-  "media": [
-   "ig/1000-1.jpg",
-   "ig/1000-2.jpg",
-   "ig/1000-3.jpg",
-   "ig/1000-4.jpg"
-  ],
-  "alt": [
-   "The hard thing at 9, slide 1",
-   "The hard thing at 9, slide 2",
-   "The hard thing at 9, slide 3",
-   "The hard thing at 9, slide 4"
-  ]
- }
+  "title": "The hard thing at 9",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "There is a task you have moved to tomorrow at least three times.\n\nYou know which one it is. You thought of it before you finished reading that sentence.\n\nDo it at nine. Before the messages, before the easy ones, before the coffee becomes a second coffee.\n\nSet a timer for 25 minutes. You don't have to finish. You only have to stay with it until the bell.\n\nThe task is usually smaller than the feeling around it. A call you avoided for two weeks takes four minutes. The email needs six lines.\n\nAnd the rest of the day gets lighter, because you are no longer carrying it from room to room.\n\nWhat is yours? You don't have to tell me. Just start it.\n\nShare this with somebody who has forty tabs open.",
+    "media": "media/li-1000.png",
+    "media_title": "Eat the hard thing first."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "There is a task you have moved to tomorrow at least three times.\n\nYou know which one it is. You thought of it before you finished reading that sentence.\n\nWhat is yours? You don't have to tell me. Just start it.\n\nLike it, save it and follow @defi_ring_master. Share this with somebody who has forty tabs open.\n\n#discipline #habits #consistency #productivity #selfimprovement",
+    "media": [
+      "ig/1000-1.jpg",
+      "ig/1000-2.jpg",
+      "ig/1000-3.jpg",
+      "ig/1000-4.jpg"
+    ],
+    "alt": [
+      "The hard thing at 9, slide 1",
+      "The hard thing at 9, slide 2",
+      "The hard thing at 9, slide 3",
+      "The hard thing at 9, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

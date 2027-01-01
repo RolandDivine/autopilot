@@ -1,33 +1,34 @@
 {
- "title": "Who uses it, who pays",
- "kind": "building builders",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": true,
-  "text": "Up 30% overnight. Gone by noon.\n\nThat was my trading account, on a Saturday, with borrowed money in it. I could have stopped while I was ahead. I wanted more.\n\nYou may never trade in your life. If you are building something, the same day will come for you.\n\nThe first big month. The first big client. The moment everyone says you can't lose.\n\nThat's when founders hire too fast, spend too much and stop checking.\n\nSo write your rules now, while you are calm.\n\n1. A spending limit that doesn't move when income does.\n\n2. No growing on money you can't afford to lose.\n\n3. A 24-hour wait before any big yes.\n\n4. One person who is allowed to tell you no.\n\nDiscipline isn't only getting up early. It's stopping when it's going well.\n\nWhat would your first rule be?",
-  "media": "media/li-day.png"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "The person who uses your product may never be the one who pays for it.\n\nBefore you build a payment page, ask who should pay.\n\nIn your business, who uses it and who pays?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who is setting a price.\n\n#entrepreneurship #startup #sidehustle #buildinpublic #founder",
-  "media": [
-   "ig/1300-1.jpg",
-   "ig/1300-2.jpg",
-   "ig/1300-3.jpg",
-   "ig/1300-4.jpg",
-   "ig/1300-5.jpg",
-   "ig/1300-6.jpg"
-  ],
-  "alt": [
-   "Who uses it, who pays, slide 1",
-   "Who uses it, who pays, slide 2",
-   "Who uses it, who pays, slide 3",
-   "Who uses it, who pays, slide 4",
-   "Who uses it, who pays, slide 5",
-   "Who uses it, who pays, slide 6"
-  ]
- }
+  "title": "Who uses it, who pays",
+  "kind": "building builders",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": true,
+    "text": "Up 30% overnight. Gone by noon.\n\nThat was my trading account, on a Saturday, with borrowed money in it. I could have stopped while I was ahead. I wanted more.\n\nYou may never trade in your life. If you are building something, the same day will come for you.\n\nThe first big month. The first big client. The moment everyone says you can't lose.\n\nThat's when founders hire too fast, spend too much and stop checking.\n\nSo write your rules now, while you are calm.\n\n1. A spending limit that doesn't move when income does.\n\n2. No growing on money you can't afford to lose.\n\n3. A 24-hour wait before any big yes.\n\n4. One person who is allowed to tell you no.\n\nDiscipline isn't only getting up early. It's stopping when it's going well.\n\nWhat would your first rule be?",
+    "media": "media/li-day.png"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "The person who uses your product may never be the one who pays for it.\n\nBefore you build a payment page, ask who should pay.\n\nIn your business, who uses it and who pays?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who is setting a price.\n\n#entrepreneurship #startup #sidehustle #buildinpublic #founder",
+    "media": [
+      "ig/1300-1.jpg",
+      "ig/1300-2.jpg",
+      "ig/1300-3.jpg",
+      "ig/1300-4.jpg",
+      "ig/1300-5.jpg",
+      "ig/1300-6.jpg"
+    ],
+    "alt": [
+      "Who uses it, who pays, slide 1",
+      "Who uses it, who pays, slide 2",
+      "Who uses it, who pays, slide 3",
+      "Who uses it, who pays, slide 4",
+      "Who uses it, who pays, slide 5",
+      "Who uses it, who pays, slide 6"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

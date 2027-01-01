@@ -1,30 +1,31 @@
 {
- "title": "Clean the entrance",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "Think about a habit you keep failing at. Now look only at the first five minutes.\n\nYou want to run. The shoes are wet, the headphones are flat, and you don't know which way to go. By the time you have solved that, the feeling has gone.\n\nYou want to study. The table is full, and the book is in your other bag.\n\nWe blame the hour of work. The problem is usually the entrance to it.\n\nSo this Saturday, clean one entrance. Charge it, pack it, put it by the door, open it on the right page.\n\nYou will be surprised how willing you are when nothing is in the way.\n\nWhich entrance needs you today?\n\nShare this with someone who \"just can't get started\".",
-  "media": "media/li-1000.png",
-  "media_title": "Fix the first five minutes."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Think about a habit you keep failing at. Now look only at the first five minutes.\n\nYou want to run. The shoes are wet, the headphones are flat, and you don't know which way to go. By the time you have solved that, the feeling has gone.\n\nWhich entrance needs you today?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who \"just can't get started\".\n\n#discipline #habits #consistency #productivity #selfimprovement",
-  "media": [
-   "ig/1000-1.jpg",
-   "ig/1000-2.jpg",
-   "ig/1000-3.jpg",
-   "ig/1000-4.jpg"
-  ],
-  "alt": [
-   "Clean the entrance, slide 1",
-   "Clean the entrance, slide 2",
-   "Clean the entrance, slide 3",
-   "Clean the entrance, slide 4"
-  ]
- }
+  "title": "Clean the entrance",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "Think about a habit you keep failing at. Now look only at the first five minutes.\n\nYou want to run. The shoes are wet, the headphones are flat, and you don't know which way to go. By the time you have solved that, the feeling has gone.\n\nYou want to study. The table is full, and the book is in your other bag.\n\nWe blame the hour of work. The problem is usually the entrance to it.\n\nSo this Saturday, clean one entrance. Charge it, pack it, put it by the door, open it on the right page.\n\nYou will be surprised how willing you are when nothing is in the way.\n\nWhich entrance needs you today?\n\nShare this with someone who \"just can't get started\".",
+    "media": "media/li-1000.png",
+    "media_title": "Fix the first five minutes."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Think about a habit you keep failing at. Now look only at the first five minutes.\n\nYou want to run. The shoes are wet, the headphones are flat, and you don't know which way to go. By the time you have solved that, the feeling has gone.\n\nWhich entrance needs you today?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who \"just can't get started\".\n\n#discipline #habits #consistency #productivity #selfimprovement",
+    "media": [
+      "ig/1000-1.jpg",
+      "ig/1000-2.jpg",
+      "ig/1000-3.jpg",
+      "ig/1000-4.jpg"
+    ],
+    "alt": [
+      "Clean the entrance, slide 1",
+      "Clean the entrance, slide 2",
+      "Clean the entrance, slide 3",
+      "Clean the entrance, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

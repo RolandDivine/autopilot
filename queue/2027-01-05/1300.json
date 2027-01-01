@@ -1,31 +1,32 @@
 {
- "title": "Questions that get the truth",
- "kind": "building builders",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": true,
-  "text": "You can spend three months building something nobody uses. I did.\n\nIt was an AI tool that made AI-written text sound human. It worked. People didn't use it.\n\nAI makes building faster, so more of us will make this mistake, and we'll make it sooner.\n\nBefore you build, spend one week on this.\n\n1. Find ten people who have the problem today.\n\n2. Ask what they did about it last time. If the answer is \"nothing\", be careful.\n\n3. Ask what that cost them, in money or hours.\n\n4. Offer to solve it by hand for two of them.\n\n5. Ask them to pay something, even a little.\n\nA compliment tells you they like you. A payment tells you they need it.\n\nIf nobody pays, you've lost a week. That's cheaper than a quarter of your year.\n\nWho are your ten people?",
-  "media": "media/li-day.png"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Your friends will lie to you about your idea. They do it because they love you.\n\nYou can make it easier for them to be honest by asking better questions.\n\nWhich weak question have you been asking?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\n#entrepreneurship #startup #sidehustle #buildinpublic #founder",
-  "media": [
-   "ig/1300-1.jpg",
-   "ig/1300-2.jpg",
-   "ig/1300-3.jpg",
-   "ig/1300-4.jpg",
-   "ig/1300-5.jpg"
-  ],
-  "alt": [
-   "Questions that get the truth, slide 1",
-   "Questions that get the truth, slide 2",
-   "Questions that get the truth, slide 3",
-   "Questions that get the truth, slide 4",
-   "Questions that get the truth, slide 5"
-  ]
- }
+  "title": "Questions that get the truth",
+  "kind": "building builders",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": true,
+    "text": "You can spend three months building something nobody uses. I did.\n\nIt was an AI tool that made AI-written text sound human. It worked. People didn't use it.\n\nAI makes building faster, so more of us will make this mistake, and we'll make it sooner.\n\nBefore you build, spend one week on this.\n\n1. Find ten people who have the problem today.\n\n2. Ask what they did about it last time. If the answer is \"nothing\", be careful.\n\n3. Ask what that cost them, in money or hours.\n\n4. Offer to solve it by hand for two of them.\n\n5. Ask them to pay something, even a little.\n\nA compliment tells you they like you. A payment tells you they need it.\n\nIf nobody pays, you've lost a week. That's cheaper than a quarter of your year.\n\nWho are your ten people?",
+    "media": "media/li-day.png"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Your friends will lie to you about your idea. They do it because they love you.\n\nYou can make it easier for them to be honest by asking better questions.\n\nWhich weak question have you been asking?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\n#entrepreneurship #startup #sidehustle #buildinpublic #founder",
+    "media": [
+      "ig/1300-1.jpg",
+      "ig/1300-2.jpg",
+      "ig/1300-3.jpg",
+      "ig/1300-4.jpg",
+      "ig/1300-5.jpg"
+    ],
+    "alt": [
+      "Questions that get the truth, slide 1",
+      "Questions that get the truth, slide 2",
+      "Questions that get the truth, slide 3",
+      "Questions that get the truth, slide 4",
+      "Questions that get the truth, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

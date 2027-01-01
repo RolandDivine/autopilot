@@ -1,31 +1,32 @@
 {
- "title": "The complaint that kept coming back",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": true,
-  "text": "The game failed. The chat tool the team made while building it became one of the best-known work apps in the world.\n\nIn September 2011, a company called Tiny Speck launched Glitch, an online game that ran in the web browser. Its founder, Stewart Butterfield, had co-founded Flickr.\n\nAbout two months later, Glitch went back into beta. In December 2012 it shut down.\n\nButterfield gave the remaining staff severance and told investors he would give back the money that was left. He also said: \"Tiny Speck is not closing, just Glitch.\"\n\nWhile building the game, the engineers had made a messaging tool for themselves. Within about a year, that tool went out to other companies as Slack.\n\nMost people who fail only count what they lost. This team looked at what they had made on the way.\n\n1. List every tool, template, contact and skill your last attempt left behind.\n\n2. Mark the ones other people asked about or wanted to borrow.\n\n3. Close the old project honestly. Pay what you owe and tell people the truth.\n\n4. Test the leftover piece with five people before you build anything more.\n\nWhat did your last failed project leave behind?",
-  "media": "media/li-day.png"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Close to 200 people in my trading community, one complaint: \"I was right. Why did I still lose?\"\n\nI had the same problem. That's where the idea came from.\n\nWhich question have you answered too many times?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
-  "media": [
-   "ig/1300-1.jpg",
-   "ig/1300-2.jpg",
-   "ig/1300-3.jpg",
-   "ig/1300-4.jpg",
-   "ig/1300-5.jpg"
-  ],
-  "alt": [
-   "The complaint that kept coming back, slide 1",
-   "The complaint that kept coming back, slide 2",
-   "The complaint that kept coming back, slide 3",
-   "The complaint that kept coming back, slide 4",
-   "The complaint that kept coming back, slide 5"
-  ]
- }
+  "title": "The complaint that kept coming back",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": true,
+    "text": "The game failed. The chat tool the team made while building it became one of the best-known work apps in the world.\n\nIn September 2011, a company called Tiny Speck launched Glitch, an online game that ran in the web browser. Its founder, Stewart Butterfield, had co-founded Flickr.\n\nAbout two months later, Glitch went back into beta. In December 2012 it shut down.\n\nButterfield gave the remaining staff severance and told investors he would give back the money that was left. He also said: \"Tiny Speck is not closing, just Glitch.\"\n\nWhile building the game, the engineers had made a messaging tool for themselves. Within about a year, that tool went out to other companies as Slack.\n\nMost people who fail only count what they lost. This team looked at what they had made on the way.\n\n1. List every tool, template, contact and skill your last attempt left behind.\n\n2. Mark the ones other people asked about or wanted to borrow.\n\n3. Close the old project honestly. Pay what you owe and tell people the truth.\n\n4. Test the leftover piece with five people before you build anything more.\n\nWhat did your last failed project leave behind?",
+    "media": "media/li-day.png"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Close to 200 people in my trading community, one complaint: \"I was right. Why did I still lose?\"\n\nI had the same problem. That's where the idea came from.\n\nWhich question have you answered too many times?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+    "media": [
+      "ig/1300-1.jpg",
+      "ig/1300-2.jpg",
+      "ig/1300-3.jpg",
+      "ig/1300-4.jpg",
+      "ig/1300-5.jpg"
+    ],
+    "alt": [
+      "The complaint that kept coming back, slide 1",
+      "The complaint that kept coming back, slide 2",
+      "The complaint that kept coming back, slide 3",
+      "The complaint that kept coming back, slide 4",
+      "The complaint that kept coming back, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

@@ -1,31 +1,32 @@
 {
- "title": "Everyone is nobody",
- "kind": "building builders",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": true,
-  "text": "One question changed what I do for a living. It cost nothing.\n\nIn 2019 I heard a friend mention \"trading digital assets\". I had no idea what it meant, so I asked him. That's how I found the industry I build in today.\n\nMost people would have nodded.\n\nIf you want to grow quickly, get good at this one thing: ask, then do the homework the same day.\n\nHere's how to do it without wasting anyone's time.\n\n1. Ask for the first step, not the whole map. \"Where would you start?\"\n\n2. Ask what they got wrong. People remember that better than advice.\n\n3. Study it for one hour that evening.\n\n4. Go back and tell them what you did with it.\n\nThe fourth step is the one almost nobody takes. It's also how a stranger becomes a mentor.\n\nWhat have you been nodding along to?",
-  "media": "media/li-day.png"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "\"Who is it for?\"\n\"Everyone.\"\n\nThat answer feels generous. In practice it means you can't choose a price, a colour, a first sentence or a place to begin.\n\nLike it, save it and follow @defi_ring_master. Send this to a founder whose answer is still \"everyone\", and follow if you'd like the next one.\n\n#entrepreneurship #startup #sidehustle #buildinpublic #founder",
-  "media": [
-   "ig/1300-1.jpg",
-   "ig/1300-2.jpg",
-   "ig/1300-3.jpg",
-   "ig/1300-4.jpg",
-   "ig/1300-5.jpg"
-  ],
-  "alt": [
-   "Everyone is nobody, slide 1",
-   "Everyone is nobody, slide 2",
-   "Everyone is nobody, slide 3",
-   "Everyone is nobody, slide 4",
-   "Everyone is nobody, slide 5"
-  ]
- }
+  "title": "Everyone is nobody",
+  "kind": "building builders",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": true,
+    "text": "One question changed what I do for a living. It cost nothing.\n\nIn 2019 I heard a friend mention \"trading digital assets\". I had no idea what it meant, so I asked him. That's how I found the industry I build in today.\n\nMost people would have nodded.\n\nIf you want to grow quickly, get good at this one thing: ask, then do the homework the same day.\n\nHere's how to do it without wasting anyone's time.\n\n1. Ask for the first step, not the whole map. \"Where would you start?\"\n\n2. Ask what they got wrong. People remember that better than advice.\n\n3. Study it for one hour that evening.\n\n4. Go back and tell them what you did with it.\n\nThe fourth step is the one almost nobody takes. It's also how a stranger becomes a mentor.\n\nWhat have you been nodding along to?",
+    "media": "media/li-day.png"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "\"Who is it for?\"\n\"Everyone.\"\n\nThat answer feels generous. In practice it means you can't choose a price, a colour, a first sentence or a place to begin.\n\nLike it, save it and follow @defi_ring_master. Send this to a founder whose answer is still \"everyone\", and follow if you'd like the next one.\n\n#entrepreneurship #startup #sidehustle #buildinpublic #founder",
+    "media": [
+      "ig/1300-1.jpg",
+      "ig/1300-2.jpg",
+      "ig/1300-3.jpg",
+      "ig/1300-4.jpg",
+      "ig/1300-5.jpg"
+    ],
+    "alt": [
+      "Everyone is nobody, slide 1",
+      "Everyone is nobody, slide 2",
+      "Everyone is nobody, slide 3",
+      "Everyone is nobody, slide 4",
+      "Everyone is nobody, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

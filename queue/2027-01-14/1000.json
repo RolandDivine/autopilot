@@ -1,30 +1,31 @@
 {
- "title": "Finish the small ones",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "Open tasks make noise, even when you are not working on them.\n\nThe reply you owe. The form that is half filled. The bulb you keep noticing. Each one takes a small piece of your attention all day long.\n\nSo give one hour today to closing doors.\n\nPick three things that take less than twenty minutes each. Finish them completely. Send it, submit it, screw it in, throw it away.\n\nDon't start anything new in that hour. That is the difficult part.\n\nAt the end you won't have changed your life. You will have a quieter head, and that is the place where the big work gets done.\n\nWhich three?\n\nShare this with the friend who has seven half finished projects and one more idea.",
-  "media": "media/li-1000.png",
-  "media_title": "Close three open doors today."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Open tasks make noise, even when you are not working on them.\n\nThe reply you owe. The form that is half filled. The bulb you keep noticing. Each one takes a small piece of your attention all day long.\n\nWhich three?\n\nLike it, save it and follow @defi_ring_master. Share this with the friend who has seven half finished projects and one more idea.\n\n#discipline #habits #consistency #productivity #selfimprovement",
-  "media": [
-   "ig/1000-1.jpg",
-   "ig/1000-2.jpg",
-   "ig/1000-3.jpg",
-   "ig/1000-4.jpg"
-  ],
-  "alt": [
-   "Finish the small ones, slide 1",
-   "Finish the small ones, slide 2",
-   "Finish the small ones, slide 3",
-   "Finish the small ones, slide 4"
-  ]
- }
+  "title": "Finish the small ones",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "Open tasks make noise, even when you are not working on them.\n\nThe reply you owe. The form that is half filled. The bulb you keep noticing. Each one takes a small piece of your attention all day long.\n\nSo give one hour today to closing doors.\n\nPick three things that take less than twenty minutes each. Finish them completely. Send it, submit it, screw it in, throw it away.\n\nDon't start anything new in that hour. That is the difficult part.\n\nAt the end you won't have changed your life. You will have a quieter head, and that is the place where the big work gets done.\n\nWhich three?\n\nShare this with the friend who has seven half finished projects and one more idea.",
+    "media": "media/li-1000.png",
+    "media_title": "Close three open doors today."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Open tasks make noise, even when you are not working on them.\n\nThe reply you owe. The form that is half filled. The bulb you keep noticing. Each one takes a small piece of your attention all day long.\n\nWhich three?\n\nLike it, save it and follow @defi_ring_master. Share this with the friend who has seven half finished projects and one more idea.\n\n#discipline #habits #consistency #productivity #selfimprovement",
+    "media": [
+      "ig/1000-1.jpg",
+      "ig/1000-2.jpg",
+      "ig/1000-3.jpg",
+      "ig/1000-4.jpg"
+    ],
+    "alt": [
+      "Finish the small ones, slide 1",
+      "Finish the small ones, slide 2",
+      "Finish the small ones, slide 3",
+      "Finish the small ones, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

@@ -1,32 +1,33 @@
 {
- "title": "What we keep to ourselves",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": true,
-  "text": "Building in public doesn't mean showing everything.\n\nSome of you will ask how Klærus works inside. The honest answer is that we're keeping that part to ourselves for now. I'm happy to show you what it does.\n\nI think there's a clean line here, and it's useful for anyone who shares their work.\n\nLeaving something out is fine. Saying something untrue isn't.\n\nSo you'll see what we fixed, what we learned and what we changed our minds about. You won't see how the engine is built. And if I can't talk about something, I'll say \"I can't talk about that\" instead of inventing a nicer story.\n\nIf you're afraid to share your own work because somebody might copy it, try the same rule. Share the problem, the lesson and the result. Keep the recipe.\n\nMost people won't copy you. They're busy. But you'll feel free to speak, and that's worth a lot.\n\nWhat part of your work could you share without giving away the recipe?",
-  "media": "media/klaerus.pdf",
-  "media_title": "Building in public isn't showing everything."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Building in public doesn't mean showing everything. Leaving something out is fine. Saying something untrue isn't.\n\nWhat could you share without giving away the recipe?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
-  "media": [
-   "ig/1300-1.jpg",
-   "ig/1300-2.jpg",
-   "ig/1300-3.jpg",
-   "ig/1300-4.jpg",
-   "ig/1300-5.jpg"
-  ],
-  "alt": [
-   "What we keep to ourselves, slide 1",
-   "What we keep to ourselves, slide 2",
-   "What we keep to ourselves, slide 3",
-   "What we keep to ourselves, slide 4",
-   "What we keep to ourselves, slide 5"
-  ]
- }
+  "title": "What we keep to ourselves",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": true,
+    "text": "Building in public doesn't mean showing everything.\n\nSome of you will ask how Klærus works inside. The honest answer is that we're keeping that part to ourselves for now. I'm happy to show you what it does.\n\nI think there's a clean line here, and it's useful for anyone who shares their work.\n\nLeaving something out is fine. Saying something untrue isn't.\n\nSo you'll see what we fixed, what we learned and what we changed our minds about. You won't see how the engine is built. And if I can't talk about something, I'll say \"I can't talk about that\" instead of inventing a nicer story.\n\nIf you're afraid to share your own work because somebody might copy it, try the same rule. Share the problem, the lesson and the result. Keep the recipe.\n\nMost people won't copy you. They're busy. But you'll feel free to speak, and that's worth a lot.\n\nWhat part of your work could you share without giving away the recipe?",
+    "media": "media/klaerus.pdf",
+    "media_title": "Building in public isn't showing everything."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Building in public doesn't mean showing everything. Leaving something out is fine. Saying something untrue isn't.\n\nWhat could you share without giving away the recipe?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+    "media": [
+      "ig/1300-1.jpg",
+      "ig/1300-2.jpg",
+      "ig/1300-3.jpg",
+      "ig/1300-4.jpg",
+      "ig/1300-5.jpg"
+    ],
+    "alt": [
+      "What we keep to ourselves, slide 1",
+      "What we keep to ourselves, slide 2",
+      "What we keep to ourselves, slide 3",
+      "What we keep to ourselves, slide 4",
+      "What we keep to ourselves, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

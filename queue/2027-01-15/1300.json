@@ -1,31 +1,32 @@
 {
- "title": "Put a number on it",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": true,
-  "text": "Everyone else on the video call was fake. The employee still sent about $25 million.\n\nEarly in 2024, a staff member at Arup's Hong Kong office got a message that claimed to be from the company's UK finance chief, about a confidential transaction.\n\nThen came a video call with the \"CFO\" and other colleagues. Arup later confirmed that fake voices and images were used.\n\nOver several transfers, HK$200 million left the company. The staff member found out only after checking with head office. Arup said none of its internal systems were compromised.\n\nNobody broke into a computer. They broke into trust.\n\nYou don't need to be a big firm for this. The same trick can arrive as a voice note from your \"boss\" or a \"client\" who needs an urgent payment.\n\n1. Agree a rule now: no payment because of a call, message or video alone.\n\n2. Confirm on a second channel you already had: a number you saved before, or in person.\n\n3. Give your team a code word for real urgent requests.\n\n4. Slow down when someone says \"confidential\" and \"urgent\" in the same breath.\n\n5. Make sure no single person can move large amounts alone.\n\nA phone call to check costs nothing.\n\nWho in your business can move money today without a second person?",
-  "media": "media/li-day.png"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Two people say \"I'm sure\". One means 9 out of 10. The other means a bit more than half. Same word, completely different risk.\n\nWhat are you sure about today, and what's the real number?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
-  "media": [
-   "ig/1300-1.jpg",
-   "ig/1300-2.jpg",
-   "ig/1300-3.jpg",
-   "ig/1300-4.jpg",
-   "ig/1300-5.jpg"
-  ],
-  "alt": [
-   "Put a number on it, slide 1",
-   "Put a number on it, slide 2",
-   "Put a number on it, slide 3",
-   "Put a number on it, slide 4",
-   "Put a number on it, slide 5"
-  ]
- }
+  "title": "Put a number on it",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": true,
+    "text": "Everyone else on the video call was fake. The employee still sent about $25 million.\n\nEarly in 2024, a staff member at Arup's Hong Kong office got a message that claimed to be from the company's UK finance chief, about a confidential transaction.\n\nThen came a video call with the \"CFO\" and other colleagues. Arup later confirmed that fake voices and images were used.\n\nOver several transfers, HK$200 million left the company. The staff member found out only after checking with head office. Arup said none of its internal systems were compromised.\n\nNobody broke into a computer. They broke into trust.\n\nYou don't need to be a big firm for this. The same trick can arrive as a voice note from your \"boss\" or a \"client\" who needs an urgent payment.\n\n1. Agree a rule now: no payment because of a call, message or video alone.\n\n2. Confirm on a second channel you already had: a number you saved before, or in person.\n\n3. Give your team a code word for real urgent requests.\n\n4. Slow down when someone says \"confidential\" and \"urgent\" in the same breath.\n\n5. Make sure no single person can move large amounts alone.\n\nA phone call to check costs nothing.\n\nWho in your business can move money today without a second person?",
+    "media": "media/li-day.png"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Two people say \"I'm sure\". One means 9 out of 10. The other means a bit more than half. Same word, completely different risk.\n\nWhat are you sure about today, and what's the real number?\n\nIt runs on testnet, with no real money. Follow @defi_ring_master to watch it being built, and share this with someone who builds.\n\n#buildinpublic #startup #fintech #crypto #productdesign",
+    "media": [
+      "ig/1300-1.jpg",
+      "ig/1300-2.jpg",
+      "ig/1300-3.jpg",
+      "ig/1300-4.jpg",
+      "ig/1300-5.jpg"
+    ],
+    "alt": [
+      "Put a number on it, slide 1",
+      "Put a number on it, slide 2",
+      "Put a number on it, slide 3",
+      "Put a number on it, slide 4",
+      "Put a number on it, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

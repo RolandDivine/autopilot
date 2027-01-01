@@ -1,31 +1,32 @@
 {
- "title": "The Friday demo",
- "kind": "building builders",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": true,
-  "text": "Today is Quitter's Day, the second Friday in January. It's when many people are said to drop their new year goals.\n\nI don't think they are lazy. I think they made a promise that only works on a good day.\n\n\"Two hours every morning\" dies the first time you sleep badly.\n\nTry building it this way.\n\n1. Set the smallest version. Ten minutes. One message. One page.\n\n2. Tie it to something you already do. After coffee. After prayers. After the school run.\n\n3. Never miss twice. One missed day is an accident. Two is the start of a new habit.\n\n4. Count the days, not the results. Results come late.\n\nNobody builds a company in one great week. They build it on the ordinary days when nothing seems to happen.\n\nWhat is the smallest version of your goal?",
-  "media": "media/li-day.png"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Friday is a good day to show unfinished work.\n\nPick one person who would actually use the thing. Give them the rough version and say only this: \"Please try to do X with it. I won't help you.\"\n\nWho will you show, and what will you ask them to do?\n\nLike it, save it and follow @defi_ring_master. Share this with a builder who has been hiding their work.\n\n#entrepreneurship #startup #sidehustle #buildinpublic #founder",
-  "media": [
-   "ig/1300-1.jpg",
-   "ig/1300-2.jpg",
-   "ig/1300-3.jpg",
-   "ig/1300-4.jpg",
-   "ig/1300-5.jpg"
-  ],
-  "alt": [
-   "The Friday demo, slide 1",
-   "The Friday demo, slide 2",
-   "The Friday demo, slide 3",
-   "The Friday demo, slide 4",
-   "The Friday demo, slide 5"
-  ]
- }
+  "title": "The Friday demo",
+  "kind": "building builders",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": true,
+    "text": "Today is Quitter's Day, the second Friday in January. It's when many people are said to drop their new year goals.\n\nI don't think they are lazy. I think they made a promise that only works on a good day.\n\n\"Two hours every morning\" dies the first time you sleep badly.\n\nTry building it this way.\n\n1. Set the smallest version. Ten minutes. One message. One page.\n\n2. Tie it to something you already do. After coffee. After prayers. After the school run.\n\n3. Never miss twice. One missed day is an accident. Two is the start of a new habit.\n\n4. Count the days, not the results. Results come late.\n\nNobody builds a company in one great week. They build it on the ordinary days when nothing seems to happen.\n\nWhat is the smallest version of your goal?",
+    "media": "media/li-day.png"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Friday is a good day to show unfinished work.\n\nPick one person who would actually use the thing. Give them the rough version and say only this: \"Please try to do X with it. I won't help you.\"\n\nWho will you show, and what will you ask them to do?\n\nLike it, save it and follow @defi_ring_master. Share this with a builder who has been hiding their work.\n\n#entrepreneurship #startup #sidehustle #buildinpublic #founder",
+    "media": [
+      "ig/1300-1.jpg",
+      "ig/1300-2.jpg",
+      "ig/1300-3.jpg",
+      "ig/1300-4.jpg",
+      "ig/1300-5.jpg"
+    ],
+    "alt": [
+      "The Friday demo, slide 1",
+      "The Friday demo, slide 2",
+      "The Friday demo, slide 3",
+      "The Friday demo, slide 4",
+      "The Friday demo, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

@@ -1,30 +1,31 @@
 {
- "title": "What $100 a month asks of you",
- "kind": "money basics",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "People ask how much money they need to start investing. I think the better question is how many months in a row they can do it.\n\nSay you put away $100 a month. After a year you have put in $1,200. That number won't change your life.\n\nWhat changes is you. You learned to pay yourself before the month eats everything. You watched prices fall and didn't panic. You read about the thing you own.\n\nNow when your income grows, the habit is already there to receive it.\n\nIf $100 is too much, use $10. The first year is training.\n\nTwo things come first: money for emergencies, and expensive debt. Investing while you pay 30% on a loan is running up a moving staircase that goes down.\n\nThis is education, not financial advice. All investments can lose value.\n\nWhat amount could you keep up for twelve months without stopping?",
-  "media": "media/li-1600.png",
-  "media_title": "Start with the habit, not the amount."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "People ask how much money they need to start investing. I think the better question is how many months in a row they can do it.\n\nWhat amount could you keep up for twelve months without stopping?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\nEducation, not financial advice.\n\n#moneytips #personalfinance #investing #financialliteracy #wealthbuilding",
-  "media": [
-   "ig/1600-1.jpg",
-   "ig/1600-2.jpg",
-   "ig/1600-3.jpg",
-   "ig/1600-4.jpg"
-  ],
-  "alt": [
-   "What $100 a month asks of you, slide 1",
-   "What $100 a month asks of you, slide 2",
-   "What $100 a month asks of you, slide 3",
-   "What $100 a month asks of you, slide 4"
-  ]
- }
+  "title": "What $100 a month asks of you",
+  "kind": "money basics",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "People ask how much money they need to start investing. I think the better question is how many months in a row they can do it.\n\nSay you put away $100 a month. After a year you have put in $1,200. That number won't change your life.\n\nWhat changes is you. You learned to pay yourself before the month eats everything. You watched prices fall and didn't panic. You read about the thing you own.\n\nNow when your income grows, the habit is already there to receive it.\n\nIf $100 is too much, use $10. The first year is training.\n\nTwo things come first: money for emergencies, and expensive debt. Investing while you pay 30% on a loan is running up a moving staircase that goes down.\n\nThis is education, not financial advice. All investments can lose value.\n\nWhat amount could you keep up for twelve months without stopping?",
+    "media": "media/li-1600.png",
+    "media_title": "Start with the habit, not the amount."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "People ask how much money they need to start investing. I think the better question is how many months in a row they can do it.\n\nWhat amount could you keep up for twelve months without stopping?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\nEducation, not financial advice.\n\n#moneytips #personalfinance #investing #financialliteracy #wealthbuilding",
+    "media": [
+      "ig/1600-1.jpg",
+      "ig/1600-2.jpg",
+      "ig/1600-3.jpg",
+      "ig/1600-4.jpg"
+    ],
+    "alt": [
+      "What $100 a month asks of you, slide 1",
+      "What $100 a month asks of you, slide 2",
+      "What $100 a month asks of you, slide 3",
+      "What $100 a month asks of you, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

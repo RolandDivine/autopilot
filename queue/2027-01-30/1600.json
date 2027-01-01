@@ -1,32 +1,33 @@
 {
- "title": "The question for your next month",
- "kind": "coaching",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "Answer this before Monday: what would have to be true on the 28th of February for you to say, \"That was a good month\"?\n\nOne sentence. Make it something you could show to a stranger.\n\n\"I had ten real conversations with possible customers.\"\n\"I ran three times a week.\"\n\"I handed in the application.\"\n\nNow ask the second question: what will probably stop me?\n\nYou know the answer already, because it stopped you in January. The phone. The late nights. Saying yes to everyone.\n\nThen the third: what will I change this weekend so that it can't?\n\nThree questions, one page. That is a better plan than most companies have.\n\nIf you want someone to think it through with you, for your work or your team, write to me: rolanddivine15@gmail.com",
-  "media": "media/li-1600.png",
-  "media_title": "What would make it a good month?"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Answer this before Monday: what would have to be true on the 28th of February for you to say, \"That was a good month\"?\n\nThen the third: what will I change this weekend so that it can't?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\n#businesstips #coaching #entrepreneur #leadership #growth",
-  "media": [
-   "ig/1600-1.jpg",
-   "ig/1600-2.jpg",
-   "ig/1600-3.jpg",
-   "ig/1600-4.jpg",
-   "ig/1600-5.jpg"
-  ],
-  "alt": [
-   "The question for your next month, slide 1",
-   "The question for your next month, slide 2",
-   "The question for your next month, slide 3",
-   "The question for your next month, slide 4",
-   "The question for your next month, slide 5"
-  ]
- }
+  "title": "The question for your next month",
+  "kind": "coaching",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "Answer this before Monday: what would have to be true on the 28th of February for you to say, \"That was a good month\"?\n\nOne sentence. Make it something you could show to a stranger.\n\n\"I had ten real conversations with possible customers.\"\n\"I ran three times a week.\"\n\"I handed in the application.\"\n\nNow ask the second question: what will probably stop me?\n\nYou know the answer already, because it stopped you in January. The phone. The late nights. Saying yes to everyone.\n\nThen the third: what will I change this weekend so that it can't?\n\nThree questions, one page. That is a better plan than most companies have.\n\nIf you want someone to think it through with you, for your work or your team, write to me: rolanddivine15@gmail.com",
+    "media": "media/li-1600.png",
+    "media_title": "What would make it a good month?"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Answer this before Monday: what would have to be true on the 28th of February for you to say, \"That was a good month\"?\n\nThen the third: what will I change this weekend so that it can't?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who needs it.\n\n#businesstips #coaching #entrepreneur #leadership #growth",
+    "media": [
+      "ig/1600-1.jpg",
+      "ig/1600-2.jpg",
+      "ig/1600-3.jpg",
+      "ig/1600-4.jpg",
+      "ig/1600-5.jpg"
+    ],
+    "alt": [
+      "The question for your next month, slide 1",
+      "The question for your next month, slide 2",
+      "The question for your next month, slide 3",
+      "The question for your next month, slide 4",
+      "The question for your next month, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

@@ -1,31 +1,32 @@
 {
- "title": "Borrow a shelf",
- "kind": "building builders",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": true,
-  "text": "The repair was already written. It still cost about $320 million.\n\nOn 2 February 2022, someone attacked Wormhole, a bridge between blockchains. The code that closed the hole had been published hours earlier. It just wasn't live yet.\n\nYou don't need a blockchain company to make this mistake.\n\nThe invoice is written but not sent. The page is designed but not online. The hard message is still in drafts.\n\nIn your head it's done. For your customer, nothing has changed.\n\nThree habits help.\n\n1. Change the word \"done\" to \"live\". It's done when a customer can use it.\n\n2. Finish one thing before you open the next.\n\n3. End every Friday by asking: what is ready, but not out?\n\nWork that isn't out can't earn, can't protect and can't teach you anything.\n\nWhat is one thing you could make live today?",
-  "media": "media/li-day.png"
- },
- "instagram": {
-  "enabled": true,
-  "caption": "New builders often try to build two things at once: the product, and the place where people find it.\n\nWhose shelf could you borrow this month?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who is still designing their website.\n\n#entrepreneurship #startup #sidehustle #buildinpublic #founder",
-  "media": [
-   "ig/1300-1.jpg",
-   "ig/1300-2.jpg",
-   "ig/1300-3.jpg",
-   "ig/1300-4.jpg",
-   "ig/1300-5.jpg"
-  ],
-  "alt": [
-   "Borrow a shelf, slide 1",
-   "Borrow a shelf, slide 2",
-   "Borrow a shelf, slide 3",
-   "Borrow a shelf, slide 4",
-   "Borrow a shelf, slide 5"
-  ]
- }
+  "title": "Borrow a shelf",
+  "kind": "building builders",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": true,
+    "text": "The repair was already written. It still cost about $320 million.\n\nOn 2 February 2022, someone attacked Wormhole, a bridge between blockchains. The code that closed the hole had been published hours earlier. It just wasn't live yet.\n\nYou don't need a blockchain company to make this mistake.\n\nThe invoice is written but not sent. The page is designed but not online. The hard message is still in drafts.\n\nIn your head it's done. For your customer, nothing has changed.\n\nThree habits help.\n\n1. Change the word \"done\" to \"live\". It's done when a customer can use it.\n\n2. Finish one thing before you open the next.\n\n3. End every Friday by asking: what is ready, but not out?\n\nWork that isn't out can't earn, can't protect and can't teach you anything.\n\nWhat is one thing you could make live today?",
+    "media": "media/li-day.png"
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "New builders often try to build two things at once: the product, and the place where people find it.\n\nWhose shelf could you borrow this month?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who is still designing their website.\n\n#entrepreneurship #startup #sidehustle #buildinpublic #founder",
+    "media": [
+      "ig/1300-1.jpg",
+      "ig/1300-2.jpg",
+      "ig/1300-3.jpg",
+      "ig/1300-4.jpg",
+      "ig/1300-5.jpg"
+    ],
+    "alt": [
+      "Borrow a shelf, slide 1",
+      "Borrow a shelf, slide 2",
+      "Borrow a shelf, slide 3",
+      "Borrow a shelf, slide 4",
+      "Borrow a shelf, slide 5"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

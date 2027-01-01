@@ -1,30 +1,31 @@
 {
- "title": "The rejected list",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": false
- },
- "linkedin": {
-  "enabled": false,
-  "text": "Try keeping a list of every no you get this year.\n\nThe job. The client. The event that never answered. The bank. The person who said \"maybe later\" and meant never.\n\nIt sounds like a sad thing to own. It turns out to be useful.\n\nFirst, it proves you are asking. A short list usually means a careful year, and careful years don't change much.\n\nSecond, you start to see a pattern. Six of them stopped at the same question. That is worth knowing.\n\nThird, one day someone who is just starting will tell you they were rejected and want to give up. You will open your list and let them scroll.\n\nIt may be the most encouraging thing you ever show anyone.\n\nHow long is yours so far this year?\n\nFollow me, and share this with someone who got a no today.",
-  "media": "media/li-0730.png",
-  "media_title": "Keep a list of every no."
- },
- "instagram": {
-  "enabled": true,
-  "caption": "Try keeping a list of every no you get this year.\n\nThe job. The client. The event that never answered. The bank. The person who said \"maybe later\" and meant never.\n\nHow long is yours so far this year?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who got a no today.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
-  "media": [
-   "ig/0730-1.jpg",
-   "ig/0730-2.jpg",
-   "ig/0730-3.jpg",
-   "ig/0730-4.jpg"
-  ],
-  "alt": [
-   "The rejected list, slide 1",
-   "The rejected list, slide 2",
-   "The rejected list, slide 3",
-   "The rejected list, slide 4"
-  ]
- }
+  "title": "The rejected list",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false
+  },
+  "linkedin": {
+    "enabled": false,
+    "text": "Try keeping a list of every no you get this year.\n\nThe job. The client. The event that never answered. The bank. The person who said \"maybe later\" and meant never.\n\nIt sounds like a sad thing to own. It turns out to be useful.\n\nFirst, it proves you are asking. A short list usually means a careful year, and careful years don't change much.\n\nSecond, you start to see a pattern. Six of them stopped at the same question. That is worth knowing.\n\nThird, one day someone who is just starting will tell you they were rejected and want to give up. You will open your list and let them scroll.\n\nIt may be the most encouraging thing you ever show anyone.\n\nHow long is yours so far this year?\n\nFollow me, and share this with someone who got a no today.",
+    "media": "media/li-0730.png",
+    "media_title": "Keep a list of every no."
+  },
+  "instagram": {
+    "enabled": false,
+    "caption": "Try keeping a list of every no you get this year.\n\nThe job. The client. The event that never answered. The bank. The person who said \"maybe later\" and meant never.\n\nHow long is yours so far this year?\n\nLike it, save it and follow @defi_ring_master. Share this with someone who got a no today.\n\n#gen12 #selfgrowth #builders #mindset #purpose",
+    "media": [
+      "ig/0730-1.jpg",
+      "ig/0730-2.jpg",
+      "ig/0730-3.jpg",
+      "ig/0730-4.jpg"
+    ],
+    "alt": [
+      "The rejected list, slide 1",
+      "The rejected list, slide 2",
+      "The rejected list, slide 3",
+      "The rejected list, slide 4"
+    ],
+    "held": "one carousel a day (Roland, 1 Jan 2027)"
+  }
 }

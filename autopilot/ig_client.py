@@ -145,7 +145,7 @@ class InstagramClient:
         return self._publish(cid)
 
     def publish_reel(self, video_url, caption, share_to_feed=True, collaborators=None, thumb_offset=None,
-                     user_tags=None):
+                     user_tags=None, cover_url=None):
         """MP4 video as a Reel (vertical 9:16). Returns (media_id, permalink).
         collaborators: up to 3 usernames sent a Collab invite; user_tags: usernames tagged on the Reel;
         thumb_offset: cover frame in ms. If Instagram refuses collaborators/tags, retry without them."""
@@ -154,7 +154,9 @@ class InstagramClient:
             return "DRYRUN", None
         data = {"media_type": "REELS", "video_url": video_url, "caption": caption,
                 "share_to_feed": "true" if share_to_feed else "false"}
-        if thumb_offset is not None:
+        if cover_url:
+            data["cover_url"] = cover_url  # designed cover (JPEG); wins over thumb_offset
+        elif thumb_offset is not None:
             data["thumb_offset"] = str(int(thumb_offset))
         extra = {}
         if collaborators:

@@ -39,6 +39,8 @@ jobs:
         env:
           YT_ACCOUNT: ${{ inputs.account }}
           JOB: ${{ inputs.job }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
       - if: inputs.job == ''
         run: python scripts/yt_admin.py

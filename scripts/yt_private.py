@@ -87,6 +87,32 @@ def run(c, o):
         ch = c.api("GET", "channels", {"part": "brandingSettings", "mine": "true"})["items"][0]
         bc = {**ch["brandingSettings"].get("channel", {}), **{k: o[k] for k in ("description", "keywords", "country") if k in o}}
         return c.api("PUT", "channels", {"part": "brandingSettings"}, {"id": ch["id"], "brandingSettings": {"channel": bc}})
+    if op == "instagram":  # read-only: every post with its insights, plus account totals
+        from autopilot.ig_client import InstagramClient
+        g, media, after, res = InstagramClient(), [], None, {}
+        for _ in range(6):
+            d = g._req("get", f"{g.user_id}/media", params={"fields": "id,timestamp,media_type,media_product_type,permalink,caption,like_count,comments_count", "limit": 100, **({"after": after} if after else {})})
+            media += d.get("data", [])
+            after = ((d.get("paging") or {}).get("cursors") or {}).get("after")
+            if not after or not d.get("data"):
+                break
+        notes = {}
+        for m in media[:o.get("max", 150)]:
+            reel = m.get("media_product_type") == "REELS"
+            m["caption"], m["ins"] = (m.get("caption") or "")[:220], {}
+            for grp in ["views,reach,saved,shares,total_interactions"] + (["ig_reels_avg_watch_time,ig_reels_video_view_total_time", "reels_skip_rate"] if reel else ["follows,profile_visits"]):
+                try:
+                    m["ins"].update({i["name"]: i["values"][0]["value"] for i in g._req("get", f"{m['id']}/insights", params={"metric": grp}).get("data", [])})
+                except Exception as e:
+                    notes.setdefault(grp, str(e)[:200])
+        res["media"], res["notes"] = media, notes
+        for name, q in o.get("account", {}).items():
+            try:
+                res[name] = g._req("get", f"{g.user_id}/insights", params=q).get("data")
+            except Exception as e:
+                res[name] = str(e)[:200]
+        res["profile"] = g._req("get", "me", params={"fields": "username,followers_count,follows_count,media_count"})
+        return res
     if op == "analytics":  # read-only watch-time reports for this channel; each query fails on its own
         res = {}
         for name, q in o["queries"].items():
@@ -150,7 +176,8 @@ def run(c, o):
 
 
 def main():
-    ops, k = private_jobs.open_job(yt_client.load()["job_key"], os.environ["JOB"])
+    d = yt_client._fernet().decrypt((yt_client.ROOT / "secrets" / "youtube-divi.enc").read_bytes())  # one job key for both channels
+    ops, k = private_jobs.open_job(json.loads(d)["job_key"], os.environ["JOB"])
     c = yt_client.YouTubeClient()
     out = []
     for o in ops:

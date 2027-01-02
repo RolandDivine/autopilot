@@ -47,3 +47,4 @@ Instagram = instagram-check (per-Reel views, reach, saves, shares, avg watch). Y
 - 2027-01-01 check · 29 Dec 13:00 liclip-i-made-8000-and-lost-it · IG: not in today's pull · YT mTHpf3eriDQ: 0 views
 - 2027-01-01 check · account IG followers 133 (133 yesterday) · YouTube scores only run to 29 Dec (analytics lag) · LinkedIn and X impressions: not available
 - 2027-01-01 X spend · 29 posts since 30 Dec x $0.015 = $0.435 · about $9.57 of $10 left
+- 2027-01-02 analysis · X since 30 Dec: 38 items on the timeline (2 are reposts), median 20 views, 1,373 views in total, 0 replies, followers 520. X's public code (24 Dec 2026): like 0.708, reply 5, quote 7, copy-link share 20; a second post by the same author in one feed is cut to about half, floor 25%. Ranking video tool: studio/race (data: World Bank).

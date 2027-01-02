@@ -1,5 +1,159 @@
 [
  {
+  "created_at": "2027-01-02T08:02:31.000Z",
+  "edit_history_tweet_ids": [
+   "2139271104011149493"
+  ],
+  "id": "2139271104011149493",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 3,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "text": "Pick a problem small enough to reach by tomorrow.\n\n\"Fix education\" can't be tested this week. \"Help my cousin pass maths\" can."
+ },
+ {
+  "created_at": "2027-01-02T01:57:08.000Z",
+  "edit_history_tweet_ids": [
+   "2139179150758089107"
+  ],
+  "id": "2139179150758089107",
+  "in_reply_to_user_id": "261562450",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 9,
+   "like_count": 1,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "referenced_tweets": [
+   {
+    "id": "2139109417199276178",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@pokebeach So you pay twice: once for the crawling, once for the defence.\n\nIf AI answers had to show your link and send readers, would you let them back in?"
+ },
+ {
+  "created_at": "2027-01-02T01:56:20.000Z",
+  "edit_history_tweet_ids": [
+   "2139178948621676852"
+  ],
+  "id": "2139178948621676852",
+  "in_reply_to_user_id": "1873503414312644608",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 9,
+   "like_count": 1,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "referenced_tweets": [
+   {
+    "id": "2139084522411155515",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@crierlon Same with business apps. Ask the AI to build the settings page first, then change the numbers yourself.\n\nYou shouldn't need a prompt to move a price."
+ },
+ {
+  "created_at": "2027-01-02T01:55:56.000Z",
+  "edit_history_tweet_ids": [
+   "2139178851448094830"
+  ],
+  "id": "2139178851448094830",
+  "in_reply_to_user_id": "904036133549387776",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 252,
+   "like_count": 3,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "referenced_tweets": [
+   {
+    "id": "2139127147596017816",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@NicoLaqua You said it took 7 years. That's the part people should quote.\n\nIn those years, how often were you talking to customers?"
+ },
+ {
+  "created_at": "2027-01-02T01:55:38.000Z",
+  "edit_history_tweet_ids": [
+   "2139178773480095791"
+  ],
+  "id": "2139178773480095791",
+  "in_reply_to_user_id": "183749519",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 122,
+   "like_count": 1,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "referenced_tweets": [
+   {
+    "id": "2139086063172022613",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@paulg So the product they added later is carrying the graph. Did customers ask for it, or did the founders guess?"
+ },
+ {
+  "created_at": "2027-01-02T01:55:13.000Z",
+  "edit_history_tweet_ids": [
+   "2139178668702552270"
+  ],
+  "id": "2139178668702552270",
+  "in_reply_to_user_id": "1717671858521194496",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 3,
+   "like_count": 1,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "referenced_tweets": [
+   {
+    "id": "2139146627889688790",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@signulll Easy test: cancel the contract.\n\nIf the software keeps working, it was a startup. If everything stops, it was consulting."
+ },
+ {
+  "created_at": "2027-01-02T01:54:47.000Z",
+  "edit_history_tweet_ids": [
+   "2139178560497528989"
+  ],
+  "id": "2139178560497528989",
+  "in_reply_to_user_id": "906230721513181184",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 3,
+   "like_count": 1,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "referenced_tweets": [
+   {
+    "id": "2139089284019712211",
+    "type": "replied_to"
+   }
+  ],
+  "text": "@coinbureau Look at BTC and XRP side by side. 44% down needs 77%. 60% down needs 149%.\n\nA bit more loss, almost double the climb."
+ },
+ {
   "created_at": "2027-01-01T21:02:51.000Z",
   "edit_history_tweet_ids": [
    "2139105091911115132"
@@ -7,7 +161,7 @@
   "id": "2139105091911115132",
   "public_metrics": {
    "bookmark_count": 0,
-   "impression_count": 64,
+   "impression_count": 75,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -39,7 +193,7 @@
   "id": "2139067311571025999",
   "public_metrics": {
    "bookmark_count": 0,
-   "impression_count": 12,
+   "impression_count": 14,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -55,7 +209,7 @@
   "id": "2138992109109829973",
   "public_metrics": {
    "bookmark_count": 0,
-   "impression_count": 3,
+   "impression_count": 4,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -372,1481 +526,5 @@
    "retweet_count": 0
   },
   "text": "How long until 2027 reaches you?\n\nSydney is already there. Open this and it counts down to midnight where you are:\nhttps://t.co/pt0cwtX3qn\n\nReply with your city and your hours left."
- },
- {
-  "created_at": "2026-12-31T11:02:39.000Z",
-  "edit_history_tweet_ids": [
-   "2138591658950168848"
-  ],
-  "id": "2138591658950168848",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 6,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "Finish one small thing before midnight.\n\nSend the message. Fix the page. Return the book.\n\nWalk into 2027 as a person who finishes."
- },
- {
-  "created_at": "2026-12-31T10:03:49.000Z",
-  "edit_history_tweet_ids": [
-   "2138576855318016457"
-  ],
-  "id": "2138576855318016457",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 11,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "Power rarely belongs to the person doing the most work. It often belongs to the person who owns the system everyone else depends on. @elonmusk"
- },
- {
-  "created_at": "2026-12-31T10:02:42.000Z",
-  "edit_history_tweet_ids": [
-   "2138576575037628790"
-  ],
-  "id": "2138576575037628790",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 39,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "Don't compete with AI. Manage it.\n\nIn May 2026, AI was the top reason US companies gave for layoffs. Repetitive, easy-to-check tasks go first.\n\nLearn one tool deeply, hand it the boring work, and get known for judgement and trust. https://t.co/ulTbCHu1VF"
- },
- {
-  "created_at": "2026-12-31T10:01:56.000Z",
-  "edit_history_tweet_ids": [
-   "2138576380254101536"
-  ],
-  "id": "2138576380254101536",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 0,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 1
-  },
-  "referenced_tweets": [
-   {
-    "id": "2138576338944393530",
-    "type": "retweeted"
-   }
-  ],
-  "text": "RT @RolandDivine2: You don't need to be the smartest person in the room to become the most successful person in it."
- },
- {
-  "created_at": "2026-12-31T10:01:46.000Z",
-  "edit_history_tweet_ids": [
-   "2138576338944393530"
-  ],
-  "id": "2138576338944393530",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 15,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 1
-  },
-  "text": "You don't need to be the smartest person in the room to become the most successful person in it."
- },
- {
-  "created_at": "2026-12-31T08:02:00.000Z",
-  "edit_history_tweet_ids": [
-   "2138546199045226574"
-  ],
-  "id": "2138546199045226574",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 10,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "A useful question for the last day of the year:\n\nWhat did I keep doing in 2026 only because I had already started it?"
- },
- {
-  "created_at": "2026-12-30T21:03:03.000Z",
-  "edit_history_tweet_ids": [
-   "2138380367648194986"
-  ],
-  "id": "2138380367648194986",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 100,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "\"The boss was on the call\" is no longer proof of anything.\n\nIn 2024, a finance worker at Arup sent about $25 million after a video meeting where everyone else was a deepfake.\n\nBig payments need a second check on a different channel. https://t.co/1qPo7CaLoZ"
- },
- {
-  "created_at": "2026-12-30T20:01:05.000Z",
-  "edit_history_tweet_ids": [
-   "2138364775289721080"
-  ],
-  "id": "2138364775289721080",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 16,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "A year of waiting and a year of learning take the same twelve months.\n\nOnly one leaves you with a skill."
- },
- {
-  "created_at": "2026-12-30T18:32:31.000Z",
-  "edit_history_tweet_ids": [
-   "2138342486481272900"
-  ],
-  "id": "2138342486481272900",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 20,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "Everybody is writing goals this week.\n\nTry this first: write down the one thing that kept breaking your goals in 2026.\n\nFix that, and half the list fixes itself."
- },
- {
-  "created_at": "2026-12-30T16:02:05.000Z",
-  "edit_history_tweet_ids": [
-   "2138304628915929502"
-  ],
-  "id": "2138304628915929502",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 17,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "Make the habit so small that a bad day can't kill it.\n\nTen minutes. One page. One call."
- },
- {
-  "created_at": "2026-12-30T14:02:33.000Z",
-  "edit_history_tweet_ids": [
-   "2138274547266695270"
-  ],
-  "id": "2138274547266695270",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 62,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "Your most-used excuse of 2026 is worth more than your top 5 wins.\n\nGive any AI chat 10 real moments from your year, wins and losses. Ask for the excuse you repeat and a theme for 2027.\n\nTell it to be honest, not nice. https://t.co/Dp9LZpwUR5"
- },
- {
-  "created_at": "2026-12-30T13:05:34.000Z",
-  "edit_history_tweet_ids": [
-   "2138260205863612803"
-  ],
-  "id": "2138260205863612803",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 67,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "I turned $8,000 into $150 by chasing my losses.\n\nOne coin reached $3,000 and I held on, thinking about what was already gone. A day later it was worth $100.\n\nWrite your exit before you buy. The market doesn't know what you lost. https://t.co/7NsEGdq7Fx"
- },
- {
-  "created_at": "2026-12-30T11:36:05.000Z",
-  "edit_history_tweet_ids": [
-   "2138237684632162402"
-  ],
-  "id": "2138237684632162402",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 104,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "I made $8,000 in three days from one coin.\n\nMaking money and keeping money are two different skills. I only had one of them.\n\nPart two, how it became $150, comes later today. My true story. Education, not financial advice. https://t.co/OPOU73iADv"
- },
- {
-  "created_at": "2026-12-30T11:18:18.000Z",
-  "edit_history_tweet_ids": [
-   "2138233211260190782"
-  ],
-  "id": "2138233211260190782",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 89,
-   "like_count": 2,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "The cloud is not in the sky. It is a building.\n\nOne cabinet inside it pulls about as much power as 80 space heaters, and it has to be cooled every second.\n\nEvery question you ask AI has a physical cost. Leaders who plan for AI should plan for that too. https://t.co/dmT7yiQtKl"
- },
- {
-  "created_at": "2026-12-30T11:02:02.000Z",
-  "edit_history_tweet_ids": [
-   "2138229116919029969"
-  ],
-  "id": "2138229116919029969",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 125,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "GEN 12 has one job: build builders.\n\nNot fans. People who see a problem and take the first step to fix it, with whatever they have today.\n\nFollow if that's you."
- },
- {
-  "created_at": "2026-10-12T18:00:48.000Z",
-  "edit_history_tweet_ids": [
-   "2109705862470353133"
-  ],
-  "id": "2109705862470353133",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 2,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109705850881441935",
-    "type": "replied_to"
-   }
-  ],
-  "text": "2-minute task: ask any AI assistant to \"explain my job to a 10-year-old in 3 sentences.\" Then mark what it got wrong.\n\nLesson 2 (how AI assistants work) drops tomorrow."
- },
- {
-  "created_at": "2026-10-12T18:00:45.000Z",
-  "edit_history_tweet_ids": [
-   "2109705850881441935"
-  ],
-  "id": "2109705850881441935",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 0,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109705839263289510",
-    "type": "replied_to"
-   }
-  ],
-  "text": "The mental model I use: a very fast intern.\n\nIt drafts. You decide.\n\nGive it context, check its facts, own the result."
- },
- {
-  "created_at": "2026-10-12T18:00:43.000Z",
-  "edit_history_tweet_ids": [
-   "2109705839263289510"
-  ],
-  "id": "2109705839263289510",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 1,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109705827607282006",
-    "type": "replied_to"
-   }
-  ],
-  "text": "So it's great at: drafting, summarising, explaining, brainstorming.\n\nIt struggles with: exact facts it has no source for, today's news (unless it can search), and admitting it doesn't know."
- },
- {
-  "created_at": "2026-10-12T18:00:40.000Z",
-  "edit_history_tweet_ids": [
-   "2109705827607282006"
-  ],
-  "id": "2109705827607282006",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 10,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109705815666168182",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Chat assistants work by predicting the next word, again and again.\n\nAsk \"the capital of Nigeria is…\" and \"Abuja\" is by far the most likely next word."
- },
- {
-  "created_at": "2026-10-12T18:00:37.000Z",
-  "edit_history_tweet_ids": [
-   "2109705815666168182"
-  ],
-  "id": "2109705815666168182",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 23,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "AI from zero, lesson 1 of 100.\n\nAI isn't magic, and it isn't a person. It's software that learned patterns from a huge number of examples."
- },
- {
-  "created_at": "2026-10-12T12:01:34.000Z",
-  "edit_history_tweet_ids": [
-   "2109615456101491028"
-  ],
-  "id": "2109615456101491028",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 3,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109615444307144913",
-    "type": "replied_to"
-   }
-  ],
-  "text": "2-minute task: list 3 things you paid for this week. Who stood in the middle each time?\n\nLesson 2 (what a blockchain is) drops Wednesday."
- },
- {
-  "created_at": "2026-10-12T12:01:31.000Z",
-  "edit_history_tweet_ids": [
-   "2109615444307144913"
-  ],
-  "id": "2109615444307144913",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 0,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109615432495997190",
-    "type": "replied_to"
-   }
-  ],
-  "text": "That's why crypto exists:\n\n→ value without a middleman\n→ supply rules anyone can check\n→ open to anyone with internet\n\nIt is not risk-free. Prices swing hard. We'll cover risk properly."
- },
- {
-  "created_at": "2026-10-12T12:01:28.000Z",
-  "edit_history_tweet_ids": [
-   "2109615432495997190"
-  ],
-  "id": "2109615432495997190",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 5,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109615420735099084",
-    "type": "replied_to"
-   }
-  ],
-  "text": "In 2008, someone called Satoshi Nakamoto published a 9-page paper: \"Bitcoin: A Peer-to-Peer Electronic Cash System.\"\n\nThe idea: send value person to person, with no bank in the middle."
- },
- {
-  "created_at": "2026-10-12T12:01:25.000Z",
-  "edit_history_tweet_ids": [
-   "2109615420735099084"
-  ],
-  "id": "2109615420735099084",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 2,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109615408911360120",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Most of your money runs through middlemen: your bank, the central bank, the government.\n\nThey keep it working. They can also print more, delay a transfer or freeze an account."
- },
- {
-  "created_at": "2026-10-12T12:01:22.000Z",
-  "edit_history_tweet_ids": [
-   "2109615408911360120"
-  ],
-  "id": "2109615408911360120",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 9,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2109615396282388780",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Money does 3 jobs:\n\n→ pay for things\n→ keep value over time\n→ put a price on things\n\nWhen money stops doing one of these well, people go looking for alternatives."
- },
- {
-  "created_at": "2026-10-12T12:01:19.000Z",
-  "edit_history_tweet_ids": [
-   "2109615396282388780"
-  ],
-  "id": "2109615396282388780",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 18,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Starting something today: crypto from zero.\n\n100 short lessons. No jargon. No \"buy this.\"\n\nLesson 1 isn't about crypto at all. It's about money."
- },
- {
-  "created_at": "2026-10-12T08:48:33.000Z",
-  "edit_history_tweet_ids": [
-   "2109566883720749537"
-  ],
-  "id": "2109566883720749537",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 47,
-   "like_count": 2,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "text": "The prediction market industry now hinges on one word.\n\nSwap → CFTC, one federal rulebook.\nBet → state gambling law, 50 rulebooks.\n\nLast week the NFL told the Supreme Court \"bet.\" The CFTC proposed \"swap.\" Kalshi responds Nov 9."
- },
- {
-  "created_at": "2026-09-16T14:01:50.000Z",
-  "edit_history_tweet_ids": [
-   "2100223639673074105"
-  ],
-  "id": "2100223639673074105",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 8,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2100223638427386042",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Don’t just consume information. Evaluate it. What is the source? What is the evidence? What decision should this information actually change?"
- },
- {
-  "created_at": "2026-09-16T14:01:50.000Z",
-  "edit_history_tweet_ids": [
-   "2100223638427386042"
-  ],
-  "id": "2100223638427386042",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 16,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "We live in an economy where attention moves faster than verification. The ability to separate signal from noise is now an economic skill."
- },
- {
-  "created_at": "2026-09-16T09:01:38.000Z",
-  "edit_history_tweet_ids": [
-   "2100148092385337433"
-  ],
-  "id": "2100148092385337433",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 6,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2100148091085115653",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Knowledge matters when it changes decisions. Ask: what is inflation doing to my cash, my debt, my investments and my future purchasing power?"
- },
- {
-  "created_at": "2026-09-16T09:01:38.000Z",
-  "edit_history_tweet_ids": [
-   "2100148091085115653"
-  ],
-  "id": "2100148091085115653",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 23,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Financial literacy isn't knowing the definition of inflation. It's knowing what inflation does to savings, salary, debt, investments and purchasing power."
- },
- {
-  "created_at": "2026-09-15T18:01:55.000Z",
-  "edit_history_tweet_ids": [
-   "2099921672128074202"
-  ],
-  "id": "2099921672128074202",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 9,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2099921670815277310",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Global markets expand the ceiling on income. The key is making your skill measurable, reliable and easy for a distant customer to buy."
- },
- {
-  "created_at": "2026-09-15T18:01:55.000Z",
-  "edit_history_tweet_ids": [
-   "2099921670815277310"
-  ],
-  "id": "2099921670815277310",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 21,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "A local skill becomes much more valuable when it can serve a global market. Don’t ask only, “What can I do?” Ask, “Who outside my country will pay for it?”"
- },
- {
-  "created_at": "2026-09-15T14:01:20.000Z",
-  "edit_history_tweet_ids": [
-   "2099861125764469104"
-  ],
-  "id": "2099861125764469104",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 6,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2099861124308951197",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Remote work changes the geography of opportunity. A skilled person can serve a global customer without first relocating to the customer's country."
- },
- {
-  "created_at": "2026-09-15T14:01:20.000Z",
-  "edit_history_tweet_ids": [
-   "2099861124308951197"
-  ],
-  "id": "2099861124308951197",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 19,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "The biggest advantage of remote work isn't working from a bedroom. It's removing geography from the income equation and widening access to opportunity."
- },
- {
-  "created_at": "2026-09-15T09:01:15.000Z",
-  "edit_history_tweet_ids": [
-   "2099785607098642527"
-  ],
-  "id": "2099785607098642527",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 3,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2099785605953527912",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Motivation can start the journey, but opportunity determines how far someone can go. Build systems that turn capable young people into productive economic participants."
- },
- {
-  "created_at": "2026-09-15T09:01:15.000Z",
-  "edit_history_tweet_ids": [
-   "2099785605953527912"
-  ],
-  "id": "2099785605953527912",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 17,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Young Nigerians don't only need more motivation. They need more access: capital, skills, global markets and reliable infrastructure."
- },
- {
-  "created_at": "2026-09-14T18:03:31.000Z",
-  "edit_history_tweet_ids": [
-   "2099559684600459566"
-  ],
-  "id": "2099559684600459566",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 3,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2099559683480576383",
-    "type": "replied_to"
-   }
-  ],
-  "text": "An economy can grow on paper while households feel poorer. Economic health is ultimately experienced through purchasing power and daily costs."
- },
- {
-  "created_at": "2026-09-14T18:03:31.000Z",
-  "edit_history_tweet_ids": [
-   "2099559683480576383"
-  ],
-  "id": "2099559683480576383",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 16,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "When people talk about Nigeria's economy, don't look only at GDP. Look at income, prices, transport, housing, energy and access to credit."
- },
- {
-  "created_at": "2026-09-14T14:01:22.000Z",
-  "edit_history_tweet_ids": [
-   "2099498747264704621"
-  ],
-  "id": "2099498747264704621",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 0,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2099498745872212389",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Good governance fixes both people and systems. Blaming one person without fixing the mechanism can leave the same failure waiting for the next person."
- },
- {
-  "created_at": "2026-09-14T14:01:22.000Z",
-  "edit_history_tweet_ids": [
-   "2099498745872212389"
-  ],
-  "id": "2099498745872212389",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 15,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Accountability isn't only asking leaders who is responsible. It's also asking what system allowed the failure—and what changes prevent it happening again."
- },
- {
-  "created_at": "2026-09-14T09:01:12.000Z",
-  "edit_history_tweet_ids": [
-   "2099423207971242201"
-  ],
-  "id": "2099423207971242201",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 1,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2099423206650098147",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Personality can drive attention, but evidence should drive conclusions. Better public debate starts with better questions."
- },
- {
-  "created_at": "2026-09-14T09:01:12.000Z",
-  "edit_history_tweet_ids": [
-   "2099423206650098147"
-  ],
-  "id": "2099423206650098147",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 22,
-   "like_count": 2,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 1
-  },
-  "text": "Political debate becomes more useful when we move from “Who said it?” to “What evidence supports it, and what policy changes the outcome?”"
- },
- {
-  "created_at": "2026-09-13T18:01:42.000Z",
-  "edit_history_tweet_ids": [
-   "2099196840390336745"
-  ],
-  "id": "2099196840390336745",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 4,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2099196839262118165",
-    "type": "replied_to"
-   }
-  ],
-  "text": "The interface gets attention. The underlying payment infrastructure keeps the customer. Reliability is a product feature."
- },
- {
-  "created_at": "2026-09-13T18:01:42.000Z",
-  "edit_history_tweet_ids": [
-   "2099196839262118165"
-  ],
-  "id": "2099196839262118165",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 20,
-   "like_count": 2,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Fintech competition isn't really about the prettiest app. It's who can move money reliably, cheaply and safely at scale."
- },
- {
-  "created_at": "2026-09-13T14:01:30.000Z",
-  "edit_history_tweet_ids": [
-   "2099136390025888108"
-  ],
-  "id": "2099136390025888108",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 2,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2099136388914352200",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Payments are ultimately a trust business. Great UX gets attention; reliable settlement is what keeps customers."
- },
- {
-  "created_at": "2026-09-13T14:01:29.000Z",
-  "edit_history_tweet_ids": [
-   "2099136388914352200"
-  ],
-  "id": "2099136388914352200",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 15,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "The best payment app isn't the one with the most features. It's the one that makes the user's most important transaction feel safe, fast and predictable."
- },
- {
-  "created_at": "2026-09-13T09:01:31.000Z",
-  "edit_history_tweet_ids": [
-   "2099060899273207873"
-  ],
-  "id": "2099060899273207873",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 1,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2099060898140733783",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Before buying any asset, understand the demand thesis: who needs it, why they need it, and what could invalidate that thesis."
- },
- {
-  "created_at": "2026-09-13T09:01:31.000Z",
-  "edit_history_tweet_ids": [
-   "2099060898140733783"
-  ],
-  "id": "2099060898140733783",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 20,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Don’t ask only, “Will Bitcoin go up?” Ask, “Why does Bitcoin have value to the person buying it?” Understanding the thesis matters more than chasing the chart."
- },
- {
-  "created_at": "2026-09-12T18:01:49.000Z",
-  "edit_history_tweet_ids": [
-   "2098834480337146135"
-  ],
-  "id": "2098834480337146135",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 1,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2098834479238258736",
-    "type": "replied_to"
-   }
-  ],
-  "text": "The bigger opportunity may be payments rather than speculation: settlement, remittances, treasury movement and cross-border commerce."
- },
- {
-  "created_at": "2026-09-12T18:01:48.000Z",
-  "edit_history_tweet_ids": [
-   "2098834479238258736"
-  ],
-  "id": "2098834479238258736",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 16,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Stablecoins are becoming interesting not because they are “crypto,” but because they can move money across borders quickly and programmatically."
- },
- {
-  "created_at": "2026-09-12T14:01:50.000Z",
-  "edit_history_tweet_ids": [
-   "2098774085618512049"
-  ],
-  "id": "2098774085618512049",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 4,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2098774084528046386",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Visibility tells you people are looking. Fundamentals tell you whether there is something worth staying for. Never confuse the two."
- },
- {
-  "created_at": "2026-09-12T14:01:49.000Z",
-  "edit_history_tweet_ids": [
-   "2098774084528046386"
-  ],
-  "id": "2098774084528046386",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 21,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "A token trending on X is not the same as strong fundamentals. Trend = attention. Fundamentals = utility, liquidity, users, incentives and execution."
- },
- {
-  "created_at": "2026-09-12T09:01:29.000Z",
-  "edit_history_tweet_ids": [
-   "2098698501886443817"
-  ],
-  "id": "2098698501886443817",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 4,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2098698500909248828",
-    "type": "replied_to"
-   }
-  ],
-  "text": "If the game isn’t enjoyable without speculation, the token is doing too much of the product’s job. Sustainable economies support a strong product; they shouldn’t replace one."
- },
- {
-  "created_at": "2026-09-12T09:01:29.000Z",
-  "edit_history_tweet_ids": [
-   "2098698500909248828"
-  ],
-  "id": "2098698500909248828",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 32,
-   "like_count": 2,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "The mistake in crypto gaming is asking, “How much can I earn?” Better question: why keep playing if the token disappeared tomorrow?"
- },
- {
-  "created_at": "2026-09-11T18:02:57.000Z",
-  "edit_history_tweet_ids": [
-   "2098472380137865533"
-  ],
-  "id": "2098472380137865533",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 2,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2098472379072561360",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Learn the tool, then attach it to a valuable outcome: faster research, better analysis, lower costs, stronger sales, better systems. Skills compound when tied to results."
- },
- {
-  "created_at": "2026-09-11T18:02:57.000Z",
-  "edit_history_tweet_ids": [
-   "2098472379072561360"
-  ],
-  "id": "2098472379072561360",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 12,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "The safest career strategy in an AI economy isn’t avoiding AI. It’s learning to use AI to produce outcomes other people will pay for."
- },
- {
-  "created_at": "2026-09-11T14:01:22.000Z",
-  "edit_history_tweet_ids": [
-   "2098411581075787781"
-  ],
-  "id": "2098411581075787781",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 1,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2098411579893068036",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Don’t compete with automation at repetitive tasks. Learn to use it, supervise it, improve the process, and solve problems it cannot define."
- },
- {
-  "created_at": "2026-09-11T14:01:21.000Z",
-  "edit_history_tweet_ids": [
-   "2098411579893068036"
-  ],
-  "id": "2098411579893068036",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 13,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Automation doesn’t always eliminate jobs first. It often eliminates tasks first. The valuable worker is the one who can redesign the workflow after automation arrives."
- },
- {
-  "created_at": "2026-09-11T09:01:56.000Z",
-  "edit_history_tweet_ids": [
-   "2098336227715956866"
-  ],
-  "id": "2098336227715956866",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 3,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2098336226025545734",
-    "type": "replied_to"
-   }
-  ],
-  "text": "A secure environment protects more than lives. It protects farms, businesses, jobs, supply chains and household income. Security policy has economic consequences."
- },
- {
-  "created_at": "2026-09-11T09:01:56.000Z",
-  "edit_history_tweet_ids": [
-   "2098336226025545734"
-  ],
-  "id": "2098336226025545734",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 18,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Security isn’t only a military problem. When people cannot safely farm, trade or travel, insecurity becomes an economic productivity problem too."
- },
- {
-  "created_at": "2026-09-10T18:02:16.000Z",
-  "edit_history_tweet_ids": [
-   "2098109817051066790"
-  ],
-  "id": "2098109817051066790",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 2,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2098109815851458861",
-    "type": "replied_to"
-   }
-  ],
-  "text": "A cheap meal is not really cheap if the hidden cost is illness. Better information helps consumers make better decisions and rewards responsible businesses."
- },
- {
-  "created_at": "2026-09-10T18:02:15.000Z",
-  "edit_history_tweet_ids": [
-   "2098109815851458861"
-  ],
-  "id": "2098109815851458861",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 17,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Food safety isn’t only a consumer problem. It’s an information problem. People need clear signals about ingredients, handling, storage and source—not just low prices."
- },
- {
-  "created_at": "2026-09-10T14:01:33.000Z",
-  "edit_history_tweet_ids": [
-   "2098049242329686402"
-  ],
-  "id": "2098049242329686402",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 1,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2098049241004265768",
-    "type": "replied_to"
-   }
-  ],
-  "text": "A useful filter: Who said it? What is the evidence? Who benefits if I believe it? Those three questions eliminate a surprising amount of noise."
- },
- {
-  "created_at": "2026-09-10T14:01:33.000Z",
-  "edit_history_tweet_ids": [
-   "2098049241004265768"
-  ],
-  "id": "2098049241004265768",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 9,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "The faster information travels, the more expensive misinformation becomes. Digital trust starts with one habit: ask who published the claim and what evidence supports it."
- },
- {
-  "created_at": "2026-09-10T09:01:30.000Z",
-  "edit_history_tweet_ids": [
-   "2097973731570160072"
-  ],
-  "id": "2097973731570160072",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 4,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2097973730349641858",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Before reacting to a fintech claim, check the company’s official channels, regulator notices, and the original source. Speed is not evidence."
- },
- {
-  "created_at": "2026-09-10T09:01:30.000Z",
-  "edit_history_tweet_ids": [
-   "2097973730349641858"
-  ],
-  "id": "2097973730349641858",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 14,
-   "like_count": 0,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "A viral fintech claim can move millions before anyone verifies it. In fast markets, verification is part of risk management—not an optional extra."
- },
- {
-  "created_at": "2026-09-08T21:01:13.000Z",
-  "edit_history_tweet_ids": [
-   "2097430078216864127"
-  ],
-  "id": "2097430078216864127",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 3,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2097430077080252745",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Curiosity protects you.\n\nOverconfidence usually doesn't."
- },
- {
-  "created_at": "2026-09-08T21:01:13.000Z",
-  "edit_history_tweet_ids": [
-   "2097430077080252745"
-  ],
-  "id": "2097430077080252745",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 17,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "The most dangerous crypto user isn't the beginner.\n\nIt's the person who thinks they already understand everything."
- },
- {
-  "created_at": "2026-09-08T20:40:53.000Z",
-  "edit_history_tweet_ids": [
-   "2097424961669337414"
-  ],
-  "id": "2097424961669337414",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 6,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2097424960574697683",
-    "type": "replied_to"
-   }
-  ],
-  "text": "The faster money moves, the faster mistakes compound."
- },
- {
-  "created_at": "2026-09-08T20:40:53.000Z",
-  "edit_history_tweet_ids": [
-   "2097424960574697683"
-  ],
-  "id": "2097424960574697683",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 18,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Financial literacy matters even more when the financial system moves at internet speed."
- },
- {
-  "created_at": "2026-09-08T20:21:01.000Z",
-  "edit_history_tweet_ids": [
-   "2097419962235146401"
-  ],
-  "id": "2097419962235146401",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 2,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2097419960976855440",
-    "type": "replied_to"
-   }
-  ],
-  "text": "If you can't explain the source of the yield, you probably shouldn't be relying on it."
- },
- {
-  "created_at": "2026-09-08T20:21:01.000Z",
-  "edit_history_tweet_ids": [
-   "2097419960976855440"
-  ],
-  "id": "2097419960976855440",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 12,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "Before asking how much you can make in DeFi, ask where the yield actually comes from."
- },
- {
-  "created_at": "2026-09-08T20:01:38.000Z",
-  "edit_history_tweet_ids": [
-   "2097415082229551334"
-  ],
-  "id": "2097415082229551334",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 3,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2097415081101238530",
-    "type": "replied_to"
-   }
-  ],
-  "text": "Changing the technology doesn't automatically change human incentives."
- },
- {
-  "created_at": "2026-09-08T20:01:38.000Z",
-  "edit_history_tweet_ids": [
-   "2097415081101238530"
-  ],
-  "id": "2097415081101238530",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 14,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "A new financial system can still have old problems.\n\nOpacity.\nBad incentives.\nPoor risk management.\n\nCrypto doesn't automatically eliminate them."
- },
- {
-  "created_at": "2026-09-08T19:40:55.000Z",
-  "edit_history_tweet_ids": [
-   "2097409867854066112"
-  ],
-  "id": "2097409867854066112",
-  "in_reply_to_user_id": "3324836436",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 1,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 0
-  },
-  "referenced_tweets": [
-   {
-    "id": "2097409866683781192",
-    "type": "replied_to"
-   }
-  ],
-  "text": "The technology becomes more interesting when you look beyond the token and examine the rails underneath it."
- },
- {
-  "created_at": "2026-09-08T19:40:54.000Z",
-  "edit_history_tweet_ids": [
-   "2097409866683781192"
-  ],
-  "id": "2097409866683781192",
-  "public_metrics": {
-   "bookmark_count": 0,
-   "impression_count": 6,
-   "like_count": 1,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 0
-  },
-  "text": "When international payments are difficult, a 24/7 global financial rail starts looking less like speculation.\n\nAnd more like infrastructure."
  }
 ]

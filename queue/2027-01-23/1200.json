@@ -1,16 +1,17 @@
 {
- "title": "Read your three worst reviews with a cup",
- "kind": "business",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Read your three worst reviews with a cup of tea.\n\nIgnore the tone. Write down what happened. Ask if it could happen again tomorrow."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Read your three worst reviews with a cup",
+  "kind": "business",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Read your three worst reviews with a cup of tea.\n\nIgnore the tone. Write down what happened. Ask if it could happen again tomorrow."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

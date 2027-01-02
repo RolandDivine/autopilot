@@ -1,20 +1,21 @@
 {
- "title": "Day 8: both lines",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "The day it started to look like the idea in our heads.\n\n24 September: before you place a trade, the chart draws two lines. Where it would end. Where it would pay in full.\n\nThe question changes from \"Will I win?\" to \"Am I okay with both?\"",
-    "media": [
-     "ig/1300-2.jpg",
-     "ig/1300-3.jpg"
-    ]
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Day 8: both lines",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "The day it started to look like the idea in our heads.\n\n24 September: before you place a trade, the chart draws two lines. Where it would end. Where it would pay in full.\n\nThe question changes from \"Will I win?\" to \"Am I okay with both?\"",
+        "media": [
+          "ig/1300-2.jpg",
+          "ig/1300-3.jpg"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

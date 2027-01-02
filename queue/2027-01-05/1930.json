@@ -1,16 +1,17 @@
 {
- "title": "Book me",
- "kind": "hire",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "What I can do for you in 2027:\n\n1. Speak on AI, money and building companies\n2. Help your team choose where AI fits, and where it doesn't\n3. Teach your people to make videos with AI\n\nrolanddivine15@gmail.com"
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Book me",
+  "kind": "hire",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "What I can do for you in 2027:\n\n1. Speak on AI, money and building companies\n2. Help your team choose where AI fits, and where it doesn't\n3. Teach your people to make videos with AI\n\nrolanddivine15@gmail.com"
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

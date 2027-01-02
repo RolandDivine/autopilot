@@ -1,16 +1,17 @@
 {
- "title": "Friday test",
- "kind": "building builders",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Tomorrow is Friday. Let one person use what you made.\n\nDon't explain it. Write down the first place they stop.\n\nThat's your work for next week."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Friday test",
+  "kind": "building builders",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Tomorrow is Friday. Let one person use what you made.\n\nDon't explain it. Write down the first place they stop.\n\nThat's your work for next week."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

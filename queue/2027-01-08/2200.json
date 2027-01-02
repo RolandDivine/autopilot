@@ -1,19 +1,20 @@
 {
- "title": "kobo13",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Diversification is boring because its job is to keep you in the game.\n\nEmeka, in this cartoon, put all his savings into one coin. It fell 90% in a month.\n\nAsk before you invest: would I be okay if this went to zero?",
-    "media": [
-     "../../assets/reels/kobo-money-part-13-hook.mp4"
-    ]
-   }
-  ]
- }
+  "title": "kobo13",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Diversification is boring because its job is to keep you in the game.\n\nEmeka, in this cartoon, put all his savings into one coin. It fell 90% in a month.\n\nAsk before you invest: would I be okay if this went to zero?",
+        "media": [
+          "../../assets/reels/kobo-money-part-13-hook.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

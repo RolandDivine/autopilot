@@ -1,0 +1,18 @@
+{
+ "approved": true,
+ "title": "money-sent-home",
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "People working abroad sent India about $151 billion in 2025. No country gets more.\n\nWhat helps a country more: aid, or family sending money home?",
+    "media": [
+     "media/money-sent-home.mp4"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

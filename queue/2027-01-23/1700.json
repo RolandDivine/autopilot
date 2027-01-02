@@ -1,16 +1,17 @@
 {
- "title": "You don't hate running. You hate looking",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "You don't hate running. You hate looking for the socks.\n\nFix the first five minutes."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "You don't hate running. You hate looking",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "You don't hate running. You hate looking for the socks.\n\nFix the first five minutes."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

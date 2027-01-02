@@ -1,20 +1,21 @@
 {
- "title": "Day 10: show it",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "If you wait for perfect, nobody sees it.\n\n14 October: we made a test version, no real money, with a short tour. It wasn't perfect.\n\nWhatever you're making, build the test version first.\n\nThe sample chapter. The one day menu. The class of four.",
-    "media": [
-     "ig/1300-1.jpg",
-     "ig/1300-3.jpg"
-    ]
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Day 10: show it",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "If you wait for perfect, nobody sees it.\n\n14 October: we made a test version, no real money, with a short tour. It wasn't perfect.\n\nWhatever you're making, build the test version first.\n\nThe sample chapter. The one day menu. The class of four.",
+        "media": [
+          "ig/1300-1.jpg",
+          "ig/1300-3.jpg"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

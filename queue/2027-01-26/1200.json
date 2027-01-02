@@ -1,16 +1,17 @@
 {
- "title": "Keep a list of every no you get this yea",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Keep a list of every no you get this year.\n\nA short list usually means you didn't ask."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Keep a list of every no you get this yea",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Keep a list of every no you get this year.\n\nA short list usually means you didn't ask."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

@@ -1,20 +1,21 @@
 {
- "title": "Day 9: the screen must be true",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "If the screen says it, the app has to do it.\n\n10 October: the product had changed, and some figures hadn't caught up. So we went through them and fixed them.\n\nA beautiful design can't save a wrong number. People believe beautiful things.",
-    "media": [
-     "ig/1300-1.jpg",
-     "ig/1300-2.jpg"
-    ]
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Day 9: the screen must be true",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "If the screen says it, the app has to do it.\n\n10 October: the product had changed, and some figures hadn't caught up. So we went through them and fixed them.\n\nA beautiful design can't save a wrong number. People believe beautiful things.",
+        "media": [
+          "ig/1300-1.jpg",
+          "ig/1300-2.jpg"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

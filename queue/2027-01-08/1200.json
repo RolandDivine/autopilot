@@ -1,16 +1,17 @@
 {
- "title": "Show it to one person before the weekend",
- "kind": "building",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Show it to one person before the weekend.\n\nNot for praise. Watch where they get stuck. That's your next task."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Show it to one person before the weekend",
+  "kind": "building",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Show it to one person before the weekend.\n\nNot for praise. Watch where they get stuck. That's your next task."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

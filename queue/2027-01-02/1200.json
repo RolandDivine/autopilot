@@ -1,16 +1,17 @@
 {
- "title": "The small return",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Missed a day? Do the small version tomorrow.\n\nDon't try to pay back what you missed. That debt is why people quit."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "The small return",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Missed a day? Do the small version tomorrow.\n\nDon't try to pay back what you missed. That debt is why people quit."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

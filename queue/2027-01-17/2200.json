@@ -1,19 +1,20 @@
 {
- "title": "ex20",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Nobody famous wants to double your Bitcoin.\n\nThe livestream is an old interview or a deepfake, the channel is stolen, and the happy comments are bots.\n\nYou don't need to investigate. The promise to multiply your money is the scam.",
-    "media": [
-     "../../assets/reels/ex20-fakegiveaway-hook.mp4"
-    ]
-   }
-  ]
- }
+  "title": "ex20",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Nobody famous wants to double your Bitcoin.\n\nThe livestream is an old interview or a deepfake, the channel is stolen, and the happy comments are bots.\n\nYou don't need to investigate. The promise to multiply your money is the scam.",
+        "media": [
+          "../../assets/reels/ex20-fakegiveaway-hook.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

@@ -1,16 +1,17 @@
 {
- "title": "Stop asking \"Is it good?\"  Ask \"Where di",
- "kind": "coaching",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Stop asking \"Is it good?\"\n\nAsk \"Where did you first get confused?\"\n\nThe first gets you a compliment. The second gets you a better product."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Stop asking \"Is it good?\"  Ask \"Where di",
+  "kind": "coaching",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Stop asking \"Is it good?\"\n\nAsk \"Where did you first get confused?\"\n\nThe first gets you a compliment. The second gets you a better product."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

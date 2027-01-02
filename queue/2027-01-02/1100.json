@@ -1,19 +1,20 @@
 {
- "title": "ten",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "The name says 500. The money says ten.\n\nAbout $39 of every $100 in an S&P 500 fund sat in ten companies in October 2026. That can help you or hurt you, but you should know it before you call it diversified.\n\nEducation, not financial advice.",
-    "media": [
-     "../../studio/explainers/ten-giants-one-building/ten-giants-one-building.mp4"
-    ]
-   }
-  ]
- }
+  "title": "ten",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "The name says 500. The money says ten.\n\nAbout $39 of every $100 in an S&P 500 fund sat in ten companies in October 2026. That can help you or hurt you, but you should know it before you call it diversified.\n\nEducation, not financial advice.",
+        "media": [
+          "../../studio/explainers/ten-giants-one-building/ten-giants-one-building.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

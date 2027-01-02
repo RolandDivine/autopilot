@@ -1,0 +1,18 @@
+{
+ "approved": true,
+ "title": "world-developers",
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "India had 4 million developers on GitHub in 2020. It now has 29 million.\n\nThe US has 35 million.\n\nWhich year does India pass the US?",
+    "media": [
+     "media/world-developers.mp4"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

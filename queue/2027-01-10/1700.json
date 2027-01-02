@@ -1,16 +1,17 @@
 {
- "title": "Point at something that exists because o",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Point at something that exists because of you and didn't exist on 1 January.\n\nThat's the only scoreboard I trust."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Point at something that exists because o",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Point at something that exists because of you and didn't exist on 1 January.\n\nThat's the only scoreboard I trust."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

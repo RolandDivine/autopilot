@@ -1,16 +1,17 @@
 {
- "title": "A factory boss found 76 faulty fridges a",
- "kind": "business",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "A factory boss found 76 faulty fridges and smashed them in front of everyone.\n\nHe could have sent a memo.\n\nPeople believe your standard when they see what it costs you."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "A factory boss found 76 faulty fridges a",
+  "kind": "business",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "A factory boss found 76 faulty fridges and smashed them in front of everyone.\n\nHe could have sent a memo.\n\nPeople believe your standard when they see what it costs you."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

@@ -1,19 +1,20 @@
 {
- "title": "ex14",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Your phone number is a terrible password.\n\nIf a scammer convinces your network to move it to a new SIM, your login codes go with it.\n\nAdd a PIN to your mobile account and move important logins from SMS to an authenticator app.",
-    "media": [
-     "../../assets/reels/ex14-simswap-hook.mp4"
-    ]
-   }
-  ]
- }
+  "title": "ex14",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Your phone number is a terrible password.\n\nIf a scammer convinces your network to move it to a new SIM, your login codes go with it.\n\nAdd a PIN to your mobile account and move important logins from SMS to an authenticator app.",
+        "media": [
+          "../../assets/reels/ex14-simswap-hook.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

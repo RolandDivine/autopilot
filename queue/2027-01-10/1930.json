@@ -1,17 +1,18 @@
 {
- "title": "Before any investment, answer this in one sentence:",
- "kind": "x text",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Before any investment, answer this in one sentence:\n\nWhat would make me sell?\n\nIf you don't know yet, wait until you do.\n\nEducation, not financial advice."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- },
- "note": "moved from 1 Jan 1700 on 31 Dec 2026: 1 Jan had 13 X posts, cap is 9"
+  "title": "Before any investment, answer this in one sentence:",
+  "kind": "x text",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Before any investment, answer this in one sentence:\n\nWhat would make me sell?\n\nIf you don't know yet, wait until you do.\n\nEducation, not financial advice."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  },
+  "note": "moved from 1 Jan 1700 on 31 Dec 2026: 1 Jan had 13 X posts, cap is 9"
 }

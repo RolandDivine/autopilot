@@ -1,16 +1,17 @@
 {
- "title": "A janitor in Vermont left about $8 milli",
- "kind": "money",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "A janitor in Vermont left about $8 million.\n\nNo big salary. Shares he understood, held for decades.\n\nHe's one man, not a promise. But look what time can do."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "A janitor in Vermont left about $8 milli",
+  "kind": "money",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "A janitor in Vermont left about $8 million.\n\nNo big salary. Shares he understood, held for decades.\n\nHe's one man, not a promise. But look what time can do."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

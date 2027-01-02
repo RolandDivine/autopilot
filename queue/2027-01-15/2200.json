@@ -1,19 +1,20 @@
 {
- "title": "trend-voiceclone",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Love is what this scam attacks. Being clever won't save you.\n\nA mother heard her daughter's voice asking for help and lost $5,400. It was a clone.\n\nHanging up on family feels cruel. Agree today that calling back is allowed.",
-    "media": [
-     "../../assets/reels/trend-voiceclone.mp4"
-    ]
-   }
-  ]
- }
+  "title": "trend-voiceclone",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Love is what this scam attacks. Being clever won't save you.\n\nA mother heard her daughter's voice asking for help and lost $5,400. It was a clone.\n\nHanging up on family feels cruel. Agree today that calling back is allowed.",
+        "media": [
+          "../../assets/reels/trend-voiceclone.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

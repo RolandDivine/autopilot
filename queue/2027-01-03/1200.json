@@ -1,16 +1,17 @@
 {
- "title": "Leverage is not skill",
- "kind": "money basics",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Leverage makes a good decision bigger and a bad decision bigger.\n\nIt never makes the decision better.\n\nEducation, not financial advice."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Leverage is not skill",
+  "kind": "money basics",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Leverage makes a good decision bigger and a bad decision bigger.\n\nIt never makes the decision better.\n\nEducation, not financial advice."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

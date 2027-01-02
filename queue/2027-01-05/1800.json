@@ -1,0 +1,18 @@
+{
+ "approved": true,
+ "title": "world-economies",
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "In 1990 China's economy was smaller than Canada's.\n\nIn 2010 it passed Japan. Now only the US is bigger.\n\nWill China get to number 1? Yes or no.",
+    "media": [
+     "media/world-economies.mp4"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

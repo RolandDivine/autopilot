@@ -1,16 +1,17 @@
 {
- "title": "Want a big stage? Get good in a living r",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Want a big stage? Get good in a living room with four people first.\n\nIf you forget everything, only four people know."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Want a big stage? Get good in a living r",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Want a big stage? Get good in a living room with four people first.\n\nIf you forget everything, only four people know."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

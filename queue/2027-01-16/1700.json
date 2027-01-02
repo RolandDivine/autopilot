@@ -1,16 +1,17 @@
 {
- "title": "You're not a better builder because you'",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "You're not a better builder because you're exhausted. You're a slower one."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "You're not a better builder because you'",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "You're not a better builder because you're exhausted. You're a slower one."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

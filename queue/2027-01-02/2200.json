@@ -1,19 +1,20 @@
 {
- "title": "wall",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Your job is a wall of tasks. AI takes bricks, not walls.\n\nThe UN's labour agency thinks jobs changing is more likely than jobs vanishing.\n\nList ten things you do. Give one dull one to AI this week. Get better at one that needs trust.",
-    "media": [
-     "../../studio/explainers/the-wall-of-tasks/the-wall-of-tasks.mp4"
-    ]
-   }
-  ]
- }
+  "title": "wall",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Your job is a wall of tasks. AI takes bricks, not walls.\n\nThe UN's labour agency thinks jobs changing is more likely than jobs vanishing.\n\nList ten things you do. Give one dull one to AI this week. Get better at one that needs trust.",
+        "media": [
+          "../../studio/explainers/the-wall-of-tasks/the-wall-of-tasks.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

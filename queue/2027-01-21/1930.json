@@ -1,20 +1,21 @@
 {
- "title": "Day 6: doubt your own numbers",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "The most important build day had nothing to show.\n\n14 September: no new screen. We went back and checked our own maths, and corrected it.\n\nBy late December, 288 automatic checks ran on the code.\n\nIf it deals with numbers, somebody has to doubt them.",
-    "media": [
-     "ig/1300-1.jpg",
-     "ig/1300-3.jpg"
-    ]
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Day 6: doubt your own numbers",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "The most important build day had nothing to show.\n\n14 September: no new screen. We went back and checked our own maths, and corrected it.\n\nBy late December, 288 automatic checks ran on the code.\n\nIf it deals with numbers, somebody has to doubt them.",
+        "media": [
+          "ig/1300-1.jpg",
+          "ig/1300-3.jpg"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

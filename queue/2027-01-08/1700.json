@@ -1,16 +1,17 @@
 {
- "title": "Everyone plans the entry. Few plan the e",
- "kind": "money",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Everyone plans the entry. Few plan the exit.\n\nBefore you buy anything, ask who has to be willing to buy it from you on a bad day."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Everyone plans the entry. Few plan the e",
+  "kind": "money",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Everyone plans the entry. Few plan the exit.\n\nBefore you buy anything, ask who has to be willing to buy it from you on a bad day."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

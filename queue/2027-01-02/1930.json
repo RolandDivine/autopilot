@@ -1,16 +1,17 @@
 {
- "title": "Ten tasks",
- "kind": "ai consulting",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Your company doesn't need an AI strategy first.\n\nIt needs a list of the ten tasks your people hate.\n\nStart there. The strategy will write itself."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Ten tasks",
+  "kind": "ai consulting",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Your company doesn't need an AI strategy first.\n\nIt needs a list of the ten tasks your people hate.\n\nStart there. The strategy will write itself."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

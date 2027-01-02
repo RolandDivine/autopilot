@@ -1,17 +1,18 @@
 {
- "title": "You are a builder the day you ask someone about their proble",
- "kind": "x text",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "You are a builder the day you ask someone about their problem and write down the answer.\n\nThe company can come later."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- },
- "note": "moved from 1 Jan 0900 on 31 Dec 2026: 1 Jan had 13 X posts, cap is 9"
+  "title": "You are a builder the day you ask someone about their proble",
+  "kind": "x text",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "You are a builder the day you ask someone about their problem and write down the answer.\n\nThe company can come later."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  },
+  "note": "moved from 1 Jan 0900 on 31 Dec 2026: 1 Jan had 13 X posts, cap is 9"
 }

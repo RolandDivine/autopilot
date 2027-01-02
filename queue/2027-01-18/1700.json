@@ -1,16 +1,17 @@
 {
- "title": "Look at what you're waiting for.  Does s",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Look at what you're waiting for.\n\nDoes someone really have to say yes, or do you just want company if it goes wrong?"
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Look at what you're waiting for.  Does s",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Look at what you're waiting for.\n\nDoes someone really have to say yes, or do you just want company if it goes wrong?"
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

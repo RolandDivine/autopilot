@@ -1,19 +1,20 @@
 {
- "title": "ex11",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "AI is a fast assistant. Stop using it as an expert witness.\n\nWhen the real answer isn't clear, a chatbot can produce something that only sounds right.\n\nMy rule for any quote or number it gives: unproven until I've seen it somewhere else.",
-    "media": [
-     "../../assets/reels/ex11-hallucination-cut-hook.mp4"
-    ]
-   }
-  ]
- }
+  "title": "ex11",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "AI is a fast assistant. Stop using it as an expert witness.\n\nWhen the real answer isn't clear, a chatbot can produce something that only sounds right.\n\nMy rule for any quote or number it gives: unproven until I've seen it somewhere else.",
+        "media": [
+          "../../assets/reels/ex11-hallucination-cut-hook.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

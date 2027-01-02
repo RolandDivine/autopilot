@@ -1,16 +1,17 @@
 {
- "title": "Same crash, two endings.  She had six mo",
- "kind": "money",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Same crash, two endings.\n\nShe had six months of cash and no loan. He borrowed, and rent was due.\n\nShe wasn't braver. She was prepared."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Same crash, two endings.  She had six mo",
+  "kind": "money",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Same crash, two endings.\n\nShe had six months of cash and no loan. He borrowed, and rent was due.\n\nShe wasn't braver. She was prepared."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

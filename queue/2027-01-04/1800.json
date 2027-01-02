@@ -1,0 +1,18 @@
+{
+ "approved": true,
+ "title": "programming-languages",
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "TypeScript passed Java on GitHub in 2023. Since early 2025 its use has more than doubled.\n\nIf you could teach a beginner only one of these languages, which would it be?",
+    "media": [
+     "media/programming-languages.mp4"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

@@ -1,16 +1,17 @@
 {
- "title": "If you had to move countries with one ba",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "If you had to move countries with one bag, which of your skills would still work there?\n\nAdd one of those this year."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "If you had to move countries with one ba",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "If you had to move countries with one bag, which of your skills would still work there?\n\nAdd one of those this year."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

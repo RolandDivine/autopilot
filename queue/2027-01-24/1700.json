@@ -1,16 +1,17 @@
 {
- "title": "When you leave a room, people finish you",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "When you leave a room, people finish your sentence for you.\n\nYou can't write it. You can only give them evidence."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "When you leave a room, people finish you",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "When you leave a room, people finish your sentence for you.\n\nYou can't write it. You can only give them evidence."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

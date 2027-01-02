@@ -1,16 +1,17 @@
 {
- "title": "\"We use AI\" is not a plan.  Which ten ta",
- "kind": "ai",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "\"We use AI\" is not a plan.\n\nWhich ten tasks do your people hate? Start with the one that happens every week and looks the same every time."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "\"We use AI\" is not a plan.  Which ten ta",
+  "kind": "ai",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "\"We use AI\" is not a plan.\n\nWhich ten tasks do your people hate? Start with the one that happens every week and looks the same every time."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

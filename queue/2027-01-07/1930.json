@@ -1,16 +1,17 @@
 {
- "title": "Founder rule",
- "kind": "builders",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "A founder's week in one test:\n\nDid someone outside your team use the thing, pay for the thing or complain about the thing?\n\nIf none of those happened, you were busy. You weren't building."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Founder rule",
+  "kind": "builders",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "A founder's week in one test:\n\nDid someone outside your team use the thing, pay for the thing or complain about the thing?\n\nIf none of those happened, you were busy. You weren't building."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

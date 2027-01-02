@@ -1,19 +1,20 @@
 {
- "title": "kobo12",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Waiting for the perfect dip is often a polite way of never starting.\n\nA fixed amount on the same day each month doesn't promise profit. It removes the guessing.\n\nOnly use money you won't need for years. Education, not financial advice.",
-    "media": [
-     "../../assets/reels/kobo-money-part-12-hook.mp4"
-    ]
-   }
-  ]
- }
+  "title": "kobo12",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Waiting for the perfect dip is often a polite way of never starting.\n\nA fixed amount on the same day each month doesn't promise profit. It removes the guessing.\n\nOnly use money you won't need for years. Education, not financial advice.",
+        "media": [
+          "../../assets/reels/kobo-money-part-12-hook.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

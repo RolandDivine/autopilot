@@ -1,19 +1,20 @@
 {
- "title": "kobo11",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "A stablecoin is a road. Don't live on it.\n\nIt can bring a freelancer's pay across borders in minutes. But the company behind it keeps the interest, and the coin can slip below a dollar.\n\nMove money with it. Save somewhere else.",
-    "media": [
-     "../../assets/reels/kobo-money-part-11-hook.mp4"
-    ]
-   }
-  ]
- }
+  "title": "kobo11",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "A stablecoin is a road. Don't live on it.\n\nIt can bring a freelancer's pay across borders in minutes. But the company behind it keeps the interest, and the coin can slip below a dollar.\n\nMove money with it. Save somewhere else.",
+        "media": [
+          "../../assets/reels/kobo-money-part-11-hook.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

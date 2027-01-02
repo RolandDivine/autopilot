@@ -1,16 +1,17 @@
 {
- "title": "Last Friday of January.  Tell me one thi",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Last Friday of January.\n\nTell me one thing you finished. Don't make it smaller than it is."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Last Friday of January.  Tell me one thi",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Last Friday of January.\n\nTell me one thing you finished. Don't make it smaller than it is."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

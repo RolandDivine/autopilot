@@ -1,0 +1,29 @@
+// node race2.js <name> info|still t,t|go     config: <name>.json (title, data per step, notes, end question)
+const {createCanvas,GlobalFonts}=require('../node_modules/@napi-rs/canvas');const fs=require('fs'),{spawn}=require('child_process');
+for(const[f,n]of[['../anton.ttf','Anton'],['../inter.ttf','Inter'],['/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf','Emoji']])GlobalFonts.registerFromPath(f,n);
+const V=JSON.parse(fs.readFileSync(process.argv[2]+'.json')),D=V.d,W=1080,H=1920,N=7,LIME='#C6FF3D',ks=Object.keys(D),n=D[ks[0]].length,Y0=V.y0,Y1=Y0+(n-1)*V.st;
+const NM={US:'United States',CN:'China',JP:'Japan',DE:'Germany',FR:'France',IT:'Italy',GB:'United Kingdom',CA:'Canada',ES:'Spain',RU:'Russia',BR:'Brazil',IN:'India',KR:'South Korea',MX:'Mexico',NG:'Nigeria',ZA:'South Africa',EG:'Egypt',DZ:'Algeria',MA:'Morocco',KE:'Kenya',ET:'Ethiopia',GH:'Ghana',TN:'Tunisia',UG:'Uganda',CM:'Cameroon',CI:"Côte d'Ivoire",TZ:'Tanzania',ID:'Indonesia',PK:'Pakistan',BD:'Bangladesh',PH:'Philippines',BE:'Belgium',TR:'Türkiye',PL:'Poland',GT:'Guatemala',VN:'Vietnam',AU:'Australia',UA:'Ukraine',NL:'Netherlands'};
+const COL={US:'#4f7cff',CN:'#e2453c',JP:'#f58aa8',DE:'#d9a92b',FR:'#5a8bff',IT:'#38b66a',GB:'#7a6cff',CA:'#ff6b5a',BR:'#35b04f',IN:'#ff8f2e',RU:'#7f9dd4',MX:'#1f9f78',NG:'#1fbf6b',ZA:'#ffb52e',EG:'#d8453c',DZ:'#38b6a5',MA:'#c0394a',KE:'#8d5636',ET:'#c9b52b',GH:'#7a8cff',TN:'#ff7a8a',UG:'#9a8cff',ID:'#d9534f',PK:'#2f9e6e',BD:'#3fa08a',PH:'#4f9fe0',KR:'#8fa4d8',ES:'#e0a030',JavaScript:'#e8c52a',Python:'#4b8bbe',Java:'#e0702a',TypeScript:'#3178c6','C++':'#c0508a',C:'#8a94b8',PHP:'#7a7fc8',Ruby:'#cc4a3c',Go:'#2bb5d0',Rust:'#b8704a','C#':'#5aa03c',Kotlin:'#a05ae0',Swift:'#f06a3c'};
+const CL=['#c25a9e','#38b6a5','#9a8cff','#ff8a3d','#5a8bff'];const flag=k=>[...k].map(c=>String.fromCodePoint(0x1F1E6+c.charCodeAt(0)-65)).join(''),cc=k=>/^[A-Z]{2}$/.test(k);
+const pace=y=>{let p=V.pace[0][1];for(const q of V.pace)if(y>=q[0])p=q[1];return p*V.st*(V.st<1?4:1)};const T=[0];for(let i=0;i<n-1;i++)T.push(T[i]+pace(Y0+i*V.st));const LEAD=.3,RUN=T[n-1],DUR=LEAD+RUN+4;
+const ix=t=>{t-=LEAD;if(t<=0)return 0;if(t>=RUN)return n-1;let i=0;while(T[i+1]<t)i++;return i+(t-T[i])/(T[i+1]-T[i])};const tOf=y=>{const u=(y-Y0)/V.st,a=Math.min(n-2,Math.floor(u));return LEAD+T[a]+(u-a)*(T[a+1]-T[a])};
+const val=(k,u)=>{const a=Math.floor(u),b=Math.min(n-1,a+1);return D[k][a]*(1-u+a)+D[k][b]*(u-a)};const P={};let F0=-1;const END=LEAD+RUN+.4;
+const cv=createCanvas(W,H),c=cv.getContext('2d');
+const txt=(s,x,y,z,f,font='Anton',al='left',o=0)=>{c.font=`${font=='Inter'?'800 ':''}${z}px ${font}`;c.textAlign=al;c.textBaseline='middle';if(o){c.lineJoin='round';c.lineWidth=o;c.strokeStyle='#0b1020';c.strokeText(s,x,y)}c.fillStyle=f;c.fillText(s,x,y)};
+const fit=(s,m,z,f='Anton')=>{c.font=`${f=='Inter'?'800 ':''}${z}px ${f}`;const w=c.measureText(s).width;return w>m?z*m/w:z};const rr=(x,y,w,h,r,f)=>{c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=f;c.fill()};
+const num=v=>V.pre+(V.dp<0?(v>=1?v.toFixed(2)+'M':Math.round(v*1000)+'K'):v.toFixed(V.dp)+V.post);
+function step(t){const u=ix(t);ks.map(k=>[k,val(k,u)]).sort((a,b)=>b[1]-a[1]).forEach(([k,v],i)=>{const q=P[k]=P[k]||{p:i};q.p+=(i-q.p)*(F0<0?1:.14);q.v=v});F0++}
+function draw(t){const u=ix(t),y=Y0+u*V.st,Yi=V.st<1?Math.floor(y+1e-6):Math.round(y);const G=c.createLinearGradient(0,0,0,H);G.addColorStop(0,'#141a3c');G.addColorStop(1,'#0b1020');c.fillStyle=G;c.fillRect(0,0,W,H);
+ txt(V.t,W/2,250,fit(V.t,960,88),'#fff','Anton','center');txt(V.s,W/2,346,fit(V.s,900,72),LIME,'Anton','center');
+ const mx=Math.max(...ks.map(k=>P[k].v)),X=70,BW=W-140,top=450,h=118,g=20;
+ for(const k of ks.filter(k=>P[k].p<N+.6).sort((a,b)=>(a==V.hi)-(b==V.hi)||P[b].p-P[a].p)){const q=P[k],yy=top+q.p*(h+g),al=Math.max(0,Math.min(1,(N-.35-q.p)*3));if(al<=0)continue;c.globalAlpha=al;const w=Math.max(cc(k)?122:60,(BW-235)*q.v/mx);rr(X,yy,w,h,18,COL[k]||CL[(k.charCodeAt(0)+k.length)%5]);if(k==V.hi){c.lineWidth=7;c.strokeStyle='#eaffd0';c.stroke()}
+  let nx=X+30;if(cc(k)){c.font='74px Emoji';c.textAlign='left';c.textBaseline='middle';c.fillText(flag(k),X+18,yy+h/2+4);nx=X+122}const nm=NM[k]||k;c.font='800 46px Inter';const ins=w>c.measureText(nm).width+nx-X+28,vs=num(q.v);
+  if(ins){txt(nm,nx,yy+h/2,46,'#fff','Inter','left',9);txt(vs,X+w+18,yy+h/2,60,'#fff','Anton')}else{txt(nm,X+w+18,yy+h/2-22,40,'#fff','Inter');txt(vs,X+w+18,yy+h/2+28,44,'#dfe6ff','Anton')}c.globalAlpha=1}
+ txt(String(Yi),W-70,1590,190,'rgba(255,255,255,.92)','Anton','right');const z=V.notes.find(q=>y>=q[0]&&y<q[1]),e=t>END;
+ if(z&&!e){const s=fit(z[2],470,62);c.font=s+'px Anton';const w=c.measureText(z[2]).width+70;rr(70,1535,w,110,24,LIME);txt(z[2],105,1592,s,'#0b1020')}
+ if(e){c.globalAlpha=Math.min(1,(t-END)/.3);rr(70,1490,540,170,28,LIME);V.q.forEach((s,i)=>txt(s,340,1540+i*72,fit(s,480,62),'#0b1020','Anton','center'));c.globalAlpha=1}
+ txt(V.src,70,1720,fit(V.src,930,31,'Inter'),'#b9c2e6','Inter');txt('@RolandDivine2',70,1766,31,'#b9c2e6','Inter')}
+const m=process.argv[3],fps=30;
+if(m=='info')console.log(JSON.stringify({DUR,bpm:V.bpm,marks:V.notes.map(q=>tOf(q[0])),end:END}));
+else if(m=='still'){const want=process.argv[4].split(',').map(x=>Math.round(x*DUR*fps));const mxf=Math.max(...want);for(let i=0;i<=mxf;i++){step(i/fps);if(want.includes(i)){draw(i/fps);fs.writeFileSync(`st/${process.argv[2]}_${want.indexOf(i)}.jpg`,cv.toBuffer('image/jpeg',88))}}}
+else(async()=>{const nf=Math.floor(DUR*fps);const ff=spawn('ffmpeg',['-y','-v','error','-f','rawvideo','-pix_fmt','rgba','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-crf','17','-preset','veryfast','-pix_fmt','yuv420p',process.argv[2]+'_v.mp4'],{stdio:['pipe','inherit','inherit']});for(let i=0;i<nf;i++){step(i/fps);draw(i/fps);const d=Buffer.from(c.getImageData(0,0,W,H).data.buffer);if(!ff.stdin.write(d))await new Promise(r=>ff.stdin.once('drain',r))}ff.stdin.end();await new Promise(r=>ff.on('close',r))})();

@@ -1,19 +1,20 @@
 {
- "title": "trend-deepfakevote",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "In an election, everyone with a phone is now an editor.\n\nA fake voice note can reach millions before anyone checks it.\n\nWho posted it first? Is a real news outlet reporting it? If you can't answer, don't forward it.",
-    "media": [
-     "../../assets/reels/trend-deepfakevote.mp4"
-    ]
-   }
-  ]
- }
+  "title": "trend-deepfakevote",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "In an election, everyone with a phone is now an editor.\n\nA fake voice note can reach millions before anyone checks it.\n\nWho posted it first? Is a real news outlet reporting it? If you can't answer, don't forward it.",
+        "media": [
+          "../../assets/reels/trend-deepfakevote.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

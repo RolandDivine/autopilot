@@ -1,16 +1,17 @@
 {
- "title": "The bug that posted twice",
- "kind": "building builders",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "We once had a bug that posted the same video twice.\n\nTwo runs started together, and neither knew about the other. Now a run has to claim the job before it posts.\n\nSmall teams have this bug too."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "The bug that posted twice",
+  "kind": "building builders",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "We once had a bug that posted the same video twice.\n\nTwo runs started together, and neither knew about the other. Now a run has to claim the job before it posts.\n\nSmall teams have this bug too."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

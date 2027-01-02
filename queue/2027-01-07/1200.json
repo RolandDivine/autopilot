@@ -1,16 +1,17 @@
 {
- "title": "Profit and cash",
- "kind": "money basics",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "A business can show a profit and still run out of cash.\n\nThe sale is in the books. The customer hasn't paid yet. The rent is due today.\n\nWatch both numbers."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Profit and cash",
+  "kind": "money basics",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "A business can show a profit and still run out of cash.\n\nThe sale is in the books. The customer hasn't paid yet. The rent is due today.\n\nWatch both numbers."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

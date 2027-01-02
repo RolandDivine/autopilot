@@ -1,19 +1,20 @@
 {
- "title": "trend-quantum",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "The best time to plan for a threat is while it's still theory.\n\nAs of November 2026, 6.26 million bitcoin had visible public keys. A strong enough quantum computer could, in theory, attack them.\n\nThat machine doesn't exist yet. No panic. Prepare.",
-    "media": [
-     "../../assets/reels/trend-quantum.mp4"
-    ]
-   }
-  ]
- }
+  "title": "trend-quantum",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "The best time to plan for a threat is while it's still theory.\n\nAs of November 2026, 6.26 million bitcoin had visible public keys. A strong enough quantum computer could, in theory, attack them.\n\nThat machine doesn't exist yet. No panic. Prepare.",
+        "media": [
+          "../../assets/reels/trend-quantum.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

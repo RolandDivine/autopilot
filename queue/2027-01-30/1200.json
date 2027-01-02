@@ -1,16 +1,17 @@
 {
- "title": "Don't add to February. Remove something ",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Don't add to February. Remove something first."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Don't add to February. Remove something ",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Don't add to February. Remove something first."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

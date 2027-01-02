@@ -1,16 +1,17 @@
 {
- "title": "Borrowed belief",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Some days you won't believe in yourself.\n\nBorrow the belief of the last person you helped. They have proof."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Borrowed belief",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Some days you won't believe in yourself.\n\nBorrow the belief of the last person you helped. They have proof."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

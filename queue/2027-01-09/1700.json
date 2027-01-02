@@ -1,16 +1,17 @@
 {
- "title": "\"I'm overwhelmed\" has no next step.  \"I ",
- "kind": "coaching",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "\"I'm overwhelmed\" has no next step.\n\n\"I spend nine hours a week on other people's requests\" has one."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "\"I'm overwhelmed\" has no next step.  \"I ",
+  "kind": "coaching",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "\"I'm overwhelmed\" has no next step.\n\n\"I spend nine hours a week on other people's requests\" has one."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

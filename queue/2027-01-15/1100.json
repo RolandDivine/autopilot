@@ -1,19 +1,20 @@
 {
- "title": "ex08",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "A Bitcoin ETF gives you the price. It doesn't give you the Bitcoin.\n\nYou get simplicity, and you accept a yearly fee, market hours and no keys.\n\nNeither choice is wrong. Not knowing which one you made is. Education, not financial advice.",
-    "media": [
-     "../../assets/reels/ex08-etf-cut-hook.mp4"
-    ]
-   }
-  ]
- }
+  "title": "ex08",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "A Bitcoin ETF gives you the price. It doesn't give you the Bitcoin.\n\nYou get simplicity, and you accept a yearly fee, market hours and no keys.\n\nNeither choice is wrong. Not knowing which one you made is. Education, not financial advice.",
+        "media": [
+          "../../assets/reels/ex08-etf-cut-hook.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

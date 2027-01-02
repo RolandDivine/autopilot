@@ -1,0 +1,18 @@
+{
+ "approved": true,
+ "title": "africa-developers",
+ "x": {
+  "enabled": true,
+  "posts": [
+   {
+    "text": "In 2020 Egypt had more developers on GitHub than Nigeria.\n\nToday Nigeria has 1.96 million accounts, the most in Africa.\n\nWho leads in 2030?",
+    "media": [
+     "media/africa-developers.mp4"
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "enabled": false
+ }
+}

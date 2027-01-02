@@ -1,19 +1,20 @@
 {
- "title": "trend-freeze",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Digital dollars have an off switch, and you don't hold it.\n\nAfter the October 2026 exchange hack, Tether froze $1.77 billion of USDT in hours. Good for victims. A lesson for everyone else.\n\nBitcoin can't be frozen. It can't be rescued either.",
-    "media": [
-     "../../assets/reels/trend-freeze.mp4"
-    ]
-   }
-  ]
- }
+  "title": "trend-freeze",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Digital dollars have an off switch, and you don't hold it.\n\nAfter the October 2026 exchange hack, Tether froze $1.77 billion of USDT in hours. Good for victims. A lesson for everyone else.\n\nBitcoin can't be frozen. It can't be rescued either.",
+        "media": [
+          "../../assets/reels/trend-freeze.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

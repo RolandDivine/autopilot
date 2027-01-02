@@ -1,16 +1,17 @@
 {
- "title": "Don't announce the goal to everyone.  Te",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Don't announce the goal to everyone.\n\nTell one person, and ask them to check on Friday."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Don't announce the goal to everyone.  Te",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Don't announce the goal to everyone.\n\nTell one person, and ask them to check on Friday."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

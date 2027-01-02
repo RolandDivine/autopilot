@@ -1,19 +1,20 @@
 {
- "title": "trend-extension",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "The AI tools you trust most are the best place to hide an attack.\n\nA fake AI coding extension sat in an official marketplace for 11 hours and left a back door on developers' computers.\n\nCheck the publisher. Give every tool the least access.",
-    "media": [
-     "../../assets/reels/trend-extension.mp4"
-    ]
-   }
-  ]
- }
+  "title": "trend-extension",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "The AI tools you trust most are the best place to hide an attack.\n\nA fake AI coding extension sat in an official marketplace for 11 hours and left a back door on developers' computers.\n\nCheck the publisher. Give every tool the least access.",
+        "media": [
+          "../../assets/reels/trend-extension.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

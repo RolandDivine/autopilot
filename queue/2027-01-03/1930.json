@@ -1,16 +1,17 @@
 {
- "title": "Ask the vendor",
- "kind": "ai consulting",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Before you buy any AI tool, ask the seller one question:\n\n\"What happens when it's wrong?\"\n\nIf the only answer is a smile, keep your wallet closed."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Ask the vendor",
+  "kind": "ai consulting",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Before you buy any AI tool, ask the seller one question:\n\n\"What happens when it's wrong?\"\n\nIf the only answer is a smile, keep your wallet closed."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

@@ -1,19 +1,20 @@
 {
- "title": "kobo14",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "One salary is one point of failure.\n\nThe answer isn't a course that promises millions. It's a skill you already have, sold small, next to your job.\n\nKeep that money in its own account, and set some aside for tax. Follow along.",
-    "media": [
-     "../../assets/reels/kobo-money-part-14-hook.mp4"
-    ]
-   }
-  ]
- }
+  "title": "kobo14",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "One salary is one point of failure.\n\nThe answer isn't a course that promises millions. It's a skill you already have, sold small, next to your job.\n\nKeep that money in its own account, and set some aside for tax. Follow along.",
+        "media": [
+          "../../assets/reels/kobo-money-part-14-hook.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

@@ -1,16 +1,17 @@
 {
- "title": "Who gets better because you exist?  One ",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Who gets better because you exist?\n\nOne name is enough."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Who gets better because you exist?  One ",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Who gets better because you exist?\n\nOne name is enough."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

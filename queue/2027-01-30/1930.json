@@ -1,22 +1,23 @@
 {
- "title": "Eleven days, eleven lessons",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Eleven build days, a few lessons:\n\nFix the small annoying thing first.\nDoubt your own numbers.\nNot every idea ships.\nGive the truth one home.\nShow it before it's perfect.\n\nWhich one do you need?",
-    "media": [
-     "ig/1300-1.jpg",
-     "ig/1300-2.jpg",
-     "ig/1300-3.jpg",
-     "ig/1300-4.jpg"
-    ]
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Eleven days, eleven lessons",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Eleven build days, a few lessons:\n\nFix the small annoying thing first.\nDoubt your own numbers.\nNot every idea ships.\nGive the truth one home.\nShow it before it's perfect.\n\nWhich one do you need?",
+        "media": [
+          "ig/1300-1.jpg",
+          "ig/1300-2.jpg",
+          "ig/1300-3.jpg",
+          "ig/1300-4.jpg"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

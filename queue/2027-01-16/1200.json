@@ -1,16 +1,17 @@
 {
- "title": "Do the job yourself for one week and wri",
- "kind": "business",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Do the job yourself for one week and write down every step before you hire.\n\nHalf the steps will disappear."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Do the job yourself for one week and wri",
+  "kind": "business",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Do the job yourself for one week and write down every step before you hire.\n\nHalf the steps will disappear."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

@@ -1,16 +1,17 @@
 {
- "title": "A person who planted yesterday and a per",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "A person who planted yesterday and a person who did nothing look the same today.\n\nKeep watering."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "A person who planted yesterday and a per",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "A person who planted yesterday and a person who did nothing look the same today.\n\nKeep watering."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

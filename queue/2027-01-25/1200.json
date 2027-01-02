@@ -1,16 +1,17 @@
 {
- "title": "Five days, one stuck thing.  Mon: define",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Five days, one stuck thing.\n\nMon: define finished. Tue: the ugly part. Wed: the next ugly part. Thu: remove. Fri: send."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Five days, one stuck thing.  Mon: define",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Five days, one stuck thing.\n\nMon: define finished. Tue: the ugly part. Wed: the next ugly part. Thu: remove. Fri: send."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

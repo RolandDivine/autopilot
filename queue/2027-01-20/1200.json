@@ -1,16 +1,17 @@
 {
- "title": "Bored is not the same as wrong.  Before ",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Bored is not the same as wrong.\n\nBefore you change direction, check: new information, or just the fortieth brick?"
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Bored is not the same as wrong.  Before ",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Bored is not the same as wrong.\n\nBefore you change direction, check: new information, or just the fortieth brick?"
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

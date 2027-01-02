@@ -1,19 +1,20 @@
 {
- "title": "trend-agents",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Would you give a new employee unlimited money on day one? Then don't give it to an AI agent.\n\nIn October 2026, Walmart opened its store to AI shopping agents.\n\nOne clear job, a spending limit, and your approval on big actions. Follow along.",
-    "media": [
-     "../../assets/reels/x/trend-agents.mp4"
-    ]
-   }
-  ]
- }
+  "title": "trend-agents",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Would you give a new employee unlimited money on day one? Then don't give it to an AI agent.\n\nIn October 2026, Walmart opened its store to AI shopping agents.\n\nOne clear job, a spending limit, and your approval on big actions. Follow along.",
+        "media": [
+          "../../assets/reels/x/trend-agents.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

@@ -1,16 +1,17 @@
 {
- "title": "If AI is in your company and nobody can ",
- "kind": "consulting",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "If AI is in your company and nobody can say what it saved, that's a fixable problem.\n\nTell me the task your team hates most: rolanddivine15@gmail.com"
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "If AI is in your company and nobody can ",
+  "kind": "consulting",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "If AI is in your company and nobody can say what it saved, that's a fixable problem.\n\nTell me the task your team hates most: rolanddivine15@gmail.com"
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

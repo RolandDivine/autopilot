@@ -1,16 +1,17 @@
 {
- "title": "Learn one, teach one",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Learn one thing. Teach one person.\n\nIf every builder did that each week, nobody would have to start alone.\n\nShare this with the person you'd teach."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Learn one, teach one",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Learn one thing. Teach one person.\n\nIf every builder did that each week, nobody would have to start alone.\n\nShare this with the person you'd teach."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

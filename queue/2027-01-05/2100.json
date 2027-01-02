@@ -1,16 +1,17 @@
 {
- "title": "Tomorrow's shoes",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Lay out tomorrow before you sleep. Clothes, bag, first task.\n\nYou're much smarter at 9 p.m. than you'll be at 6 a.m."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Tomorrow's shoes",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Lay out tomorrow before you sleep. Clothes, bag, first task.\n\nYou're much smarter at 9 p.m. than you'll be at 6 a.m."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

@@ -1,19 +1,20 @@
 {
- "title": "liclip-the-confident-stranger",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Confidence is the least useful thing about an AI answer.\n\nIn 2023, two New York lawyers used six court cases ChatGPT had invented. They and their firm were fined $5,000.\n\nAsk it: what are you not sure about? Then open the source yourself.",
-    "media": [
-     "../../studio/explainers/the-confident-stranger/the-confident-stranger.mp4"
-    ]
-   }
-  ]
- }
+  "title": "liclip-the-confident-stranger",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Confidence is the least useful thing about an AI answer.\n\nIn 2023, two New York lawyers used six court cases ChatGPT had invented. They and their firm were fined $5,000.\n\nAsk it: what are you not sure about? Then open the source yourself.",
+        "media": [
+          "../../studio/explainers/the-confident-stranger/the-confident-stranger.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

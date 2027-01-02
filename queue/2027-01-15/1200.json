@@ -1,16 +1,17 @@
 {
- "title": "Motivation is a guest. It visits in the ",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Motivation is a guest. It visits in the first week and leaves when the work gets boring.\n\nBuild a week that works without it."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Motivation is a guest. It visits in the ",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Motivation is a guest. It visits in the first week and leaves when the work gets boring.\n\nBuild a week that works without it."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

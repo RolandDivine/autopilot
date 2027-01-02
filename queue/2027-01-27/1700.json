@@ -1,16 +1,17 @@
 {
- "title": "Stop working in the middle of a sentence",
- "kind": "discipline",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Stop working in the middle of a sentence you know how to finish.\n\nTomorrow you'll start without a push."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Stop working in the middle of a sentence",
+  "kind": "discipline",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Stop working in the middle of a sentence you know how to finish.\n\nTomorrow you'll start without a push."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

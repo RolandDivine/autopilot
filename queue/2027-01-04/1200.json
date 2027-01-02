@@ -1,16 +1,17 @@
 {
- "title": "A little uncomfortable",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Your first version should make you a little uncomfortable.\n\nIf it doesn't, you may have waited too long to show it."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "A little uncomfortable",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Your first version should make you a little uncomfortable.\n\nIf it doesn't, you may have waited too long to show it."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

@@ -1,20 +1,21 @@
 {
- "title": "Day 1: the search box",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Build day one of Klærus, 3 September.\n\nOn a phone you had to swipe past 42 markets to find yours.\n\nNow you type two letters.\n\nPeople meet the small annoying part of your product before they meet the clever one. Fix that first.",
-    "media": [
-     "ig/1300-2.jpg",
-     "ig/1300-3.jpg"
-    ]
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Day 1: the search box",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Build day one of Klærus, 3 September.\n\nOn a phone you had to swipe past 42 markets to find yours.\n\nNow you type two letters.\n\nPeople meet the small annoying part of your product before they meet the clever one. Fix that first.",
+        "media": [
+          "ig/1300-2.jpg",
+          "ig/1300-3.jpg"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

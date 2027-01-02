@@ -1,16 +1,17 @@
 {
- "title": "Advice or a listener",
- "kind": "coaching",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Before you give a friend advice, ask:\n\n\"Do you want help with this, or do you want me to listen?\"\n\nIt saves both of you an argument."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Advice or a listener",
+  "kind": "coaching",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Before you give a friend advice, ask:\n\n\"Do you want help with this, or do you want me to listen?\"\n\nIt saves both of you an argument."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

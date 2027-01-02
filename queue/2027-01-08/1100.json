@@ -1,19 +1,20 @@
 {
- "title": "week-agent",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "A chatbot answers. An agent does the work. That changes your job from asking to supervising.\n\nGive it a goal and let it plan the steps. Keep passwords and payments away from it.\n\nThen check its work, as any good manager would.",
-    "media": [
-     "../../assets/reels/x/week-agent.mp4"
-    ]
-   }
-  ]
- }
+  "title": "week-agent",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "A chatbot answers. An agent does the work. That changes your job from asking to supervising.\n\nGive it a goal and let it plan the steps. Keep passwords and payments away from it.\n\nThen check its work, as any good manager would.",
+        "media": [
+          "../../assets/reels/x/week-agent.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

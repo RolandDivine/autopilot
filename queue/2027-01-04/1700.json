@@ -1,16 +1,17 @@
 {
- "title": "User and customer",
- "kind": "business",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Your user and your customer can be two different people.\n\nFind out which is which before you set a price."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "User and customer",
+  "kind": "business",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Your user and your customer can be two different people.\n\nFind out which is which before you set a price."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

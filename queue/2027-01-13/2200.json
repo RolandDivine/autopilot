@@ -1,19 +1,20 @@
 {
- "title": "ex17",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "We taught people not to click strange links, then put links on every wall and table.\n\nA QR code is just a link you can't read. Someone can stick a fake one over the real one.\n\nCheck the web address before you open it, or pay in the official app.",
-    "media": [
-     "../../assets/reels/ex17-quishing-hook.mp4"
-    ]
-   }
-  ]
- }
+  "title": "ex17",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "We taught people not to click strange links, then put links on every wall and table.\n\nA QR code is just a link you can't read. Someone can stick a fake one over the real one.\n\nCheck the web address before you open it, or pay in the official app.",
+        "media": [
+          "../../assets/reels/ex17-quishing-hook.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

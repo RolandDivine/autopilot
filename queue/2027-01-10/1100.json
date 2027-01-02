@@ -1,19 +1,20 @@
 {
- "title": "ex12",
- "kind": "video",
- "approved": true,
- "linkedin": {
-  "enabled": false
- },
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "ChatGPT is a brilliant intern, and interns don't sign the contract.\n\nIt predicts the next piece of text, so it gives you what sounds likely. Nobody has checked that it's true.\n\nLet it draft. The signature, and the blame, stay with you.",
-    "media": [
-     "../../assets/reels/ex12-llm-cut-hook.mp4"
-    ]
-   }
-  ]
- }
+  "title": "ex12",
+  "kind": "video",
+  "approved": true,
+  "linkedin": {
+    "enabled": false
+  },
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "ChatGPT is a brilliant intern, and interns don't sign the contract.\n\nIt predicts the next piece of text, so it gives you what sounds likely. Nobody has checked that it's true.\n\nLet it draft. The signature, and the blame, stay with you.",
+        "media": [
+          "../../assets/reels/ex12-llm-cut-hook.mp4"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  }
 }

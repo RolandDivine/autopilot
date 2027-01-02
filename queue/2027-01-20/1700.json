@@ -1,16 +1,17 @@
 {
- "title": "Finish the sentence \"I finished ___\" and",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Finish the sentence \"I finished ___\" and leave out the \"but\"."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Finish the sentence \"I finished ___\" and",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Finish the sentence \"I finished ___\" and leave out the \"but\"."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

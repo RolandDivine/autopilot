@@ -1,16 +1,17 @@
 {
- "title": "Light the next one",
- "kind": "gen12",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "You don't have to be far ahead to help someone.\n\nOne step ahead is enough to hold the light.\n\nSend this to somebody who did that for you."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Light the next one",
+  "kind": "gen12",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "You don't have to be far ahead to help someone.\n\nOne step ahead is enough to hold the light.\n\nSend this to somebody who did that for you."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

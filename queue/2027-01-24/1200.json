@@ -1,16 +1,17 @@
 {
- "title": "Tell me what you do in one breath.  If y",
- "kind": "coaching",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Tell me what you do in one breath.\n\nIf you needed a second one, your customer has already left."
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Tell me what you do in one breath.  If y",
+  "kind": "coaching",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Tell me what you do in one breath.\n\nIf you needed a second one, your customer has already left."
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }

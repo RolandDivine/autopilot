@@ -1,20 +1,21 @@
 {
- "title": "Day 2: ask once",
- "kind": "klaerus",
- "approved": true,
- "x": {
-  "enabled": true,
-  "posts": [
-   {
-    "text": "Our charts were slow and we were ready to blame the tools.\n\nIt was us. Every screen was asking the same question at the same time.\n\nWe taught the app to ask once and share the answer.\n\nCheck your own house before you write the complaint.",
-    "media": [
-     "ig/1300-1.jpg",
-     "ig/1300-3.jpg"
-    ]
-   }
-  ]
- },
- "linkedin": {
-  "enabled": false
- }
+  "title": "Day 2: ask once",
+  "kind": "klaerus",
+  "approved": true,
+  "x": {
+    "enabled": false,
+    "posts": [
+      {
+        "text": "Our charts were slow and we were ready to blame the tools.\n\nIt was us. Every screen was asking the same question at the same time.\n\nWe taught the app to ask once and share the answer.\n\nCheck your own house before you write the complaint.",
+        "media": [
+          "ig/1300-1.jpg",
+          "ig/1300-3.jpg"
+        ]
+      }
+    ],
+    "held": "3 X posts a day (Roland, 2 Jan 2027)"
+  },
+  "linkedin": {
+    "enabled": false
+  }
 }
